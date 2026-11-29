@@ -1,28 +1,12 @@
-# NV watch digest 2026-11-28
+# NV watch digest 2026-11-29
 
-Generated 2026-11-28T13:07:47+00:00 UTC. Search window 2026-11-23T13:07+00:00 → 2026-11-28T13:07+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-11-29T08:50:22+00:00 UTC. Search window 2026-11-24T08:50+00:00 → 2026-11-29T08:50+00:00 (items already reported in earlier digests are excluded).
 
 Sources: arXiv-RSS: ok, 0 hits of 0 scanned; arXiv-OAI: ok, 8 hits; arXiv-API: ok, 7 hits; Crossref: ok, 16 hits; OpenAlex: ok, 47 hits; arXiv: ok, 8 hits
 
-arXiv announcement covered by RSS: 2026-11-28. Journal abstracts back-filled: 0/1 (Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque).
-Run: https://github.com/meeaco/nv-watch/actions/runs/46148042013
+arXiv announcement covered by RSS: 2026-11-29. Journal abstracts back-filled: 0/0.
+Run: https://github.com/meeaco/nv-watch/actions/runs/46244481185
 
 ## arXiv (0 new)
 
-## Journals (4 new)
-
-### [High‐Pressure Spin Spectroscopy and Sensing in Monolithic Silicon Carbide Anvil Cells](https://doi.org/10.1002/adom.72122)
-- Ji Xu et al. (11 authors) · Advanced Optical Materials · created 2026-11-28 · published 2026-11-27 · via OpenAlex · relevance score 9
-- Abstract: High‐pressure quantum sensing can reveal local magnetic, thermal, and stress responses obscured by conventional volume‐averaged measurements. Diamond nitrogen‐vacancy centers have advanced anvil‐cell microscopy, but complementary material platforms are needed to combine high‐pressure generation with integrated quantum sensing. Silicon carbide offers such a platform because it is both a robust anvil material and a host for spin defects with large pressure susceptibility. However, the spin response of basal spin defects under non‐hydrostatic culet stress remains unresolved. Here, we develop a monolithic silicon carbide anvil cell (SiC‐DAC) with spin‐defect sensors implanted approximately 30 nm beneath the culet surface. Pressure‐dependent ODMR spectroscopy resolves multiple spin‐defect resonances up to 11.2 GPa, while vector‐field measurements reveal spectral evolution consistent with six orientations of a PL7 basal defect and a decrease in the transverse splitting of PL5 in the measured pressure series. Under respective optimized conditions, the photon‐shot‐noise‐limited sensitivities of the platform are estimated to be for temperature, for pressure, and for magnetic field. These estimates were obtained at different operating points and do not represent simultaneous three‐parameter sensing. These results demonstrate the feasibility of monolithically integrating divacancy spin sensors into pressure‐generating SiC anvils, enabling high‐pressure spin spectroscopy and the characterization of temperature‐, pressure‐, and magnetic‐field‐dependent sensing responses within a single device architecture.
-
-### [Vapor‐Phase Synthesis of High‐Purity Nanodiamonds With Silicon‐Vacancy Centers for Live‐Cell Bioimaging](https://doi.org/10.1002/smll.76969)
-- Yunpeng Yang et al. (12 authors) · Small · created 2026-11-28 · published 2026-11-27 · via Crossref · relevance score 6
-- Abstract: ABSTRACT Nanodiamonds containing silicon‐vacancy centers (SiV‐NDs) represent promising solid‐state quantum probes for biological imaging and sensing. Nevertheless, the preparation of highly pure and well‐dispersed nanodiamond particles featuring silicon‐vacancy centers still poses challenges. Here, well‐dispersed SiV‐NDs are synthesized by optimizing the growth conditions of chemical vapor deposition (CVD), thereby eliminating the need for ion implantation or irradiation. By varying the proportion of reaction gases, the size of spherical SiV‐NDs is precisely controlled across the nanometer range, from 5 nm to 300 nm. The stable and narrow fluorescence emission in the near‐infrared region, along with a fluorescence lifetime of 1.3 ns at 300 K, demonstrates the distinctive optical properties of SiV‐NDs. Confocal microscopy imaging reveals that SiV‐NDs synthesized through this particular method can achieve high‐resolution imaging of HeLa cells with negligible photobleaching. This research paves the way for the advancement of high‐performance quantum probes and the study of cell dynamics.
-
-### [Interfacial Engineering of Nanopolycrystalline Diamond Enables Mechanical Reinforcement and Texture‐Enhanced Thermal Transport](https://doi.org/10.1002/smll.76977)
-- Xiangjun Li et al. (12 authors) · Small · created 2026-11-28 · published 2026-11-27 · via OpenAlex · relevance score 3
-- Abstract: Nanopolycrystalline diamond (NPD), composed of randomly oriented nanoscale diamond grains, combines near-isotropic mechanical response with exceptional hardness and wear resistance. However, the high density of grain boundaries can strongly scatter phonons and thereby suppress thermal transport, limiting its multifunctional performance. Herein, we report a synthesis strategy for NPD that achieves enhanced preferred orientation, resulting in a simultaneous improvement in mechanical robustness and a twofold enhancement in thermal conductivity over conventional NPD with comparable grain sizes. We introduce few-layer reduced graphene oxide (rGO) as an interfacial mediator during high-pressure high-temperature (HPHT) sintering of nanodiamond. This mediator mitigates local stress concentrations on nanograins and may facilitate grain rotation, sliding, and stress-induced texturing. Concurrently, the high-pressure conversion and consumption of interfacial sp2 carbon promote robust intergranular bonding, stabilizing the resulting grain boundaries. This engineered microstructure endows NPD with superior thermal performance without compromising mechanical robustness, offering a pathway for developing high-performance NPD and tailoring the properties of other strongly covalent polycrystalline materials.
-
-### [Study of photoionization and optical recharging of NV centers in N-irradiated diamond via photoluminescence spectroscopy](https://doi.org/10.1016/j.diamond.2026.114457)
-- María A. Arranz-Martínez et al. (10 authors) · Diamond and Related Materials · created 2026-11-28 · published 2027-1 · via Crossref · relevance score 0
-- Abstract: (not provided by any index)
+## Journals (0 new)
