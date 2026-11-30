@@ -1,38 +1,40 @@
 {
- "generated_utc": "2026-11-29T13:28:11+00:00",
- "date": "2026-11-29",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/46267601665",
- "arxiv_announcement": "2026-11-29",
+ "generated_utc": "2026-11-30T09:55:25+00:00",
+ "date": "2026-11-30",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/46395085378",
+ "arxiv_announcement": "2026-11-30",
  "abstract_backfill": {
-  "missing": 0,
+  "missing": 1,
   "filled": 0,
-  "errors": []
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
  },
  "search_window_utc": [
-  "2026-11-24T13:28+00:00",
-  "2026-11-29T13:28+00:00"
+  "2026-11-25T09:55+00:00",
+  "2026-11-30T09:55+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
-   "hits": 0,
-   "secs": 13,
-   "scanned": 0
+   "hits": 2,
+   "secs": 14,
+   "scanned": 474
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 8,
-   "secs": 28
+   "hits": 9,
+   "secs": 30
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 7,
+   "hits": 4,
    "secs": 11
   },
   "Crossref": {
    "ok": true,
-   "hits": 16,
-   "secs": 13
+   "hits": 15,
+   "secs": 15
   },
   "OpenAlex": {
    "ok": true,
@@ -41,9 +43,103 @@
   },
   "arXiv": {
    "ok": true,
-   "hits": 8
+   "hits": 9
   }
  },
- "arxiv_new": [],
- "journal_new": []
+ "arxiv_new": [
+  {
+   "source": "arXiv",
+   "id": "2611.35209",
+   "url": "https://arxiv.org/abs/2611.35209",
+   "title": "Coherent control of optically addressable gallium-vacancy centers in diamond",
+   "authors": [
+    "Anran Li",
+    "Sounak Mukherjee",
+    "Rajesh L. Patel",
+    "Matthew L. Markham",
+    "Nathalie P. de Leon"
+   ],
+   "abstract": "Spin-1 defects with optical addressability and long spin coherence offer attractive platforms for quantum networks and sensing applications. In this work, we report a novel color center containing gallium in diamond that we assign as the negatively charged gallium-vacancy (GaV$^-$) center. We observe optically detected magnetic resonance from an $S=1$ electronic ground state and extract the defect symmetry, zero-field splitting, and nuclear hyperfine constants. We identify three optical zero-phonon lines associated with the defect and propose a tentative electronic level structure from excited-state spectroscopy. Furthermore, we demonstrate coherent control of the spins with favorable coherence properties from cryogenic to room temperature. The defect exhibits microsecond-scale spin relaxation ($T_1$) and spin coherence ($T_2$) times at room temperature. We observe a $T_1$ of 51 ms at 4 K and a $T_2$ of 123 $\\mu$s under dynamical decoupling at 20 K.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "cond-mat.mtrl-sci",
+    "quant-ph"
+   ],
+   "published": "2026-11-25",
+   "updated": "2026-11-30",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 5
+  },
+  {
+   "source": "arXiv",
+   "id": "2611.36672",
+   "url": "https://arxiv.org/abs/2611.36672",
+   "title": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
+   "authors": [
+    "Changyu Yao",
+    "Yizhou Wang",
+    "Emily G. Wright",
+    "Xuanying Lai",
+    "Jiahao Yan",
+    "Chunhao Bao",
+    "Jeffrey G. Catalano",
+    "Chuanwei Zhang",
+    "Chong Zu"
+   ],
+   "abstract": "Integrating AI agents with scientific instruments creates opportunities for autonomous experimental discovery. Here we develop an end-to-end AI scientist that operates a quantum diamond microscope to investigate magnetic minerals and connects its measurements with mineralogical interpretation. With researchers setting goals and reviewing plans, the agent learns to operate the microscope from instrument documentation, calibrates the system, plans and executes measurements, and analyzes the results to decide subsequent experiments. We apply this workflow to mine tailings from a rare-earth-bearing deposit. By correlating the quantum magnetic imaging with electron microscopy, the AI scientist identifies nearly ten-fold variation in remanent magnetic moment among individual grains with similar electron image contrast. These results reveal magnetic heterogeneity that conventional electron microscopy alone does not distinguish, providing complementary information for critical mineral characterization. By coupling autonomous experimentation with physical reasoning, AI scientists offer researchers a route to scientific discovery beyond their existing expertise while substantially reducing hands-on effort.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "physics.app-ph",
+    "physics.ins-det",
+    "quant-ph"
+   ],
+   "published": "2026-11-26",
+   "updated": "2026-11-30",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 4
+  }
+ ],
+ "journal_new": [
+  {
+   "source": "Crossref",
+   "id": "10.1080/08957959.2026.2767785",
+   "url": "https://doi.org/10.1080/08957959.2026.2767785",
+   "title": "Characterization and NV color center regulation of diamond single crystals co-doped with B–FeS <sub>2</sub>",
+   "authors": [
+    "Xiaoxiao Li",
+    "Shangsheng Li",
+    "Jiaxi Chen",
+    "Meihua Hu",
+    "Qiang Hu",
+    "Yukai Chang",
+    "Shasha He",
+    "Jingjing Chen",
+    "Zhenghao Guo",
+    "Hongyu Xiao",
+    "Yong Li",
+    "Jianlin Li",
+    "Li Li",
+    "Chunhong Zhao"
+   ],
+   "abstract": "",
+   "venue": "High Pressure Research",
+   "created": "2026-11-30T05:39:11Z",
+   "published": "2026-11-29",
+   "doi": "10.1080/08957959.2026.2767785",
+   "_key": "10.1080/08957959.2026.2767785",
+   "score": 0
+  }
+ ]
 }
