@@ -1,18 +1,16 @@
 {
- "generated_utc": "2026-11-30T09:55:25+00:00",
+ "generated_utc": "2026-11-30T12:24:54+00:00",
  "date": "2026-11-30",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/46395085378",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/46418382715",
  "arxiv_announcement": "2026-11-30",
  "abstract_backfill": {
-  "missing": 1,
+  "missing": 0,
   "filled": 0,
-  "errors": [
-   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
-  ]
+  "errors": []
  },
  "search_window_utc": [
-  "2026-11-25T09:55+00:00",
-  "2026-11-30T09:55+00:00"
+  "2026-11-25T12:24+00:00",
+  "2026-11-30T12:24+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -24,7 +22,7 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 9,
-   "secs": 30
+   "secs": 31
   },
   "arXiv-API": {
    "ok": true,
@@ -34,11 +32,11 @@
   "Crossref": {
    "ok": true,
    "hits": 15,
-   "secs": 15
+   "secs": 17
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 46,
+   "hits": 45,
    "secs": 2
   },
   "arXiv": {
@@ -112,6 +110,23 @@
   }
  ],
  "journal_new": [
+  {
+   "source": "Crossref",
+   "id": "10.32603/1993-8985-2026-29-5-6-23",
+   "url": "https://doi.org/10.32603/1993-8985-2026-29-5-6-23",
+   "title": "Quantum Networks Based on Diamond Color Centers",
+   "authors": [
+    "F. R. Knyazhev",
+    "A. R. Safin"
+   ],
+   "abstract": "Introduction. This paper reviews the applicability of diamond color centers to quantum key distribution (QKD) systems and distributed quantum networks. Most QKD systems rely on attenuated laser pulses that are vulnerable to photon-number-splitting attacks. Aim. To evaluate the potential of diamond color centers for QKD and quantum networks by examining the physical properties of nitrogen-vacancy (NV) centers and Group IV color centers (SiV, SnV, and PbV), including their optical and spin characteristics. Materials and methods. The study analyzed experimental demonstrations of the BB84 protocol using NV and SiV centers as room-temperature single-photon sources. The achieved secret key rates and quantum bit error rates were reviewed. Requirements for single-photon sources were formulated and compared with the performance require-ments of the decoy state protocol. Results. NV and SiV centers achieved secret-key rates of 2.6 and 1.0 kbit/s, respectively, at a quantum bit error rate of approximately 3 %. However, coupling efficiencies on the order of 10 % are required for these systems to compete with the decoy-state protocol. The transition to distributed quantum-network architectures with quantum memory was also considered. In these architectures, diamond color centers offer a unique combination of a photonic interface and long-lived spin memory. Their potential applications were assessed across different deployment scenarios and time horizons, including point-to-point systems operating over distances up to 10 km, medium-range systems spanning 10…50 km with quantum frequency conversion, and quantum repeaters. Conclusion. Diamond color centers have significant potential for quantum key distribution. Rather than replacing existing QKD systems, diamond color centers are most promising for distributed quantum networks with quantum memory.",
+   "venue": "Journal of the Russian Universities. Radioelectronics",
+   "created": "2026-11-30T09:53:31Z",
+   "published": "2026-11-28",
+   "doi": "10.32603/1993-8985-2026-29-5-6-23",
+   "_key": "10.32603/1993-8985-2026-29-5-6-23",
+   "score": 3
+  },
   {
    "source": "Crossref",
    "id": "10.1080/08957959.2026.2767785",

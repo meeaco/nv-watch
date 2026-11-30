@@ -1,11 +1,11 @@
 # NV watch digest 2026-11-30
 
-Generated 2026-11-30T09:55:25+00:00 UTC. Search window 2026-11-25T09:55+00:00 → 2026-11-30T09:55+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-11-30T12:24:54+00:00 UTC. Search window 2026-11-25T12:24+00:00 → 2026-11-30T12:24+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 2 hits of 474 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: ok, 4 hits; Crossref: ok, 15 hits; OpenAlex: ok, 46 hits; arXiv: ok, 9 hits
+Sources: arXiv-RSS: ok, 2 hits of 474 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: ok, 4 hits; Crossref: ok, 15 hits; OpenAlex: ok, 45 hits; arXiv: ok, 9 hits
 
-arXiv announcement covered by RSS: 2026-11-30. Journal abstracts back-filled: 0/1 (Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque).
-Run: https://github.com/meeaco/nv-watch/actions/runs/46395085378
+arXiv announcement covered by RSS: 2026-11-30. Journal abstracts back-filled: 0/0.
+Run: https://github.com/meeaco/nv-watch/actions/runs/46418382715
 
 ## arXiv (2 new)
 
@@ -17,7 +17,11 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/46395085378
 - Changyu Yao et al. (9 authors) · arXiv:2611.36672 · quant-ph (cats: physics.app-ph, physics.ins-det, quant-ph) · submitted 2026-11-26 · relevance score 4 · found by arXiv-RSS+arXiv-OAI+arXiv-API
 - Abstract: Integrating AI agents with scientific instruments creates opportunities for autonomous experimental discovery. Here we develop an end-to-end AI scientist that operates a quantum diamond microscope to investigate magnetic minerals and connects its measurements with mineralogical interpretation. With researchers setting goals and reviewing plans, the agent learns to operate the microscope from instrument documentation, calibrates the system, plans and executes measurements, and analyzes the results to decide subsequent experiments. We apply this workflow to mine tailings from a rare-earth-bearing deposit. By correlating the quantum magnetic imaging with electron microscopy, the AI scientist identifies nearly ten-fold variation in remanent magnetic moment among individual grains with similar electron image contrast. These results reveal magnetic heterogeneity that conventional electron microscopy alone does not distinguish, providing complementary information for critical mineral characterization. By coupling autonomous experimentation with physical reasoning, AI scientists offer researchers a route to scientific discovery beyond their existing expertise while substantially reducing hands-on effort.
 
-## Journals (1 new)
+## Journals (2 new)
+
+### [Quantum Networks Based on Diamond Color Centers](https://doi.org/10.32603/1993-8985-2026-29-5-6-23)
+- F. R. Knyazhev, A. R. Safin · Journal of the Russian Universities. Radioelectronics · created 2026-11-30 · published 2026-11-28 · via Crossref · relevance score 3
+- Abstract: Introduction. This paper reviews the applicability of diamond color centers to quantum key distribution (QKD) systems and distributed quantum networks. Most QKD systems rely on attenuated laser pulses that are vulnerable to photon-number-splitting attacks. Aim. To evaluate the potential of diamond color centers for QKD and quantum networks by examining the physical properties of nitrogen-vacancy (NV) centers and Group IV color centers (SiV, SnV, and PbV), including their optical and spin characteristics. Materials and methods. The study analyzed experimental demonstrations of the BB84 protocol using NV and SiV centers as room-temperature single-photon sources. The achieved secret key rates and quantum bit error rates were reviewed. Requirements for single-photon sources were formulated and compared with the performance require-ments of the decoy state protocol. Results. NV and SiV centers achieved secret-key rates of 2.6 and 1.0 kbit/s, respectively, at a quantum bit error rate of approximately 3 %. However, coupling efficiencies on the order of 10 % are required for these systems to compete with the decoy-state protocol. The transition to distributed quantum-network architectures with quantum memory was also considered. In these architectures, diamond color centers offer a unique combination of a photonic interface and long-lived spin memory. Their potential applications were assessed across different deployment scenarios and time horizons, including point-to-point systems operating over distances up to 10 km, medium-range systems spanning 10…50 km with quantum frequency conversion, and quantum repeaters. Conclusion. Diamond color centers have significant potential for quantum key distribution. Rather than replacing existing QKD systems, diamond color centers are most promising for distributed quantum networks with quantum memory.
 
 ### [Characterization and NV color center regulation of diamond single crystals co-doped with B–FeS <sub>2</sub>](https://doi.org/10.1080/08957959.2026.2767785)
 - Xiaoxiao Li et al. (14 authors) · High Pressure Research · created 2026-11-30 · published 2026-11-29 · via Crossref · relevance score 0
