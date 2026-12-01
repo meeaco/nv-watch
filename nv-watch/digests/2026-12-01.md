@@ -1,11 +1,11 @@
 # NV watch digest 2026-12-01
 
-Generated 2026-12-01T19:57:54+00:00 UTC. Search window 2026-11-26T19:57+00:00 → 2026-12-01T19:57+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-01T22:45:09+00:00 UTC. Search window 2026-11-26T22:45+00:00 → 2026-12-01T22:45+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 3 hits of 511 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: ok, 4 hits; Crossref: ok, 16 hits; OpenAlex: ok, 49 hits; arXiv: ok, 9 hits
+Sources: arXiv-RSS: ok, 3 hits of 511 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: FAILED – GET failed: https://export.arxiv.org/api/query?search_query=%28abs%3A%22nitrogen-vacancy%22+OR+ti%3A%22nitrogen-vacancy%22+OR+abs%3A%22nitrogen+vacancy%22+OR+abs%3A%22NV+center%22+OR+abs%3A%22NV+centers%22+OR+abs%3A%22NV+centre%22+OR+abs%3A%22NV+centres%22+OR+abs%3A%22NV+ensemble%22%29+AND+submitted; Crossref: ok, 16 hits; OpenAlex: ok, 49 hits; arXiv: ok, 9 hits
 
-arXiv announcement covered by RSS: 2026-12-01. Journal abstracts back-filled: 0/1 (Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque).
-Run: https://github.com/meeaco/nv-watch/actions/runs/46732262803
+arXiv announcement covered by RSS: 2026-12-01. Journal abstracts back-filled: 0/0.
+Run: https://github.com/meeaco/nv-watch/actions/runs/46762989916
 
 ## arXiv (3 new)
 
