@@ -1,16 +1,18 @@
 {
- "generated_utc": "2026-12-01T17:27:50+00:00",
+ "generated_utc": "2026-12-01T19:57:54+00:00",
  "date": "2026-12-01",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/46703382678",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/46732262803",
  "arxiv_announcement": "2026-12-01",
  "abstract_backfill": {
-  "missing": 0,
+  "missing": 1,
   "filled": 0,
-  "errors": []
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
  },
  "search_window_utc": [
-  "2026-11-26T17:27+00:00",
-  "2026-12-01T17:27+00:00"
+  "2026-11-26T19:57+00:00",
+  "2026-12-01T19:57+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -22,7 +24,7 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 9,
-   "secs": 30
+   "secs": 29
   },
   "arXiv-API": {
    "ok": true,
@@ -31,13 +33,13 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 14,
-   "secs": 12
+   "hits": 16,
+   "secs": 18
   },
   "OpenAlex": {
    "ok": true,
    "hits": 49,
-   "secs": 1
+   "secs": 2
   },
   "arXiv": {
    "ok": true,
@@ -147,6 +149,26 @@
  ],
  "journal_new": [
   {
+   "source": "Crossref",
+   "id": "10.1007/s10854-026-19009-7",
+   "url": "https://doi.org/10.1007/s10854-026-19009-7",
+   "title": "In-depth analysis of defects in 4H-SiC for room temperature quantum sensing",
+   "authors": [
+    "Sheikh Mahtab",
+    "Peker Milas",
+    "Brenda VanMil",
+    "Michael Spencer",
+    "Birol Ozturk"
+   ],
+   "abstract": "Abstract Quantum sensing is a paradigm shift, relying on the intrinsic sensitivities of quantum states to their surrounding environment to detect extremely small changes in temperature, magnetic, and electric fields. Solid-state defects are commonly employed in quantum sensing experiments, benefiting from long spin coherence times and compatibility with wide-bandgap semiconductor hosts. 4H-SiC is a host to a wide-range of optically active point defects with outstanding properties such as extremely high brightness and long spin coherence time. These remarkable characteristics make 4H-SiC defects ideal for various quantum applications, including magnetometry, thermometry, and quantum metrology. To investigate their potential for quantum sensing, we conducted a comprehensive study of optically active defects in 4H-SiC. We employed various excitation sources at both cryogenic temperatures and ambient conditions and observed zero phonon line (ZPL) emission peaks in the visible to near IR range. We discuss techniques for creating defects and enhancing their photoluminescence (PL) intensity. Additionally, Additionally, the influence of sample orientation relative to the excitation-beam propagation direction on the PL spectra at different temperatures is investigated. We have also conducted a temperature-dependent study of the previously neglected secondary peaks adjacent to V1 and V1’ ZPL peaks. Finally, we report on statistical success of room temperature optically detected magnetic resonance (ODMR) scans with silicon vacancy defects in 4H-SiC.",
+   "venue": "Journal of Materials Science: Materials in Electronics",
+   "created": "2026-12-01T18:57:14Z",
+   "published": "2026-12",
+   "doi": "10.1007/s10854-026-19009-7",
+   "_key": "10.1007/s10854-026-19009-7",
+   "score": 6
+  },
+  {
    "source": "OpenAlex",
    "id": "10.1103/wb7g-n643",
    "url": "https://doi.org/10.1103/wb7g-n643",
@@ -207,6 +229,31 @@
    "doi": "10.1103/45lz-4zl5",
    "_key": "10.1103/45lz-4zl5",
    "score": 4
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1103/5f7j-btpy",
+   "url": "https://doi.org/10.1103/5f7j-btpy",
+   "title": "Hyperparallel logical-qubit $\\small{CNOT}$ gates in decoherence-free subspaces assisted by the diamond nitrogen-vacancy centers",
+   "authors": [
+    "Li Dong",
+    "Fei-Yu Su",
+    "Zi-Qing Yuan",
+    "Zi-Lin Zhao",
+    "Si-Ge Chen",
+    "Xin-Yi Zhang",
+    "Ming Cong",
+    "Shi-Yi Li",
+    "Yan-Qiang Ji",
+    "Xiao-Ming Xiu"
+   ],
+   "abstract": "",
+   "venue": "Physical Review Applied",
+   "created": "2026-12-01T18:56:40Z",
+   "published": "2026-12-1",
+   "doi": "10.1103/5f7j-btpy",
+   "_key": "10.1103/5f7j-btpy",
+   "score": 2
   },
   {
    "source": "Crossref",

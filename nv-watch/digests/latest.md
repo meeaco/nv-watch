@@ -1,11 +1,11 @@
 # NV watch digest 2026-12-01
 
-Generated 2026-12-01T17:27:50+00:00 UTC. Search window 2026-11-26T17:27+00:00 → 2026-12-01T17:27+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-01T19:57:54+00:00 UTC. Search window 2026-11-26T19:57+00:00 → 2026-12-01T19:57+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 3 hits of 511 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: ok, 4 hits; Crossref: ok, 14 hits; OpenAlex: ok, 49 hits; arXiv: ok, 9 hits
+Sources: arXiv-RSS: ok, 3 hits of 511 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: ok, 4 hits; Crossref: ok, 16 hits; OpenAlex: ok, 49 hits; arXiv: ok, 9 hits
 
-arXiv announcement covered by RSS: 2026-12-01. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/46703382678
+arXiv announcement covered by RSS: 2026-12-01. Journal abstracts back-filled: 0/1 (Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque).
+Run: https://github.com/meeaco/nv-watch/actions/runs/46732262803
 
 ## arXiv (3 new)
 
@@ -21,7 +21,11 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/46703382678
 - Mariusz Mr\'ozek et al. (7 authors) · arXiv:2611.38803 · physics.optics (cats: physics.ins-det, physics.optics, quant-ph) · submitted 2026-11-28 · relevance score 5 · found by arXiv-RSS+arXiv-OAI+arXiv-API
 - Abstract: Nanoscale emitters near a high-index surface send most of their light into supercritical angles, which conventional fibers cannot accept and only immersion optics normally collect. Here we show analytically that fibers with a numerical aperture exceeding the refractive index of the emitter's environment, NA > $n_{env}$, capture this near-field emission directly as light guided along the fiber, without nanofabricated resonators or single-emitter positioning. Specifically, for nanoscale emitters such as nitrogen--vacancy (NV) centers in nanodiamonds on an NA = 1.15 fiber in air, the model and full-wave simulations give a coupling efficiency of 0.48, nine times that of a conventional high-NA fiber (NA = 0.5), with about 40% of the guided light supercritical. Experiments confirm the analysis: back-focal-plane imaging and magnetic-resonance measurements show this light at the remote fiber end, where immersion readout increases the signal 1.9-fold. Using an imaging fiber bundle of 830 such cores, each acting as one pixel, we demonstrate microwave-free, wide-field magnetic endoscopy. The rule NA > $n_{env}$ applies to near-field collection from any nanoscale emitter.
 
-## Journals (4 new)
+## Journals (6 new)
+
+### [In-depth analysis of defects in 4H-SiC for room temperature quantum sensing](https://doi.org/10.1007/s10854-026-19009-7)
+- Sheikh Mahtab et al. (5 authors) · Journal of Materials Science: Materials in Electronics · created 2026-12-01 · published 2026-12 · via Crossref · relevance score 6
+- Abstract: Abstract Quantum sensing is a paradigm shift, relying on the intrinsic sensitivities of quantum states to their surrounding environment to detect extremely small changes in temperature, magnetic, and electric fields. Solid-state defects are commonly employed in quantum sensing experiments, benefiting from long spin coherence times and compatibility with wide-bandgap semiconductor hosts. 4H-SiC is a host to a wide-range of optically active point defects with outstanding properties such as extremely high brightness and long spin coherence time. These remarkable characteristics make 4H-SiC defects ideal for various quantum applications, including magnetometry, thermometry, and quantum metrology. To investigate their potential for quantum sensing, we conducted a comprehensive study of optically active defects in 4H-SiC. We employed various excitation sources at both cryogenic temperatures and ambient conditions and observed zero phonon line (ZPL) emission peaks in the visible to near IR range. We discuss techniques for creating defects and enhancing their photoluminescence (PL) intensity. Additionally, Additionally, the influence of sample orientation relative to the excitation-beam propagation direction on the PL spectra at different temperatures is investigated. We have also conducted a temperature-dependent study of the previously neglected secondary peaks adjacent to V1 and V1’ ZPL peaks. Finally, we report on statistical success of room temperature optically detected magnetic resonance (ODMR) scans with silicon vacancy defects in 4H-SiC.
 
 ### [Mesoscopic spin coherence in a disordered dark electron spin ensemble](https://doi.org/10.1103/wb7g-n643)
 - Taewoong Yoon et al. (5 authors) · Physical Review Applied · created 2026-02-21 · published 2026-11-30 · via OpenAlex · relevance score 5
@@ -34,6 +38,10 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/46703382678
 ### [Ensemble diamond magnetometry at high magnetic fields](https://doi.org/10.1103/45lz-4zl5)
 - S. M. Graham et al. (6 authors) · Physical Review Applied · created 2026-11-30 · published 2026-11-30 · via Crossref · relevance score 4
 - Abstract: Nitrogen vacancy centres (NVC) in diamond have been widely used for near-dc magnetometry. Applications in environments such as tokamak fusion power plants and large superconducting magnet characterisation will require magnetometers capable of operation in fields ≥ 1 T. In this work, we demonstrate fibre-coupled ensemble NVC optically detected magnetic resonance (ODMR) and magnetometry measurements in magnetic fields up to 1.2 T, both aligned and misaligned to the NVC symmetry axes. We achieve a sensitivity of 110 nT/ Hz in a 10 Hz to 150 Hz frequency range with the field close to a $ 111 $ alignment, and 240 to 600 nT/ Hz when the field is not aligned to one of the four possible NVC symmetry axes.
+
+### [Hyperparallel logical-qubit $\small{CNOT}$ gates in decoherence-free subspaces assisted by the diamond nitrogen-vacancy centers](https://doi.org/10.1103/5f7j-btpy)
+- Li Dong et al. (10 authors) · Physical Review Applied · created 2026-12-01 · published 2026-12-1 · via Crossref · relevance score 2
+- Abstract: (not provided by any index)
 
 ### [Collective Behavior of Magnetotactic Bacterial Microrobots in Biomimetic Complex Blood Vessel Structures Revealed by Quantum Magnetometry](https://doi.org/10.1002/smll.76980)
 - Wei Guo et al. (12 authors) · Small · created 2026-12-01 · published 2026-11-30 · via Crossref · relevance score 1
