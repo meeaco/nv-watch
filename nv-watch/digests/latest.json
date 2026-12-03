@@ -1,18 +1,16 @@
 {
- "generated_utc": "2026-12-02T22:47:54+00:00",
- "date": "2026-12-02",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/46988506275",
+ "generated_utc": "2026-12-03T01:07:36+00:00",
+ "date": "2026-12-03",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/47008877762",
  "arxiv_announcement": "2026-12-02",
  "abstract_backfill": {
-  "missing": 2,
+  "missing": 0,
   "filled": 0,
-  "errors": [
-   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
-  ]
+  "errors": []
  },
  "search_window_utc": [
-  "2026-11-27T22:47+00:00",
-  "2026-12-02T22:47+00:00"
+  "2026-11-28T01:07+00:00",
+  "2026-12-03T01:07+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -23,18 +21,18 @@
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 6,
-   "secs": 45
+   "hits": 5,
+   "secs": 39
   },
   "arXiv-API": {
    "ok": true,
    "hits": 5,
-   "secs": 12
+   "secs": 11
   },
   "Crossref": {
    "ok": true,
-   "hits": 18,
-   "secs": 19
+   "hits": 14,
+   "secs": 15
   },
   "OpenAlex": {
    "ok": true,
@@ -43,215 +41,9 @@
   },
   "arXiv": {
    "ok": true,
-   "hits": 6
+   "hits": 5
   }
  },
- "arxiv_new": [
-  {
-   "source": "arXiv",
-   "id": "2612.00482",
-   "url": "https://arxiv.org/abs/2612.00482",
-   "title": "Classification strategies for spontaneous emission signals from nitrogen-vacancy centers",
-   "authors": [
-    "Arunangshu Debnath"
-   ],
-   "abstract": "A mechanistic understanding of vibrationally modulated electronic dynamics in nitrogen-vacancy centers is crucial for developing a microscopic driven-dissipative model of optically detected magnetic resonance, the phenomenon central to their quantum-sensing functionality. Spontaneous emission from nitrogen-vacancy centers comprises two separable components: fluorescence and spontaneous Raman scattering. In this article, we develop a theoretical framework based on a minimal microscopic model to identify and isolate these two contributions. Using a Liouville-space formalism, which provides a convenient basis for incorporating dissipative effects, we show that dephasing rates govern their relative spectral intensities. We discuss that these two classes of pathways can be controlled via pulse shaping. This framework establishes a foundation for future extensions incorporating nonradiative pathways and numerical simulations of optically detected magnetic resonance properties.",
-   "primary_category": "quant-ph",
-   "categories": [
-    "quant-ph"
-   ],
-   "published": "2026-11-30",
-   "updated": "2026-12-02",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 5
-  },
-  {
-   "source": "arXiv",
-   "id": "2612.00557",
-   "url": "https://arxiv.org/abs/2612.00557",
-   "title": "Nanodiamond Thin Film Growth Inside an Inverse Mold",
-   "authors": [
-    "Adam Gleichman",
-    "Stoffel Janssens",
-    "Sergey Baryshev"
-   ],
-   "abstract": "Many contemporary technologies (e.g. thermal management in power electronics) demand that diamond deposition, traditionally performed on flat 2D substrates, transitions %from deposition on flat 2D substrate targets to deposition on 3D structures. In this work, we study diamond deposition inside an inverse mold of a long triangular trench feature, and propose a mechanism by which nonuniform trench filling occurs, causing strong void formation and pinching off to be observed. Modifications for canonical diamond deposition models are proposed that allow for predicting the growth kinetics inside a feature. For trench features of characteristic length on the order of or smaller than the Debye length of the plasma, gas transport and chemical surface kinetics can accurately model the deposition taking atomic hydrogen and methyl radial chemistry into account. The Knudsen number is a key parameter in choosing the correct gas transport regime; diffusion regime was chosen for this experiment. The surface growth kinetics reduce to a single species starvation model to explain the growth rate quenching with the trench depth. A numerical, moving boundary model was applied to further corroborate and illustrate void formation during nanodiamond growth inside micron scale inverted molds. The results of the analytical and numerical models have excellent agreement with experimental data.",
-   "primary_category": "physics.app-ph",
-   "categories": [
-    "physics.app-ph"
-   ],
-   "published": "2026-11-30",
-   "updated": "2026-12-02",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 2
-  }
- ],
- "journal_new": [
-  {
-   "source": "Crossref",
-   "id": "10.1002/btm2.70203",
-   "url": "https://doi.org/10.1002/btm2.70203",
-   "title": "Acute cellular compatibility of microwave‐enabled <scp>NV</scp> ‐diamond biosensing in human‐derived neural and glioblastoma models",
-   "authors": [
-    "Vatsal D. Jariwala",
-    "Andrey N. Anisimov",
-    "Carlos I. Geiser",
-    "Louis Hilfiger",
-    "Ioannis Vasilikos",
-    "Oliver Buchholz",
-    "Christophe Petry",
-    "Depro Das",
-    "Panagiotis Fistouris",
-    "Tim Fleiner",
-    "Oliver Schnell",
-    "Gopalakrishnan Balasubramanium",
-    "Andreas Vlachos",
-    "Ulrich G. Hofmann",
-    "Georgy V. Astakhov",
-    "Jürgen Beck",
-    "Vidhya M. Ravi",
-    "Kevin Joseph"
-   ],
-   "abstract": "Abstract Nitrogen–vacancy (NV) diamond magnetometry is an emerging biomedical sensing technology with potential applications in high‐sensitivity neural and neurosurgical signal detection. However, NV‐based sensing requires microwave (MW) excitation, raising unresolved questions regarding local heating and cellular compatibility in biological systems, questions that are shared by other emerging MW‐ and radiofrequency‐based neurotechnologies such as transcranial radiofrequency neuromodulation. Here, we established an in vitro cellular compatibility framework to evaluate acute biological responses to 2.86 GHz MW exposure under NV‐relevant conditions. Using a custom MW delivery setup operated at 15 W amplifier output, we integrated thermal imaging, lactate dehydrogenase (LDH) cytotoxicity assays, high‐throughput single‐cell morphometric profiling, hyperthermia‐associated transcriptomic analysis, and calcium imaging across human‐derived astrocyte, microglial, and patient‐derived glioblastoma (GBM) models. MW exposure generated time‐dependent localized heating, with higher temperature increases observed under closed culture conditions, but did not induce major acute cytotoxicity, broad morphometric remodeling, or major alterations of GBM calcium signaling under the tested conditions; the only density changes observed were modest and not accompanied by LDH release. Hyperthermia controls showed induction of heat‐shock and protein‐folding programs without broad enrichment of cytotoxic or inflammatory pathways. Together, these data provide an in vitro biomedical compatibility framework for MV‐enabled NV‐diamond biosensing and related MW‐based neurotechnologies and identify key parameters for future SAR‐resolved, neuron‐inclusive, and tissue‐level validation.",
-   "venue": "Bioengineering &amp; Translational Medicine",
-   "created": "2026-12-02T12:08:39Z",
-   "published": "2026-12-2",
-   "doi": "10.1002/btm2.70203",
-   "_key": "10.1002/btm2.70203",
-   "score": 14
-  },
-  {
-   "source": "OpenAlex",
-   "id": "10.1103/g89r-4zx5",
-   "url": "https://doi.org/10.1103/g89r-4zx5",
-   "title": "Thermometry in near-degenerate nitrogen-vacancy ensembles enabled by bright-dark-state mixing",
-   "authors": [
-    "Matt K. Fu",
-    "John O. Dabiri"
-   ],
-   "abstract": "Nitrogen-vacancy (NV) centers have emerged as a highly sensitive platform for spatially resolved temperature measurements. When the |0⟩→|+1⟩ and |0⟩→|−1⟩ transitions are nearly degenerate and the Rabi frequency is comparable to the transition splitting, the spin dynamics encountered during pulsed protocols for temperature measurement can significantly alter the intended accumulation of temperature-dependent phase. We investigate these triplet (|0⟩, |±1⟩) spin dynamics and their effect on pulsed thermometry protocols under these conditions. We find that the conventional thermal-echo timing produces negligible temperature-sensitive signal amplitudes at the common-mode detuning. However, we find that the nominal spin-echo timing produces resolvable oscillations at the common-mode detuning, leading to a strong temperature-sensitive carrier signal. This departure from the expected protocol behavior is qualitatively captured by an ensemble model of the triplet dynamics, which supports significant dark-state leakage as a plausible mechanism for the temperature-sensitive response. This mixing-enabled thermal echo uses a four-phase quadrature readout that resolves the signed oscillation frequency and is validated using independent sweeps of the microwave carrier frequency and fluid temperature. We further assess the ability of a four-refocusing-pulse (LDD4B) low-field dynamical-decoupling sequence to extend the NV coherence and find that while the echo retains a sensitivity to common-mode detuning, the effective phase-accumulation interval corresponds to approximately half the total evolution time. These findings could support the use of pulsed NV thermometry in biological or mobile applications where applying magnetic bias fields is impractical and microwave power may be limited.",
-   "venue": "Physical Review A",
-   "created": "2026-09-23T00:00:00",
-   "published": "2026-12-01",
-   "doi": "10.1103/g89r-4zx5",
-   "_key": "10.1103/g89r-4zx5",
-   "score": 11
-  },
-  {
-   "source": "Crossref",
-   "id": "10.1177/02670844261511103",
-   "url": "https://doi.org/10.1177/02670844261511103",
-   "title": "Nanodiamond thermal diffusion coating for 18Cr2Ni4WA steel",
-   "authors": [
-    "Lei Wei",
-    "Yuelin Chen",
-    "Yixuan Li",
-    "Song Chen"
-   ],
-   "abstract": "Friction, wear and noise plague new energy vehicle gears in service. This study proposed a nanodiamond thermal diffusion method for surface modification of 18Cr2Ni4WA steel, aiming to improve its tribological and noise reduction performance. Combined with molecular dynamics simulations, the microscopic mechanisms of interfacial strengthening, friction reduction, and noise suppression by nanodiamond thermal diffusion were revealed. Impacts of thermal diffusion temperature (520°C–550°C) and holding time (5h–25 h) on surface hardness, tribological performance, and noise characteristics are systematically investigated. The results showed that the optimal process parameter was 530°C for 20 h. The surface hardness of the treated specimen increased by 28.86% compared with the untreated sample. The average friction coefficient decreased by 86.44%. The friction noise sound pressure level reduced by 5.65 dBA (73.1% sound energy cut). Moreover, the characteristic peak at 1000 Hz was completely suppressed. Molecular dynamics simulations indicated that nanodiamonds undergo a moderate sp 3 →sp 2 hybridization transformation at 803 K (530°C), forming Fe–C bonds, and the proportion of body-centered cubic structure in the steel matrix increases to 30.4%. It achieved dual strengthening of the interface and matrix, thereby enhanced the tribological performance of 18Cr2Ni4WA steel. The synergistic actions of nanodiamonds, including micro-bearing rolling lubrication, interface polishing, transfer film lubrication, and nano-damping vibration absorption, suppress stick–slip instability at the source, achieving simultaneous improvement in friction reduction and noise suppression. This method provides a new approach for enhancing the tribological and noise reduction performance of new energy vehicle gears.",
-   "venue": "Surface Engineering",
-   "created": "2026-12-02T10:48:46Z",
-   "published": "2026-12-2",
-   "doi": "10.1177/02670844261511103",
-   "_key": "10.1177/02670844261511103",
-   "score": 6
-  },
-  {
-   "source": "Crossref",
-   "id": "10.7498/aps.76.20261167",
-   "url": "https://doi.org/10.7498/aps.76.20261167",
-   "title": "Design and Verification of a Microwave–Fiber–MagneticField Integrated Diamond Magnetometer Probe",
-   "authors": [
-    "WANG Zhuoran",
-    "WU Wenzhuo",
-    "YU Tongpo",
-    "ZHANG Ting",
-    "CHEN Bing"
-   ],
-   "abstract": "",
-   "venue": "Acta Physica Sinica",
-   "created": "2026-12-02T09:07:01Z",
-   "published": "2027",
-   "doi": "10.7498/aps.76.20261167",
-   "_key": "10.7498/aps.76.20261167",
-   "score": 1
-  },
-  {
-   "source": "OpenAlex",
-   "id": "10.1021/acs.langmuir.6c05720",
-   "url": "https://doi.org/10.1021/acs.langmuir.6c05720",
-   "title": "Topological Interlocking and Nanoconfinement Strengthening in Onion Carbon Bulk Materials",
-   "authors": [
-    "Xiao Wang",
-    "Meng Hu",
-    "Xiaoyu Wang",
-    "Yingju Wu",
-    "Lu Shi",
-    "Mengdong Ma",
-    "Guanggui Cheng",
-    "Yun Wang",
-    "Zihe Li",
-    "Zhisheng Zhao"
-   ],
-   "abstract": "Graphite-based bulk materials are intrinsically limited by weak van der Waals interlayer bonding and susceptibility to cleavage along basal planes. Replacing planar layered architectures with curved nanoscale building blocks offers a potential solution, yet consolidating onion carbon nanostructures into dense bulks remains challenging. Here we demonstrate the direct synthesis of onion carbon bulk materials via spark plasma sintering using nanodiamond as an in situ transformable binder. Structural characterizations reveal a bimodal architecture comprising nanodiamond-derived onion carbon particles of 5–12 nm and raw onion carbon scaffolds of 50–190 nm, interconnected by graphene-like multilayers. This architecture gives rise to two synergistic strengthening mechanisms. Topological interlocking arises from the bimodal particle distribution, where small particles fill voids and large particles deflect cracks. Nanoconfinement strengthening originates from the nested closed-shell configuration of onion carbon, where progressive outer-shell contraction dissipates energy while rigid inner cores maintain structural integrity under loading. This work establishes a universal pathway for engineering high-performance van der Waals bulk materials by replacing planar layered architectures with nested nanoscale building blocks.",
-   "venue": "Langmuir",
-   "created": "2026-12-02T00:00:00",
-   "published": "2026-12-01",
-   "doi": "10.1021/acs.langmuir.6c05720",
-   "_key": "10.1021/acs.langmuir.6c05720",
-   "score": 0
-  },
-  {
-   "source": "Crossref",
-   "id": "10.1038/s41377-026-02543-8",
-   "url": "https://doi.org/10.1038/s41377-026-02543-8",
-   "title": "Excitation-wavelength engineering boosts ODMR contrast in hBN spin complexes",
-   "authors": [
-    "Zhenxuan He",
-    "Jinshi Xu",
-    "Chuanfeng Li"
-   ],
-   "abstract": "Abstract Selecting the excitation wavelength nearly triples the positive optically detected magnetic resonance contrast of a single hBN spin complex, while dual-colour excitation enables a tunable balance between spin contrast and photostability. These findings establish excitation-wavelength engineering as a simple strategy for optimising quantum sensing with spin defects in van der Waals materials.",
-   "venue": "Light: Science &amp; Applications",
-   "created": "2026-12-02T00:03:32Z",
-   "published": "2026-12-2",
-   "doi": "10.1038/s41377-026-02543-8",
-   "_key": "10.1038/s41377-026-02543-8",
-   "score": 0
-  },
-  {
-   "source": "Crossref",
-   "id": "10.7498/aps.76.20261309",
-   "url": "https://doi.org/10.7498/aps.76.20261309",
-   "title": "Magnetic Flaw Detection using Fiber-Coupled Single Micron-Sized Diamond with NV Centers",
-   "authors": [
-    "FANG Die",
-    "XIE Han",
-    "YAO Ziyang",
-    "GUO Yurui",
-    "XIE Liangkang",
-    "FAN Jingwei",
-    "CHEN Bing"
-   ],
-   "abstract": "",
-   "venue": "Acta Physica Sinica",
-   "created": "2026-12-02T09:07:01Z",
-   "published": "2027",
-   "doi": "10.7498/aps.76.20261309",
-   "_key": "10.7498/aps.76.20261309",
-   "score": 0
-  }
- ]
+ "arxiv_new": [],
+ "journal_new": []
 }
