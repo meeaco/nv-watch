@@ -1,13 +1,17 @@
 # NV watch digest 2026-12-04
 
-Generated 2026-12-04T02:01:58+00:00 UTC. Search window 2026-11-29T02:01+00:00 → 2026-12-04T02:01+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-04T03:36:52+00:00 UTC. Search window 2026-11-29T03:36+00:00 → 2026-12-04T03:36+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 0 hits of 275 scanned; arXiv-OAI: ok, 5 hits; arXiv-API: FAILED – GET failed: https://export.arxiv.org/api/query?search_query=%28abs%3A%22nitrogen-vacancy%22+OR+ti%3A%22nitrogen-vacancy%22+OR+abs%3A%22nitrogen+vacancy%22+OR+abs%3A%22NV+center%22+OR+abs%3A%22NV+centers%22+OR+abs%3A%22NV+centre%22+OR+abs%3A%22NV+centres%22+OR+abs%3A%22NV+ensemble%22%29+AND+submitted; Crossref: ok, 12 hits; OpenAlex: ok, 57 hits; arXiv: ok, 5 hits
+Sources: arXiv-RSS: ok, 0 hits of 275 scanned; arXiv-OAI: ok, 6 hits; arXiv-API: ok, 5 hits; Crossref: ok, 12 hits; OpenAlex: ok, 57 hits; arXiv: ok, 6 hits
 
-arXiv announcement covered by RSS: 2026-12-03. Journal abstracts back-filled: 0/1 (Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque).
-Run: https://github.com/meeaco/nv-watch/actions/runs/47248393481
+arXiv announcement covered by RSS: 2026-12-03. Journal abstracts back-filled: 0/0.
+Run: https://github.com/meeaco/nv-watch/actions/runs/47260486054
 
-## arXiv (0 new)
+## arXiv (1 new)
+
+### [Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations](https://arxiv.org/abs/2612.05313)
+- Bohan Zhang et al. (5 authors) · arXiv:2612.05313 · physics.chem-ph (cats: physics.chem-ph) · submitted 2026-12-03 · relevance score 0 · found by arXiv-OAI+arXiv-API
+- Abstract: We present a spin-orbit state-interaction approach within spin-adapted open-shell time-dependent density functional theory. Building on our earlier treatment of spin-conserving and spin-flip-up excitations, we extend the framework to include spin-flip-down states obtained from XSF-TDA. Within the Tamm-Dancoff approximation, these low-spin states are combined with X-TDA states from a common high-spin reference, enabling spin-orbit mixing across all three spin sectors. The approach is assessed through excitation energies and fine-structure splittings of heavy-element systems, molecular spin-orbit coupling constants, and an exploratory application to nitrogen-vacancy clusters. The benchmarks demonstrate its applicability to both spin-orbit-coupled spectra and interstate couplings, with improved coupling constants for selected diradicals and carbonyl compounds relative to conventional TDA. The combined X-TDA/XSF-TDA framework thus offers opportunities for studying molecular photophysics and spin defects in quantum information science.
 
 ## Journals (3 new)
 
