@@ -1,28 +1,28 @@
 {
- "generated_utc": "2026-12-04T03:36:52+00:00",
+ "generated_utc": "2026-12-04T05:17:34+00:00",
  "date": "2026-12-04",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/47260486054",
- "arxiv_announcement": "2026-12-03",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/47272762309",
+ "arxiv_announcement": "2026-12-04",
  "abstract_backfill": {
   "missing": 0,
   "filled": 0,
   "errors": []
  },
  "search_window_utc": [
-  "2026-11-29T03:36+00:00",
-  "2026-12-04T03:36+00:00"
+  "2026-11-29T05:17+00:00",
+  "2026-12-04T05:17+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
    "hits": 0,
-   "secs": 15,
-   "scanned": 275
+   "secs": 14,
+   "scanned": 0
   },
   "arXiv-OAI": {
    "ok": true,
    "hits": 6,
-   "secs": 50
+   "secs": 55
   },
   "arXiv-API": {
    "ok": true,
