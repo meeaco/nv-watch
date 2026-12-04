@@ -1,0 +1,121 @@
+{
+ "generated_utc": "2026-12-04T02:01:58+00:00",
+ "date": "2026-12-04",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/47248393481",
+ "arxiv_announcement": "2026-12-03",
+ "abstract_backfill": {
+  "missing": 1,
+  "filled": 0,
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
+ },
+ "search_window_utc": [
+  "2026-11-29T02:01+00:00",
+  "2026-12-04T02:01+00:00"
+ ],
+ "sources": {
+  "arXiv-RSS": {
+   "ok": true,
+   "hits": 0,
+   "secs": 15,
+   "scanned": 275
+  },
+  "arXiv-OAI": {
+   "ok": true,
+   "hits": 5,
+   "secs": 54
+  },
+  "arXiv-API": {
+   "ok": false,
+   "error": "GET failed: https://export.arxiv.org/api/query?search_query=%28abs%3A%22nitrogen-vacancy%22+OR+ti%3A%22nitrogen-vacancy%22+OR+abs%3A%22nitrogen+vacancy%22+OR+abs%3A%22NV+center%22+OR+abs%3A%22NV+centers%22+OR+abs%3A%22NV+centre%22+OR+abs%3A%22NV+centres%22+OR+abs%3A%22NV+ensemble%22%29+AND+submitted",
+   "secs": 67
+  },
+  "Crossref": {
+   "ok": true,
+   "hits": 12,
+   "secs": 23
+  },
+  "OpenAlex": {
+   "ok": true,
+   "hits": 57,
+   "secs": 1
+  },
+  "arXiv": {
+   "ok": true,
+   "hits": 5
+  }
+ },
+ "arxiv_new": [],
+ "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1021/jacs.6c14631",
+   "url": "https://doi.org/10.1021/jacs.6c14631",
+   "title": "Triangulene-Based Diradicals as a Blueprint for Molecular Quantum Platforms with Optical Addressability and Long Spin Coherence Times",
+   "authors": [
+    "Arup Sarkar",
+    "Cathal Hogan",
+    "C. Ryan",
+    "Lorenzo A. Mariano",
+    "Alessandro Lunghi"
+   ],
+   "abstract": "The identification of molecules that combine long spin coherence times and efficient spin-optical interfaces, ideally at room temperature, could unlock the full potential of molecular quantum technology. By means of advanced first-principles methods, we here unravel the electronic structure for triangulene (1), its aza-cation derivative (2), and the crystal of 2,6,10-tri-tert-butyl-4,8,12-trimesityl-triangulene (3), and show that these organic diradicals possess a triplet ground state well separated from the first singlet excited state approaching 0.5 eV, closely resembling solid-state defects like nitrogen-vacancy centers. In addition, we compute spin decoherence times due to the interaction with phonons and surrounding nuclear spins, showing that a deuterated molecule of 3 in a nuclear-spin-free environment would support T2 = 0.2 ms at 10 K. Importantly, we show that the engineering of specific low-energy vibrations could significantly improve T2 toward the limit imposed by the molecular core spin relaxation, here estimated to be as long as T1 = 27 ms at 300 K for 2. Finally, we compute two-phonon contributions to intersystem crossing at 300 K for 2 as a luminescent prototype and find that it is highly spin-selective, supporting the possibility of engineering optical readout and spin initialization. These results advance a unified first-principles theoretical foundation of spin decoherence and spin-selective excited-state processes and point to novel chemical design strategies for optically addressable, highly coherent molecular qubits.",
+   "venue": "Journal of the American Chemical Society",
+   "created": "2026-07-11T00:00:00",
+   "published": "2026-12-02",
+   "doi": "10.1021/jacs.6c14631",
+   "_key": "10.1021/jacs.6c14631",
+   "score": 5
+  },
+  {
+   "source": "OpenAlex",
+   "id": "10.1080/1536383x.2026.2770496",
+   "url": "https://doi.org/10.1080/1536383x.2026.2770496",
+   "title": "Morphology modification of organic solar cell by carbon additives: MWCNT-based interpenetrating electrodes and nanodiamonds",
+   "authors": [
+    "Ivan A. Molchanov",
+    "Elena S. Kobeleva",
+    "Olga A. Gurova",
+    "Elena V. Lisitsa",
+    "Alexander V. Okotrub",
+    "Alexey I. Lyamkin",
+    "S. I. Trashkeev",
+    "Leonid V. Kulik"
+   ],
+   "abstract": "Carbon-based additives can effectively enhance the performance of organic photovoltaic cells by modifying the active layer morphology. We report two complementary approaches using carboxylated multi-walled carbon nanotubes (MWCNTs) and nanodiamonds (NDs) in polymer:fullerene devices. Nanohybrids of carboxylated MWCNTs with PEDOT:PSS form a three-dimensional interpenetrating electrode within the hole-transporting layer, resulting in a nearly three-fold increase in power conversion efficiency. The MWCNTs used were synthesized to have a short length of 200–300 nm, designed to prevent device shunting. Drift-diffusion simulations indicate a pronounced enhancement of electron mobility and a significant suppression of bimolecular recombination in the near-cathode region. We interpret these parameter changes as a morphological modification of the active layer, where the MWCNT network weakens Marangoni-driven convection flows during spin-coating and anchors P3HT chains via strong π–π stacking, thereby preventing excessive PCBM accumulation at the bottom of the film. Mode of action of NDs is quite different. Introducing NDs to the active layer lowers the Schottky barrier at aluminum cathode, enhances electron mobility and suppresses hole mobility in near-cathode layer. For optimal ND concentration this interface-driven improvement in electron extraction overcomes the increased bulk recombination losses caused by NDs addition, leading to a net enhancement in device performance.",
+   "venue": "Fullerenes Nanotubes and Carbon Nanostructures",
+   "created": "2026-12-03T00:00:00",
+   "published": "2026-12-02",
+   "doi": "10.1080/1536383x.2026.2770496",
+   "_key": "10.1080/1536383x.2026.2770496",
+   "score": 3
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.diamond.2026.114467",
+   "url": "https://doi.org/10.1016/j.diamond.2026.114467",
+   "title": "Shallow NV centres in diamond produced by precision focused ion beam implantation and etching",
+   "authors": [
+    "Chloe C. Newsom",
+    "Joa Al Yahya",
+    "Jens Fuhrmann",
+    "María José Díaz Sánchez",
+    "Anatole Bach",
+    "Justine Renaud",
+    "Morgan Reveillard",
+    "Alexey Tiranov",
+    "Fedor Jelezko",
+    "Philippe Goldner",
+    "Alexandre Tallaire"
+   ],
+   "abstract": "",
+   "venue": "Diamond and Related Materials",
+   "created": "2026-12-03T22:46:03Z",
+   "published": "2027-2",
+   "doi": "10.1016/j.diamond.2026.114467",
+   "_key": "10.1016/j.diamond.2026.114467",
+   "score": 0
+  }
+ ]
+}

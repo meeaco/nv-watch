@@ -1,12 +1,24 @@
-# NV watch digest 2026-12-03
+# NV watch digest 2026-12-04
 
-Generated 2026-12-03T03:54:34+00:00 UTC. Search window 2026-11-28T03:54+00:00 → 2026-12-03T03:54+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-04T02:01:58+00:00 UTC. Search window 2026-11-29T02:01+00:00 → 2026-12-04T02:01+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 2 hits of 363 scanned; arXiv-OAI: ok, 5 hits; arXiv-API: ok, 5 hits; Crossref: ok, 14 hits; OpenAlex: ok, 54 hits; arXiv: ok, 5 hits
+Sources: arXiv-RSS: ok, 0 hits of 275 scanned; arXiv-OAI: ok, 5 hits; arXiv-API: FAILED – GET failed: https://export.arxiv.org/api/query?search_query=%28abs%3A%22nitrogen-vacancy%22+OR+ti%3A%22nitrogen-vacancy%22+OR+abs%3A%22nitrogen+vacancy%22+OR+abs%3A%22NV+center%22+OR+abs%3A%22NV+centers%22+OR+abs%3A%22NV+centre%22+OR+abs%3A%22NV+centres%22+OR+abs%3A%22NV+ensemble%22%29+AND+submitted; Crossref: ok, 12 hits; OpenAlex: ok, 57 hits; arXiv: ok, 5 hits
 
-arXiv announcement covered by RSS: 2026-12-02. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/47031203834
+arXiv announcement covered by RSS: 2026-12-03. Journal abstracts back-filled: 0/1 (Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque).
+Run: https://github.com/meeaco/nv-watch/actions/runs/47248393481
 
 ## arXiv (0 new)
 
-## Journals (0 new)
+## Journals (3 new)
+
+### [Triangulene-Based Diradicals as a Blueprint for Molecular Quantum Platforms with Optical Addressability and Long Spin Coherence Times](https://doi.org/10.1021/jacs.6c14631)
+- Arup Sarkar et al. (5 authors) · Journal of the American Chemical Society · created 2026-07-11 · published 2026-12-02 · via OpenAlex · relevance score 5
+- Abstract: The identification of molecules that combine long spin coherence times and efficient spin-optical interfaces, ideally at room temperature, could unlock the full potential of molecular quantum technology. By means of advanced first-principles methods, we here unravel the electronic structure for triangulene (1), its aza-cation derivative (2), and the crystal of 2,6,10-tri-tert-butyl-4,8,12-trimesityl-triangulene (3), and show that these organic diradicals possess a triplet ground state well separated from the first singlet excited state approaching 0.5 eV, closely resembling solid-state defects like nitrogen-vacancy centers. In addition, we compute spin decoherence times due to the interaction with phonons and surrounding nuclear spins, showing that a deuterated molecule of 3 in a nuclear-spin-free environment would support T2 = 0.2 ms at 10 K. Importantly, we show that the engineering of specific low-energy vibrations could significantly improve T2 toward the limit imposed by the molecular core spin relaxation, here estimated to be as long as T1 = 27 ms at 300 K for 2. Finally, we compute two-phonon contributions to intersystem crossing at 300 K for 2 as a luminescent prototype and find that it is highly spin-selective, supporting the possibility of engineering optical readout and spin initialization. These results advance a unified first-principles theoretical foundation of spin decoherence and spin-selective excited-state processes and point to novel chemical design strategies for optically addressable, highly coherent molecular qubits.
+
+### [Morphology modification of organic solar cell by carbon additives: MWCNT-based interpenetrating electrodes and nanodiamonds](https://doi.org/10.1080/1536383x.2026.2770496)
+- Ivan A. Molchanov et al. (8 authors) · Fullerenes Nanotubes and Carbon Nanostructures · created 2026-12-03 · published 2026-12-02 · via OpenAlex · relevance score 3
+- Abstract: Carbon-based additives can effectively enhance the performance of organic photovoltaic cells by modifying the active layer morphology. We report two complementary approaches using carboxylated multi-walled carbon nanotubes (MWCNTs) and nanodiamonds (NDs) in polymer:fullerene devices. Nanohybrids of carboxylated MWCNTs with PEDOT:PSS form a three-dimensional interpenetrating electrode within the hole-transporting layer, resulting in a nearly three-fold increase in power conversion efficiency. The MWCNTs used were synthesized to have a short length of 200–300 nm, designed to prevent device shunting. Drift-diffusion simulations indicate a pronounced enhancement of electron mobility and a significant suppression of bimolecular recombination in the near-cathode region. We interpret these parameter changes as a morphological modification of the active layer, where the MWCNT network weakens Marangoni-driven convection flows during spin-coating and anchors P3HT chains via strong π–π stacking, thereby preventing excessive PCBM accumulation at the bottom of the film. Mode of action of NDs is quite different. Introducing NDs to the active layer lowers the Schottky barrier at aluminum cathode, enhances electron mobility and suppresses hole mobility in near-cathode layer. For optimal ND concentration this interface-driven improvement in electron extraction overcomes the increased bulk recombination losses caused by NDs addition, leading to a net enhancement in device performance.
+
+### [Shallow NV centres in diamond produced by precision focused ion beam implantation and etching](https://doi.org/10.1016/j.diamond.2026.114467)
+- Chloe C. Newsom et al. (11 authors) · Diamond and Related Materials · created 2026-12-03 · published 2027-2 · via Crossref · relevance score 0
+- Abstract: (not provided by any index)
