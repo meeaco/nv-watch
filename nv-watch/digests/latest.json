@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T05:17:34+00:00",
- "date": "2026-12-04",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/47272762309",
- "arxiv_announcement": "2026-12-04",
+ "generated_utc": "2026-12-05T09:10:49+00:00",
+ "date": "2026-12-05",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/47502876944",
+ "arxiv_announcement": "2026-12-05",
  "abstract_backfill": {
   "missing": 0,
   "filled": 0,
   "errors": []
  },
  "search_window_utc": [
-  "2026-11-29T05:17+00:00",
-  "2026-12-04T05:17+00:00"
+  "2026-11-30T09:10+00:00",
+  "2026-12-05T09:10+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -21,18 +21,18 @@
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 6,
-   "secs": 55
+   "hits": 5,
+   "secs": 65
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 5,
+   "hits": 4,
    "secs": 11
   },
   "Crossref": {
    "ok": true,
-   "hits": 12,
-   "secs": 22
+   "hits": 13,
+   "secs": 17
   },
   "OpenAlex": {
    "ok": true,
@@ -41,106 +41,66 @@
   },
   "arXiv": {
    "ok": true,
-   "hits": 6
+   "hits": 5
   }
  },
- "arxiv_new": [
-  {
-   "source": "arXiv",
-   "id": "2612.05313",
-   "url": "https://arxiv.org/abs/2612.05313",
-   "title": "Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations",
-   "authors": [
-    "Bohan Zhang",
-    "Hewang Zhao",
-    "Longfei Chang",
-    "Wei-Hai Fang",
-    "Zhendong Li"
-   ],
-   "abstract": "We present a spin-orbit state-interaction approach within spin-adapted open-shell time-dependent density functional theory. Building on our earlier treatment of spin-conserving and spin-flip-up excitations, we extend the framework to include spin-flip-down states obtained from XSF-TDA. Within the Tamm-Dancoff approximation, these low-spin states are combined with X-TDA states from a common high-spin reference, enabling spin-orbit mixing across all three spin sectors. The approach is assessed through excitation energies and fine-structure splittings of heavy-element systems, molecular spin-orbit coupling constants, and an exploratory application to nitrogen-vacancy clusters. The benchmarks demonstrate its applicability to both spin-orbit-coupled spectra and interstate couplings, with improved coupling constants for selected diradicals and carbonyl compounds relative to conventional TDA. The combined X-TDA/XSF-TDA framework thus offers opportunities for studying molecular photophysics and spin defects in quantum information science.",
-   "primary_category": "physics.chem-ph",
-   "categories": [
-    "physics.chem-ph"
-   ],
-   "published": "2026-12-03",
-   "updated": "2026-12-04",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 0
-  }
- ],
+ "arxiv_new": [],
  "journal_new": [
   {
    "source": "OpenAlex",
-   "id": "10.1021/jacs.6c14631",
-   "url": "https://doi.org/10.1021/jacs.6c14631",
-   "title": "Triangulene-Based Diradicals as a Blueprint for Molecular Quantum Platforms with Optical Addressability and Long Spin Coherence Times",
+   "id": "10.1103/3r91-nhyg",
+   "url": "https://doi.org/10.1103/3r91-nhyg",
+   "title": "Spin dynamics from atomistic quantum simulations",
    "authors": [
-    "Arup Sarkar",
-    "Cathal Hogan",
-    "C. Ryan",
-    "Lorenzo A. Mariano",
-    "Alessandro Lunghi"
+    "Enrico Drigo",
+    "Marquis M. McMillan",
+    "Benjamin Pingault",
+    "Yinan Dong",
+    "F. Joseph Heremans",
+    "D. D. Awschalom",
+    "Giulia Galli"
    ],
-   "abstract": "The identification of molecules that combine long spin coherence times and efficient spin-optical interfaces, ideally at room temperature, could unlock the full potential of molecular quantum technology. By means of advanced first-principles methods, we here unravel the electronic structure for triangulene (1), its aza-cation derivative (2), and the crystal of 2,6,10-tri-tert-butyl-4,8,12-trimesityl-triangulene (3), and show that these organic diradicals possess a triplet ground state well separated from the first singlet excited state approaching 0.5 eV, closely resembling solid-state defects like nitrogen-vacancy centers. In addition, we compute spin decoherence times due to the interaction with phonons and surrounding nuclear spins, showing that a deuterated molecule of 3 in a nuclear-spin-free environment would support T2 = 0.2 ms at 10 K. Importantly, we show that the engineering of specific low-energy vibrations could significantly improve T2 toward the limit imposed by the molecular core spin relaxation, here estimated to be as long as T1 = 27 ms at 300 K for 2. Finally, we compute two-phonon contributions to intersystem crossing at 300 K for 2 as a luminescent prototype and find that it is highly spin-selective, supporting the possibility of engineering optical readout and spin initialization. These results advance a unified first-principles theoretical foundation of spin decoherence and spin-selective excited-state processes and point to novel chemical design strategies for optically addressable, highly coherent molecular qubits.",
-   "venue": "Journal of the American Chemical Society",
-   "created": "2026-07-11T00:00:00",
-   "published": "2026-12-02",
-   "doi": "10.1021/jacs.6c14631",
-   "_key": "10.1021/jacs.6c14631",
+   "abstract": "Optically active solid-state spin defects are promising candidates for quantum applications, however a unified theoretical framework to predict their spin dynamics at high temperatures is not yet available. Here, using Kubo linear–response theory, we derive expressions of spin-lattice and decoherence times (T_1) and (T_2) in terms of correlation functions of spin–lattice couplings. We then evaluate (T_1) and (T_2) from molecular dynamics and spin–lattice interaction time–series generated by state–of–the–art machine learning models trained on {} data. Finally we measure (T_1) times for the NV center in diamond and compare experimental and theoretical results, showing excellent agreement.",
+   "venue": "Physical Review Letters",
+   "created": "2026-05-08T00:00:00",
+   "published": "2026-12-03",
+   "doi": "10.1103/3r91-nhyg",
+   "_key": "10.1103/3r91-nhyg",
    "score": 5
   },
   {
    "source": "OpenAlex",
-   "id": "10.1080/1536383x.2026.2770496",
-   "url": "https://doi.org/10.1080/1536383x.2026.2770496",
-   "title": "Morphology modification of organic solar cell by carbon additives: MWCNT-based interpenetrating electrodes and nanodiamonds",
+   "id": "10.62311/nesx/rp2dec-01122026",
+   "url": "https://doi.org/10.62311/nesx/rp2dec-01122026",
+   "title": "Learning Where to Measure Next in Quantum Spin Noise Spectroscopy",
    "authors": [
-    "Ivan A. Molchanov",
-    "Elena S. Kobeleva",
-    "Olga A. Gurova",
-    "Elena V. Lisitsa",
-    "Alexander V. Okotrub",
-    "Alexey I. Lyamkin",
-    "S. I. Trashkeev",
-    "Leonid V. Kulik"
+    "Murali Krishna Pasupuleti"
    ],
-   "abstract": "Carbon-based additives can effectively enhance the performance of organic photovoltaic cells by modifying the active layer morphology. We report two complementary approaches using carboxylated multi-walled carbon nanotubes (MWCNTs) and nanodiamonds (NDs) in polymer:fullerene devices. Nanohybrids of carboxylated MWCNTs with PEDOT:PSS form a three-dimensional interpenetrating electrode within the hole-transporting layer, resulting in a nearly three-fold increase in power conversion efficiency. The MWCNTs used were synthesized to have a short length of 200–300 nm, designed to prevent device shunting. Drift-diffusion simulations indicate a pronounced enhancement of electron mobility and a significant suppression of bimolecular recombination in the near-cathode region. We interpret these parameter changes as a morphological modification of the active layer, where the MWCNT network weakens Marangoni-driven convection flows during spin-coating and anchors P3HT chains via strong π–π stacking, thereby preventing excessive PCBM accumulation at the bottom of the film. Mode of action of NDs is quite different. Introducing NDs to the active layer lowers the Schottky barrier at aluminum cathode, enhances electron mobility and suppresses hole mobility in near-cathode layer. For optimal ND concentration this interface-driven improvement in electron extraction overcomes the increased bulk recombination losses caused by NDs addition, leading to a net enhancement in device performance.",
-   "venue": "Fullerenes Nanotubes and Carbon Nanostructures",
-   "created": "2026-12-03T00:00:00",
-   "published": "2026-12-02",
-   "doi": "10.1080/1536383x.2026.2770496",
-   "_key": "10.1080/1536383x.2026.2770496",
-   "score": 3
+   "abstract": "A measurement of spin noise samples a volume and a frequency band determined by the sensor geometry and pulse sequence. Choosing the next measurement therefore requires knowing which spectral quantity remains unresolved and which accessible setting can distinguish it. This paper develops a sequential design for estimating the real cross-spectrum of magnetic fluctuations at pairs of nitrogen–vacancy centres in diamond. The design uses calibrated filter responses, uncertainty in local noise power, and elapsed instrument time to rank candidate sensor pairs, frequency bands and readout modes. A closed-form covariance update yields the expected reduction in weighted cross-spectral error per second. For complementary Bell-state measurements, a separate analytical result gives the dwell allocation that minimizes cross-spectral variance and exposes a failure mode of repeated acquisition in a single channel. Published experimental sensitivity measurements provide numerical constraints on protocol choice. Under inverse-square-root averaging, a reported 3.4-fold sensitivity enhancement gives an equal-precision dwell fraction of 0.0865, leaving up to 0.9135 of the baseline dwell available for additional setup before the time advantage disappears. This calculation applies to the measured single-spin task. Its transfer to cross-spectral mapping requires pair-specific calibration. A prospective, session-blocked comparison specifies how to test the design against fixed scans and uncertainty-only acquisition using independently measured reference contrasts. The contribution is a decision rule that connects spatial choice to spectral identifiability and makes its predicted advantage experimentally falsifiable. Keywords: quantum spin noise spectroscopy, nitrogen–vacancy centres, cross-spectral density, spatially correlated noise, Bell-state coherence, filter functions, Bayesian experimental design, sequential acquisition, nuisance parameters, uncertainty calibration, adaptive stopping, quantum metrology.",
+   "venue": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+   "created": "2026-12-04T00:00:00",
+   "published": "2026-12-01",
+   "doi": "10.62311/nesx/rp2dec-01122026",
+   "_key": "10.62311/nesx/rp2dec-01122026",
+   "score": 1
   },
   {
    "source": "Crossref",
-   "id": "10.1016/j.diamond.2026.114467",
-   "url": "https://doi.org/10.1016/j.diamond.2026.114467",
-   "title": "Shallow NV centres in diamond produced by precision focused ion beam implantation and etching",
+   "id": "10.1088/1674-1056/aeca22",
+   "url": "https://doi.org/10.1088/1674-1056/aeca22",
+   "title": "Complete analysis of hyperentangled five-photon cluster states assisted by single-sided diamond nitrogen-vacancy center cavity systems",
    "authors": [
-    "Chloe C. Newsom",
-    "Joa Al Yahya",
-    "Jens Fuhrmann",
-    "María José Díaz Sánchez",
-    "Anatole Bach",
-    "Justine Renaud",
-    "Morgan Reveillard",
-    "Alexey Tiranov",
-    "Fedor Jelezko",
-    "Philippe Goldner",
-    "Alexandre Tallaire"
+    "Qian Liu",
+    "Yang-Yang Wang",
+    "Tian-Hui Qiu",
+    "Xiao-Long Zhao"
    ],
-   "abstract": "",
-   "venue": "Diamond and Related Materials",
-   "created": "2026-12-03T22:46:03Z",
-   "published": "2027-2",
-   "doi": "10.1016/j.diamond.2026.114467",
-   "_key": "10.1016/j.diamond.2026.114467",
+   "abstract": "Abstract Hyperentangled cluster states combine high information capacity with strong stability, which makes their complete analysis an important task for quantum computation and quantum communication. Here, we propose a complete analysis scheme for the 1024 polarization-spatial hyperentangled five-photon cluster states, exploiting the coupling between nitrogen-vacancy centers in diamond and single-sided cavities. Building on the established error-heralded framework, we simplify the analysis of hyperentangled five-photon cluster states to that of hyperentangled Bell states and three-photon hyperentangled GHZ states. Complete discrimination of all 1024 hyperentangled cluster states is then realized through independent, complete Bell-state and GHZ-state analyses in both the polarization and spatial-mode degrees of freedom. As the failure events have already been discarded by the detectors of the error-heralded module, our scheme achieves unit fidelity in theory. It is therefore expected to advance hyperparallel quantum computation and benefit long-distance, high-capacity quantum communication.",
+   "venue": "Chinese Physics B",
+   "created": "2026-12-04T10:47:32Z",
+   "published": "2026-12-4",
+   "doi": "10.1088/1674-1056/aeca22",
+   "_key": "10.1088/1674-1056/aeca22",
    "score": 0
   }
  ]
