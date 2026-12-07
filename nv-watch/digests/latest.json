@@ -1,49 +1,165 @@
 {
- "generated_utc": "2026-12-06T13:36:33+00:00",
- "date": "2026-12-06",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/47655961848",
- "arxiv_announcement": "2026-12-06",
+ "generated_utc": "2026-12-07T09:53:48+00:00",
+ "date": "2026-12-07",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/47794594832",
+ "arxiv_announcement": "2026-12-07",
  "abstract_backfill": {
-  "missing": 0,
+  "missing": 1,
   "filled": 0,
-  "errors": []
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
  },
  "search_window_utc": [
-  "2026-12-01T13:36+00:00",
-  "2026-12-06T13:36+00:00"
+  "2026-12-02T09:53+00:00",
+  "2026-12-07T09:53+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
-   "hits": 0,
-   "secs": 13,
-   "scanned": 0
+   "hits": 3,
+   "secs": 14,
+   "scanned": 302
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 5,
-   "secs": 44
+   "hits": 4,
+   "secs": 47
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 1,
+   "hits": 4,
    "secs": 11
   },
   "Crossref": {
    "ok": true,
-   "hits": 9,
-   "secs": 23
+   "hits": 7,
+   "secs": 33
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 49,
-   "secs": 1
+   "hits": 48,
+   "secs": 2
   },
   "arXiv": {
    "ok": true,
-   "hits": 5
+   "hits": 4
   }
  },
- "arxiv_new": [],
- "journal_new": []
+ "arxiv_new": [
+  {
+   "source": "arXiv",
+   "id": "2612.06470",
+   "url": "https://arxiv.org/abs/2612.06470",
+   "title": "Counting Quantum Emitters by Spatial Number and Brightness Analysis",
+   "authors": [
+    "Alex H. Rubin",
+    "Pranta Saha",
+    "Nathan R. Gonzalez",
+    "Liam Hofmann",
+    "Amith Varambally",
+    "Ahaan Shetty",
+    "Clemens Todt",
+    "Scott Dhuey",
+    "Gabriel Puebla-Hellmann",
+    "Zhipan Wang",
+    "Norman Y. Yao",
+    "Marina Radulaski"
+   ],
+   "abstract": "Determining the number of quantum emitters in an ensemble is essential for optimizing fabrication processes and for ensemble-based quantum technologies, yet existing approaches either fail beyond a few emitters or require external calibration. Inspired by Number and Brightness (N&B) analysis in fluorescence microscopy, we introduce spatial N&B (sN&B) to estimate the number of solid-state quantum emitters without an absolute single-emitter brightness reference. Whereas traditional N&B counts luminescent particles from temporal fluctuations, sN&B uses the random variation in emitter number among many nominally identical ensembles. Assuming Poisson-distributed emitter counts, the mean and variance of ensemble brightness provide an estimate of mean occupancy from a photoluminescence dataset alone. We derive the effects of emitter brightness variation and instrumental noise, providing a practical framework for implementing sN&B. We explore sN&B in three types of color center devices: low-occupancy diamond nanopillars, moderate-occupancy silicon carbide nanopillars and high-occupancy diamond anvil cells. First, we benchmark sN&B against optically detected magnetic resonance emitter counts in low-occupancy nitrogen-vacancy (NV) ensembles in commercial diamond nanopillars developed for quantum sensing. We then apply sN&B to NV ensembles in 4H silicon carbide nanopillars fabricated to investigate light extraction. The approach allows us to estimate NV density and formation yield for ensembles of tens to hundreds of emitters, in previously unstudied types of samples. Finally, we investigate extension to optically defined NV ensembles on flat diamond anvil surfaces prepared for diamond-anvil-cell experiments. Together, these studies identify the conditions under which sN&B gives reliable emitter counts in nanostructures and on unpatterned substrates.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "quant-ph"
+   ],
+   "published": "2026-12-03",
+   "updated": "2026-12-07",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 8
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.07218",
+   "url": "https://arxiv.org/abs/2612.07218",
+   "title": "Probing three-dimensional magnetic configurations in a chiral nanostructure with scanning probe microscopy",
+   "authors": [
+    "Pamela Morales-Fern\\'andez",
+    "Hayden Jeffrey Binger",
+    "Sandra Ruiz-G\\'omez",
+    "Jorge Marqu\\'es-March\\'an",
+    "Iason Konstantinos-Douveas",
+    "Robert Kraft",
+    "Markus K\\\"onig",
+    "Nubia Caroca-Canales",
+    "Dieter Suess",
+    "Uri Vool",
+    "Claas Abert",
+    "Amalio Fern\\'andez-Pacheco",
+    "Claire Donnelly"
+   ],
+   "abstract": "The patterning of three-dimensional (3D) magnetic nanostructures offers an alternative approach to stabilising topological spin textures and controlling emergent phenomena. In helical nanostructures, the geometric chirality can lead to the emergence of chiral spin textures and non-reciprocal dynamics, phenomena that are commonly associated with intrinsically chiral materials. However, their investigation has mainly been performed with large-scale facility techniques such as synchrotron X-ray and transmission electron microscopy. Here, we harness lab-based scanning probe microscopy to explore the structure and stability of textures within double helix nanostructures. By mapping the stray field with magnetic force microscopy and nitrogen vacancy magnetometry, we observe helical surface charges that allow for the identification of the single domain states. Moreover, such helices can stabilise ``locked domain walls'', a magnetostatically bound state in the 3D nanostructure which leads to topological stray fields. We harness the rotational symmetry of the helix to probe the three-dimensional stray field surrounding this bound state, identifying its dipole-like structure. By applying magnetic fields in 3D, we confirm the coupled nature of the domain walls and reveal a highly anisotropic susceptibility in three dimensions. These results not only shed light into a fully 3D magnetic state, but also demonstrate that scanning probe microscopy offers a feasible, lab-based approach for the exploration of free-standing magnetic nanostructures.",
+   "primary_category": "cond-mat.mes-hall",
+   "categories": [
+    "cond-mat.mes-hall"
+   ],
+   "published": "2026-12-04",
+   "updated": "2026-12-07",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 4
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.07405",
+   "url": "https://arxiv.org/abs/2612.07405",
+   "title": "Hyperfine-mediated electronic readout of the $^{229}$Th isomer in a solid-state nuclear clock",
+   "authors": [
+    "Lino M. C. Pereira"
+   ],
+   "abstract": "The $^{229}$Th isomer has an unusually low energy that can be excited from the nuclear ground state using laser light. For compact frequency references based on this transition, the nuclear excitation has to be detected in the small active volume of a solid-state device. In this Perspective, we propose and evaluate a mechanism for electronic readout, in which the nucleus is probed through its hyperfine interaction with a paramagnetic defect in the solid. Since the nuclear ground state and the isomer have different spins and moments, they produce different electronic magnetic-resonance spectra. The isomer population could therefore be measured by electron paramagnetic resonance or, for a defect with a suitable optical cycle, by optically detected magnetic resonance. We examine the effects of crystal fields, electric-field gradients, and broadening, under conditions that are realistic for solid-state spin sensing. In addition, we find that exciting the nucleus with a selected energy that preferentially transfers population between certain nuclear sublevels, can give a larger electronic response per transferred nucleus than after complete redistribution. Based on these spectral and population requirements, we compare candidate sensing defects and the corresponding detection methods. A conceptual device, based on a fluoride optical resonator coupled to a superconducting microresonator, illustrates how nuclear excitation and electronic detection could be implemented in practice. Finally, we discuss the first experiments needed to establish electronic readout of the nuclear state.",
+   "primary_category": "cond-mat.mes-hall",
+   "categories": [
+    "cond-mat.mes-hall"
+   ],
+   "published": "2026-12-04",
+   "updated": "2026-12-07",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 0
+  }
+ ],
+ "journal_new": [
+  {
+   "source": "Crossref",
+   "id": "10.2184/lsj.53.1_26",
+   "url": "https://doi.org/10.2184/lsj.53.1_26",
+   "title": "Generation of Nitrogen-Vacancy (NV) Centers in Diamonds by Ultrashort Laser Pulse Irradiation 超短パルスレーザー照射によるダイヤモンド窒素－空孔中心の形成",
+   "authors": [
+    "Masanori FUJIWARA",
+    "Norikazu MIZUOCHI"
+   ],
+   "abstract": "",
+   "venue": "The Review of Laser Engineering",
+   "created": "2026-12-06T22:11:33Z",
+   "published": "2025",
+   "doi": "10.2184/lsj.53.1_26",
+   "_key": "10.2184/lsj.53.1_26",
+   "score": 0
+  }
+ ]
 }
