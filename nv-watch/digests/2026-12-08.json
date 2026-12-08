@@ -1,0 +1,234 @@
+{
+ "generated_utc": "2026-12-08T11:54:02+00:00",
+ "date": "2026-12-08",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/48054206486",
+ "arxiv_announcement": "2026-12-08",
+ "abstract_backfill": {
+  "missing": 0,
+  "filled": 0,
+  "errors": []
+ },
+ "search_window_utc": [
+  "2026-12-03T11:54+00:00",
+  "2026-12-08T11:54+00:00"
+ ],
+ "sources": {
+  "arXiv-RSS": {
+   "ok": true,
+   "hits": 6,
+   "secs": 14,
+   "scanned": 480
+  },
+  "arXiv-OAI": {
+   "ok": true,
+   "hits": 9,
+   "secs": 48
+  },
+  "arXiv-API": {
+   "ok": true,
+   "hits": 7,
+   "secs": 12
+  },
+  "Crossref": {
+   "ok": true,
+   "hits": 4,
+   "secs": 38
+  },
+  "OpenAlex": {
+   "ok": true,
+   "hits": 47,
+   "secs": 1
+  },
+  "arXiv": {
+   "ok": true,
+   "hits": 9
+  }
+ },
+ "arxiv_new": [
+  {
+   "source": "arXiv",
+   "id": "2612.09669",
+   "url": "https://arxiv.org/abs/2612.09669",
+   "title": "Nuclear hyperpolarization through a coupled spin-1 and spin-1/2 electron pair: analytical theory for NV-P$_1$ centers in diamond",
+   "authors": [
+    "Shubham Kumar Debadatta",
+    "Suraj Halder",
+    "Sheetal Kumar Jain"
+   ],
+   "abstract": "Optically pumped nitrogen-vacancy (NV) centers in diamond can hyperpolarize $^{13}$C nuclei at room temperature. Near $51$~mT the electron transitions of an NV center and a nearby substitutional-nitrogen (P$_1$) center cross, and at this level anti-crossing the dipolar-coupled pair polarizes the nuclei with no microwave irradiation. This transfer has been observed and simulated, but it has remained unclear which interaction sets the resonance field and which one drives the transfer. We answer both questions analytically for an NV-P$_1$-$^{13}$C cluster, using an effective Hamiltonian that is solved in closed form and confirmed by exact simulations. The treatment applies to any spin-1 and spin-1/2 electron pair at such a level anti-crossing. The transfer is resonant at two matching fields, which polarize the nucleus with opposite sign. Two parts of the NV-P$_1$ dipolar coupling remain effective at the anti-crossing. The secular part only shifts the two matching fields together, and the double-quantum part drives the transfer. The strength of this double-quantum part relative to the effective nuclear Larmor frequency decides whether a matching field exists and sets the separation of the matching fields and the extent, rate, and line width of the polarization transfer. In an ensemble of randomly oriented pairs at a given separation the secular and double-quantum parts vary together with orientation, so their effects on the matching fields largely compensate for the high-field line and add for the low-field one. The ensemble therefore shows a sharp high-field line and a broad low-field line.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "quant-ph"
+   ],
+   "published": "2026-12-06",
+   "updated": "2026-12-08",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 5
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.10135",
+   "url": "https://arxiv.org/abs/2612.10135",
+   "title": "Quantifying microwave-heating-induced spin-control errors in boron-doped diamond devices",
+   "authors": [
+    "Masato Koga",
+    "Jinhyeok Chang",
+    "Eikichi Kimura",
+    "Eunsang Lee",
+    "Masahiro Ohkuma",
+    "Ryo Matsumoto",
+    "Yoshihiko Takano",
+    "Junghyun Lee",
+    "Keigo Arai"
+   ],
+   "abstract": "Microwave self-heating in integrated spin-control circuits can shift spin-resonance frequencies and introduce errors in coherent quantum operations. Here, we quantify these errors in a boron-doped diamond (BDD) microwave circuit using a thermal model constrained by experimental data. Published Ramsey data acquired under 25 heating conditions constrain the effective thermal conductance of a one-node model, while new Rabi measurements reveal waiting-time-dependent changes in the driven-spin response after microwave loading. Using microwave powers measured at the antenna input, we calculate the time-dependent nitrogen-vacancy (NV) resonance shifts and the resulting reference-relative average gate infidelity by exact time-ordered spin propagation. The BDD model predicts that an illustrative error target of $10^{-3}$% per operation is met without additional waiting across the evaluated conditions, whereas a target of $10^{-4}$% requires up to approximately 0.1 $\\mu$s of waiting for longer pulses. These predictions extrapolate the published 2-10 $\\mu$s Ramsey calibration to sub-microsecond pulses and require direct experimental validation. The calculated error maps connect microwave-drive conditions and sequence timing to coherent-control errors in integrated diamond devices.",
+   "primary_category": "physics.app-ph",
+   "categories": [
+    "physics.app-ph",
+    "physics.ins-det",
+    "quant-ph"
+   ],
+   "published": "2026-12-07",
+   "updated": "2026-12-08",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 3
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.10118",
+   "url": "https://arxiv.org/abs/2612.10118",
+   "title": "Correlated Excited States of Solid-State Spin Defects from Quantum Defect Embedding Theory with a Semistochastic Heat-Bath Configuration Interaction Solver",
+   "authors": [
+    "Shimin Zhang",
+    "Dong-Rong Wu",
+    "Haejung Koh",
+    "Erik Alfredo Perez",
+    "Matthew Otten",
+    "Yuan Ping"
+   ],
+   "abstract": "Predicting excited states of solid-state spin defects from first principles requires balancing strong local electron correlation with the dynamical dielectric screening of the host crystal, a major challenge for electronic-structure methods. Quantum defect embedding theory (QDET) addresses this by combining correlated wavefunction methods on a defect-centered active space with a GW description of the host crystal, but the systematic convergence of QDET excited states with respect to active-space construction has remained challenging due to its computational cost. We employ semistochastic heat-bath configuration interaction (SHCI) as an efficient impurity solver for QDET, achieving near-full configuration interaction accuracy for active spaces far larger than previously accessible. This enables a systematic comparison of construction strategies beyond conventional energy-based criteria, complemented by wavefunction overlap as a diagnostic for state correspondence and many-body wavefunction convergence. Using the NV$^{-}$ and SiV$^{0}$ centers in diamond as testbeds, we find that within the range of finite active-space sizes tested, localization-only schemes can converge to an incorrect excitation-energy limit by omitting energetically relevant valence bands. Energy-window-based and hierarchical localization-valence-band strategies both recover the correct limit, but the hierarchical scheme yields a cleaner separation between defect-localized and delocalized host states and provides a physically motivated criterion for choosing the localization truncation point. Finally, by incorporating Jahn-Teller distortion of the $^{3}E_u$ excited state, we compare absorption- and emission-based estimates of the zero-phonon line and our SHCI-QDET results are consistent with its assignment to the $^{3}E_u \\to {}^{3}A_{2g}$ transition.",
+   "primary_category": "cond-mat.str-el",
+   "categories": [
+    "cond-mat.mtrl-sci",
+    "cond-mat.str-el"
+   ],
+   "published": "2026-12-06",
+   "updated": "2026-12-08",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI"
+   ],
+   "score": 0
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.10311",
+   "url": "https://arxiv.org/abs/2612.10311",
+   "title": "A selective pulse sequence for implementing associative memory on two qutrites via quantum annealing",
+   "authors": [
+    "I. S. Pichkovskiy",
+    "V. E. Zobov"
+   ],
+   "abstract": "In this work, we examine the implementation of associative memory with quantum annealing on a system of two qutrits. In the perspective of a possible experiment, a system of two spins is assumed: an electron triplet S = 1 and a nitrogen nucleus I = 1 of NV center in diamond. We have found a sequence of selective rotation operators to create a time-dependent effective Hamiltonian for implement the algorithm. We derive formulas for obtaining selective and non-selective rotation operators using rectangular pulses of radio-frequency and microwave fields for nuclear and electron spins, respectively. Computer programs have been written, numerical simulations performed, and optimal parameters determined. It has been established that significant errors arise during the implementation of long selective RF pulses used to control nuclear spins due to the effect of a non resonant RF field on the electron spin. The resulting parasitic phase shift in the electron states can be reduced through the use of virtual Z rotations.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "quant-ph"
+   ],
+   "published": "2026-12-07",
+   "updated": "2026-12-08",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 0
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.10719",
+   "url": "https://arxiv.org/abs/2612.10719",
+   "title": "Optimizing Topological Mode Transfer in NV Centers with Exceptional Points",
+   "authors": [
+    "Shaked Oz",
+    "Adi Pick"
+   ],
+   "abstract": "Open quantum systems can have exceptional points (EPs) in their eigenvalue spectrum, where multiple eigenmodes coalesce. Since EPs are branch points in the instantaneous eigenvalue spectrum, dynamically encircling them in parameter space can lead to eigenstate swapping or returning to the initial eigenstate---depending on the initial state and encirclement chirality. We refer to this class of dynamical state transformations as topological mode transfer (TMT). Although TMT enables, in principle, rapid and robust quantum logic operations, achieving high-fidelity implementations in Lindbladian systems remains challenging due to the inherent trade-off between adiabatic tracking and coherence loss near EPs. Here, we present a feasible route towards implementing TMT in nitrogen-vacancy (NV) centers. First, we elucidate the formation mechanism of isolated EPs, which extends beyond NV centers to three-level Lindbladian systems. Next, we present two optimization methods for achieving high-fidelity TMT: (i) analytic shortcut-to-adiabaticity solutions via the transitionless-driving method, where we discuss the interplay between protocol duration and power requirements; and (ii) quantum optimal control algorithms to search for pulses that optimize final TMT outcomes with continuous tracking of instantaneous eigenstates, analyzing how varying the cost-function weights balances fidelity against robustness. Altogether, our results elevate TMT into a high-fidelity, topologically robust building block for quantum computation and sensing.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "physics.atom-ph",
+    "physics.optics",
+    "quant-ph"
+   ],
+   "published": "2026-12-07",
+   "updated": "2026-12-08",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 0
+  }
+ ],
+ "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1038/s41524-026-02408-z",
+   "url": "https://doi.org/10.1038/s41524-026-02408-z",
+   "title": "A first-principles computational framework for quantum decoherence in complex diamond spin environments",
+   "authors": [
+    "Huijin Park",
+    "Ha-young Jeong",
+    "Hyeonsu Kim",
+    "Christoph Findler",
+    "Fedor Jelezko",
+    "Sangwon Oh",
+    "Junghyun Lee",
+    "Giulia Galli",
+    "Hosung Seo"
+   ],
+   "abstract": "Quantum decoherence induced by defects limits solid-state quantum technologies, yet predicting decoherence in realistic materials environments remains challenging. Complex defect populations are often approximated as homogeneous spin baths, obscuring the role of defect-specific electronic structure and spin dynamics. Here, we develop a predictive computational framework for quantum decoherence in complex diamond spin environments by combining first-principles electronic-structure calculations, quantum many-body spin-bath simulations, and experimental validation. It incorporates defect-resolved spin Hamiltonians from density functional theory and captures heterogeneous multispecies spin baths. Using diamond nitrogen-vacancy ensembles as a model quantum material platform, we investigate decoherence arising from nitrogen-, vacancy-, and hydrogen-related defects. We show that decoherence is governed not only by defect density but also by defect identity and bath composition, whose distinct electronic structures, hyperfine interactions, and spin dynamics produce qualitatively different coherence behavior. The calculations reveal that heterogeneous defect populations can suppress or enhance decoherence, producing coherence trends unexplained by conventional homogeneous-bath models. Magnetic-field-dependent Hahn-echo measurements across defect concentrations validate the framework. The calculations reproduce coherence times and identify vacancy-related defects as critical contributors beyond the conventional P1 bath. By linking atomistic defect properties to observable coherence, our work provides a strategy for optimizing defect-based quantum materials.",
+   "venue": "npj Computational Materials",
+   "created": "2026-08-06T00:00:00",
+   "published": "2026-12-07",
+   "doi": "10.1038/s41524-026-02408-z",
+   "_key": "10.1038/s41524-026-02408-z",
+   "score": 4
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/ma19235222",
+   "url": "https://doi.org/10.3390/ma19235222",
+   "title": "High-Pressure High-Temperature Transformation of Organic and Heteroorganic Systems as a Versatile Platform for Engineering Nanodiamond Materials with Tailored Quantum, Optical, Isotopic, and Biomedical Functionalities",
+   "authors": [
+    "Valery A. Davydov",
+    "Viatcheslav N. Agafonov",
+    "Valery N. Khabashesku"
+   ],
+   "abstract": "High-pressure high-temperature (HPHT) transformation of organic and heteroorganic systems has emerged as a versatile platform for the synthesis of diamond materials with tailored structural, optical, isotopic, spin, and biomedical functionalities. This work summarizes the results of our investigations on the synthesis and characterization of diamond materials produced via HPHT-induced transformations of hydrocarbon, fluorinated hydrocarbon, and heteroorganic systems. Particular attention is devoted to the mechanisms of diamond formation, the hydrogen–fluorine synergistic effect promoting the formation and stabilization of nanoscale diamond fractions, and the incorporation of optically active color centers during crystal growth. The formation and photophysical properties of nanodiamonds containing silicon-vacancy (SiV), germanium-vacancy (GeV), and nitrogen-vacancy (NV) centers are discussed together with size-dependent optical and quantum phenomena, spatial distributions of color centers, and light–matter interaction effects arising in nanoscale diamond particles. The review further examines isotopically engineered 13C-enriched diamonds and core–shell nanodiamond architectures designed for spin-based applications and hyperpolarization technologies. The ability to tailor particle size, impurity incorporation, isotopic composition, and spin environment through precursor selection and HPHT processing provides a versatile platform for engineering functional diamond materials, although these parameters are not necessarily independent.",
+   "venue": "Materials",
+   "created": "2026-12-07T19:23:31Z",
+   "published": "2026-12-7",
+   "doi": "10.3390/ma19235222",
+   "_key": "10.3390/ma19235222",
+   "score": 3
+  }
+ ]
+}
