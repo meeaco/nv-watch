@@ -1,11 +1,11 @@
 # NV watch digest 2026-12-08
 
-Generated 2026-12-08T13:42:42+00:00 UTC. Search window 2026-12-03T13:42+00:00 → 2026-12-08T13:42+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-08T15:35:12+00:00 UTC. Search window 2026-12-03T15:35+00:00 → 2026-12-08T15:35+00:00 (items already reported in earlier digests are excluded).
 
 Sources: arXiv-RSS: ok, 6 hits of 480 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: ok, 7 hits; Crossref: ok, 4 hits; OpenAlex: ok, 45 hits; arXiv: ok, 9 hits
 
 arXiv announcement covered by RSS: 2026-12-08. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/48073093268
+Run: https://github.com/meeaco/nv-watch/actions/runs/48095348508
 
 ## arXiv (5 new)
 
