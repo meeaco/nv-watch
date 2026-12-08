@@ -1,11 +1,11 @@
 # NV watch digest 2026-12-08
 
-Generated 2026-12-08T11:54:02+00:00 UTC. Search window 2026-12-03T11:54+00:00 → 2026-12-08T11:54+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-08T13:42:42+00:00 UTC. Search window 2026-12-03T13:42+00:00 → 2026-12-08T13:42+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 6 hits of 480 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: ok, 7 hits; Crossref: ok, 4 hits; OpenAlex: ok, 47 hits; arXiv: ok, 9 hits
+Sources: arXiv-RSS: ok, 6 hits of 480 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: ok, 7 hits; Crossref: ok, 4 hits; OpenAlex: ok, 45 hits; arXiv: ok, 9 hits
 
 arXiv announcement covered by RSS: 2026-12-08. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/48054206486
+Run: https://github.com/meeaco/nv-watch/actions/runs/48073093268
 
 ## arXiv (5 new)
 
@@ -29,7 +29,11 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/48054206486
 - Shaked Oz, Adi Pick · arXiv:2612.10719 · quant-ph (cats: physics.atom-ph, physics.optics, quant-ph) · submitted 2026-12-07 · relevance score 0 · found by arXiv-RSS+arXiv-OAI+arXiv-API
 - Abstract: Open quantum systems can have exceptional points (EPs) in their eigenvalue spectrum, where multiple eigenmodes coalesce. Since EPs are branch points in the instantaneous eigenvalue spectrum, dynamically encircling them in parameter space can lead to eigenstate swapping or returning to the initial eigenstate---depending on the initial state and encirclement chirality. We refer to this class of dynamical state transformations as topological mode transfer (TMT). Although TMT enables, in principle, rapid and robust quantum logic operations, achieving high-fidelity implementations in Lindbladian systems remains challenging due to the inherent trade-off between adiabatic tracking and coherence loss near EPs. Here, we present a feasible route towards implementing TMT in nitrogen-vacancy (NV) centers. First, we elucidate the formation mechanism of isolated EPs, which extends beyond NV centers to three-level Lindbladian systems. Next, we present two optimization methods for achieving high-fidelity TMT: (i) analytic shortcut-to-adiabaticity solutions via the transitionless-driving method, where we discuss the interplay between protocol duration and power requirements; and (ii) quantum optimal control algorithms to search for pulses that optimize final TMT outcomes with continuous tracking of instantaneous eigenstates, analyzing how varying the cost-function weights balances fidelity against robustness. Altogether, our results elevate TMT into a high-fidelity, topologically robust building block for quantum computation and sensing.
 
-## Journals (2 new)
+## Journals (3 new)
+
+### [Programming Plasmonic Environments Through DNA‐Guided Metallization](https://doi.org/10.1002/adom.72157)
+- Swati Tanwar et al. (5 authors) · Advanced Optical Materials · created 2026-12-08 · published 2026-12-07 · via OpenAlex · relevance score 6
+- Abstract: Programming plasmonic environments reproducibly remains a central challenge in nanoscale light‐matter interactions, because fabrication‐induced variability translates directly into heterogeneous optical response. Solid‐state quantum emitters, particularly nitrogen‐vacancy (NV) centers in nanodiamonds (NDs), provide attractive platforms for quantum photonics, yet plasmonic approaches to improving their emission are limited by the difficulty of reproducibly engineering the surrounding plasmonic environment. Here, we introduce DNA‐guided metallization (DNAMet), a bottom‐up fabrication strategy in which a dense layer of cytosine‐rich DNA on the ND surface directs interfacial gold growth into conformal plasmonic shells. Compared with NDs metallized under identical conditions without DNA, DNAMet yields continuous shells with improved structural uniformity, as confirmed by correlative electron microscopy. Classical nucleation theory and Langmuir adsorption modeling provide frameworks consistent with DNA‐directed growth. Finite‐difference time‐domain simulations predict more homogeneous electromagnetic environments for these conformal shells than for the rough coatings formed without DNA, and correlative fluorescence lifetime imaging microscopy (FLIM) shows a marked reduction in particle‐to‐particle variability in emission dynamics relative to metallization without DNA. DNA‐guided metallization thus provides a bottom‐up route to reproducible plasmonic environments around nanodiamond emitters and a foundation for engineering light–matter interactions in hybrid plasmonic–quantum materials.
 
 ### [A first-principles computational framework for quantum decoherence in complex diamond spin environments](https://doi.org/10.1038/s41524-026-02408-z)
 - Huijin Park et al. (9 authors) · npj Computational Materials · created 2026-08-06 · published 2026-12-07 · via OpenAlex · relevance score 4

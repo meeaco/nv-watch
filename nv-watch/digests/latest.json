@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-08T11:54:02+00:00",
+ "generated_utc": "2026-12-08T13:42:42+00:00",
  "date": "2026-12-08",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/48054206486",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/48073093268",
  "arxiv_announcement": "2026-12-08",
  "abstract_backfill": {
   "missing": 0,
@@ -9,14 +9,14 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-03T11:54+00:00",
-  "2026-12-08T11:54+00:00"
+  "2026-12-03T13:42+00:00",
+  "2026-12-08T13:42+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
    "hits": 6,
-   "secs": 14,
+   "secs": 15,
    "scanned": 480
   },
   "arXiv-OAI": {
@@ -32,12 +32,12 @@
   "Crossref": {
    "ok": true,
    "hits": 4,
-   "secs": 38
+   "secs": 24
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 47,
-   "secs": 1
+   "hits": 45,
+   "secs": 2
   },
   "arXiv": {
    "ok": true,
@@ -188,6 +188,26 @@
   }
  ],
  "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1002/adom.72157",
+   "url": "https://doi.org/10.1002/adom.72157",
+   "title": "Programming Plasmonic Environments Through DNA‐Guided Metallization",
+   "authors": [
+    "Swati Tanwar",
+    "Zihui Wang",
+    "Peng Zheng",
+    "Krishanu Ray",
+    "Ishan Barman"
+   ],
+   "abstract": "Programming plasmonic environments reproducibly remains a central challenge in nanoscale light‐matter interactions, because fabrication‐induced variability translates directly into heterogeneous optical response. Solid‐state quantum emitters, particularly nitrogen‐vacancy (NV) centers in nanodiamonds (NDs), provide attractive platforms for quantum photonics, yet plasmonic approaches to improving their emission are limited by the difficulty of reproducibly engineering the surrounding plasmonic environment. Here, we introduce DNA‐guided metallization (DNAMet), a bottom‐up fabrication strategy in which a dense layer of cytosine‐rich DNA on the ND surface directs interfacial gold growth into conformal plasmonic shells. Compared with NDs metallized under identical conditions without DNA, DNAMet yields continuous shells with improved structural uniformity, as confirmed by correlative electron microscopy. Classical nucleation theory and Langmuir adsorption modeling provide frameworks consistent with DNA‐directed growth. Finite‐difference time‐domain simulations predict more homogeneous electromagnetic environments for these conformal shells than for the rough coatings formed without DNA, and correlative fluorescence lifetime imaging microscopy (FLIM) shows a marked reduction in particle‐to‐particle variability in emission dynamics relative to metallization without DNA. DNA‐guided metallization thus provides a bottom‐up route to reproducible plasmonic environments around nanodiamond emitters and a foundation for engineering light–matter interactions in hybrid plasmonic–quantum materials.",
+   "venue": "Advanced Optical Materials",
+   "created": "2026-12-08T00:00:00",
+   "published": "2026-12-07",
+   "doi": "10.1002/adom.72157",
+   "_key": "10.1002/adom.72157",
+   "score": 6
+  },
   {
    "source": "OpenAlex",
    "id": "10.1038/s41524-026-02408-z",
