@@ -1,0 +1,322 @@
+{
+ "generated_utc": "2026-12-10T15:26:07+00:00",
+ "date": "2026-12-10",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/48580240847",
+ "arxiv_announcement": "2026-12-10",
+ "abstract_backfill": {
+  "missing": 2,
+  "filled": 0,
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
+ },
+ "search_window_utc": [
+  "2026-12-05T15:26+00:00",
+  "2026-12-10T15:26+00:00"
+ ],
+ "sources": {
+  "arXiv-RSS": {
+   "ok": true,
+   "hits": 3,
+   "secs": 14,
+   "scanned": 263
+  },
+  "arXiv-OAI": {
+   "ok": true,
+   "hits": 14,
+   "secs": 52
+  },
+  "arXiv-API": {
+   "ok": true,
+   "hits": 11,
+   "secs": 11
+  },
+  "Crossref": {
+   "ok": true,
+   "hits": 7,
+   "secs": 17
+  },
+  "OpenAlex": {
+   "ok": true,
+   "hits": 44,
+   "secs": 1
+  },
+  "arXiv": {
+   "ok": true,
+   "hits": 14
+  }
+ },
+ "arxiv_new": [
+  {
+   "source": "arXiv",
+   "id": "2612.15430",
+   "url": "https://arxiv.org/abs/2612.15430",
+   "title": "Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework",
+   "authors": [
+    "Haozhou Sun",
+    "Cunquan Li",
+    "Naizhou Wang",
+    "Lei Sun"
+   ],
+   "abstract": "Two-dimensional (2D) magnets provide a platform for exploring low-dimensional magnetism and developing spintronic devices, yet their chemical diversity and tunability remain limited. Metal-organic frameworks (MOFs) offer a bottom-up approach to tailor magnetic interactions through the selection of metal nodes and the rational design of organic ligands. Despite progress in demonstrating magnetic order in 2D MOFs, spatially resolved investigations of their magnetism remain scarce. Here, we establish ferrimagnetism in single-crystalline flakes of a layered MOF, [N(CH3)4]2[Fe2CA3] (H2CA = chloranilic acid), through multiscale magnetometry. Superconducting quantum interference device (SQUID) magnetometry of an ensemble of oriented crystals reveals pronounced easy-axis magnetic anisotropy. Reflective magnetic circular dichroism (RMCD) microscopy confirms magnetic ordering in an individual mechanically exfoliated flake and identifies a higher magnetic ordering temperature than that observed for the ensemble. Scanning nitrogen-vacancy microscopy (SNVM) further resolves spatially inhomogeneous magnetization reversal at the nanoscale, suggesting enhanced coercivity near the flake edges. These findings connect ensemble magnetic properties with local magnetization reversal in a 2D ferrimagnetic MOF, highlighting the potential of 2D MOFs as a chemically tunable platform for exploring low-dimensional magnetism and van der Waals spintronics.",
+   "primary_category": "cond-mat.mtrl-sci",
+   "categories": [
+    "cond-mat.mtrl-sci"
+   ],
+   "published": "2026-12-09",
+   "updated": "2026-12-10",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 9
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.14339",
+   "url": "https://arxiv.org/abs/2612.14339",
+   "title": "Theory of STM-Induced Hydrogen Desorption from Diamond",
+   "authors": [
+    "Lachlan Oberg",
+    "Cedric Weber",
+    "Marcus W. Doherty"
+   ],
+   "abstract": "A bottom-up fabrication technique for nitrogen-vacancy (NV) centers is critical for unlocking the next generation of diamond quantum technologies. Specifically, the ability to deterministically position NV centers with atomic-scale precision would enable scalable and room-temperature quantum computers and quantum sensors with unprecedented sensitivity. Such fabrication technologies already exist for Si and Ge-based architectures, where a scanning tunneling microscope is used to nanopattern surface adsorption sites through targeted desorption of hydrogen (H) termination. While several proof-of-concept demonstrations for STM-based H desorption on diamond exist in the literature, there is limited control or understanding of the underlying physics. Consequently, this work rigorously establishes a theory of STM-induced H desorption on diamond with a focus on guiding experimental implementation. Density functional theory is used to identify the electronic and vibrational structure of the technologically relevant H-C(100):$2\\times1$ and H-C(111):$1\\times1$ surfaces. This reveals that desorption occurs through inelastic tunneling via electron and hole resonances associated with vibrational stretch modes of the C-H bond, and we determine the experimental voltages required to achieve desorption. The critical current required to induce desorption is quantified through perturbation theory, and we predict that H desorption should be facile on the scale of tens of nA. We conclude that STM is a viable method for nanopatterning adsorption sites in pursuit of bottom-up NV center fabrication.",
+   "primary_category": "cond-mat.mtrl-sci",
+   "categories": [
+    "cond-mat.mtrl-sci"
+   ],
+   "published": "2026-12-09",
+   "updated": "2026-12-10",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 7
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.14613",
+   "url": "https://arxiv.org/abs/2612.14613",
+   "title": "Kerr-enhanced spin-magnon coupling for protected NV-center quantum batteries",
+   "authors": [
+    "Cheng-Tai Wu",
+    "Tao-Feng Gan",
+    "Qing-Yun Qian",
+    "Xiang Hao"
+   ],
+   "abstract": "Coupling a quantum battery to an auxiliary bosonic mode is a common route to slowing its discharge, and stronger coupling is often pursued as stronger protection. Here we protect a nitrogen-vacancy (NV) center quantum battery from environmental decoherence with driven, Kerr-nonlinear magnons in a yttrium-iron-garnet (YIG) sphere, and benchmark it against a linear magnon and a bare NV with the same intrinsic relaxation rate $\\gamma_{\\mathrm{NV}}$. We find that the coupling strength sets when the stored energy can be retrieved, not how fast it decays. The decay is set by dissipation alone: the energy revivals follow a closed-form envelope whose ratio to the bare battery grows exponentially whenever $\\kappa < 2\\gamma_{\\mathrm{NV}}$, and below a universal Lambert-W threshold even the first revival beats the bare battery for any underdamped coupling. Kerr squeezing, tuned via two experimentally accessible control parameters (the pump amplitude and the magnon detuning), enhances the coupling but leaves this envelope unchanged. Instead, it shortens the revival period nearly fourfold, giving ten rather than two work-extractable revivals for our parameters, shorter on-demand waits, and a growing tolerance to readout-timing errors. Intriguingly, between revivals the energy is held in a Wigner-negative magnon state, yet it returns to an almost uncorrelated NV and remains locally extractable. These results demonstrate a robust design rule for solid-state quantum batteries: low-loss magnons protect the stored energy, while Kerr pumping provides fast access to it.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "quant-ph"
+   ],
+   "published": "2026-12-09",
+   "updated": "2026-12-10",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 2
+  }
+ ],
+ "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1038/s41565-026-02321-y",
+   "url": "https://doi.org/10.1038/s41565-026-02321-y",
+   "title": "Optically addressable molecular spin ensembles on two-dimensional hexagonal boron nitride",
+   "authors": [
+    "Xuankai Zhou",
+    "Yan-Tung Kong",
+    "Cheuk Kit Cheung",
+    "Guodong Bian",
+    "Reda Moukaouine",
+    "King Cho Wong",
+    "Yumeng Sun",
+    "Cheng-I Ho",
+    "Vladislav Bushmakin",
+    "Nils Gross",
+    "Chun-Chieh Yen",
+    "Tim Priessnitz",
+    "Malik Lenger",
+    "Sreehari Jayaram",
+    "Takashi Taniguchi",
+    "Kenji Watanabe",
+    "Anton Pershin",
+    "Ruoming Peng",
+    "Ádám Gali",
+    "Jurgen H. Smet",
+    "Jörg Wrachtrup"
+   ],
+   "abstract": "Optically addressable spins at material surfaces represent a long-standing ambition in quantum sensing because they could provide atomic resolution combined with quantum-limit sensitivity. Usually, they are constrained to a finite depth under the surface to protect the spin state and its coherence. Here we demonstrate a hybrid molecular–2D architecture that realizes quantum spin sensors directly on the surface. We anchor spin-active pentacene (Pc) molecules onto hexagonal boron nitride. On hexagonal boron nitride, Pc forms molecular aggregates with spin-active ensembles associated with the edge-on configuration. Optically detected magnetic resonance on Pc spin ensembles demonstrates robust spin properties from 4 K to room temperature. The Hahn-echo spin coherence time is T 2 = 3.4 μs at 4 K, outperforming values in bulk organic crystals, a result that is at odds with the prevailing expectation that spin inevitably deteriorates on approaching the surface. Chemical modification through deuteration increases T 2 by over a factor of 10. Dynamical decoupling further prolongs coherence to the intrinsic lifetime limit, exceeding 300 μs. In room-temperature quantum sensing experiments, the ensemble spins detect proximal proton spins of the Pc molecules and the magnetic stray field of a two-dimensional magnet beneath the hexagonal boron nitride layer. These ensembles form optically addressable surface quantum sensors with long coherence. With their interfacial versatility, they may enable scalable, surface-sensitive quantum sensing architectures in which chemically tunable molecular spins are integrated in close proximity to van der Waals materials.",
+   "venue": "Nature Nanotechnology",
+   "created": "2026-01-30T00:00:00",
+   "published": "2026-12-09",
+   "doi": "10.1038/s41565-026-02321-y",
+   "_key": "10.1038/s41565-026-02321-y",
+   "score": 8
+  },
+  {
+   "source": "Crossref",
+   "id": "10.35848/1882-0786/aecc95",
+   "url": "https://doi.org/10.35848/1882-0786/aecc95",
+   "title": "Diamond quantum sensing: fundamentals, materials, and emerging applications",
+   "authors": [
+    "Norikazu Mizuochi",
+    "Yuji Hatano",
+    "Tokuyuki TERAJI",
+    "Mutsuko HATANO"
+   ],
+   "abstract": "Abstract This paper systematically reviews quantum sensing technology based on nitrogen-vacancy (NV) centers in diamond, from fundamental physics and materials engineering to practical applications. NV centers offer stable spin states at room temperature, allowing optical initialization and readout of single electron spins. Their long coherence times enable highly sensitive detection of various physical quantities, such as magnetic and electric fields. The paper explains diamond crystal growth methods and the importance of material control for sensor performance. Application examples include biomedical imaging and electric device monitoring, highlighting NV centers’ potential across diverse fields.",
+   "venue": "Applied Physics Express",
+   "created": "2026-12-09T22:53:47Z",
+   "published": "2026-12-9",
+   "doi": "10.35848/1882-0786/aecc95",
+   "_key": "10.35848/1882-0786/aecc95",
+   "score": 8
+  },
+  {
+   "source": "OpenAlex",
+   "id": "10.1038/s41565-026-02324-9",
+   "url": "https://doi.org/10.1038/s41565-026-02324-9",
+   "title": "A surface-scaffolded molecular qubit",
+   "authors": [
+    "Tian-Xing Zheng",
+    "M. Iqbal Bakti Utama",
+    "Xingyu Gao",
+    "Moumita Kar",
+    "Xiaofei Yu",
+    "Sungsu Kang",
+    "Hanyan Cai",
+    "Tengyang Ruan",
+    "David Ovetsky",
+    "Uri Zvi",
+    "Guanming Lao",
+    "Yu-Xin Wang",
+    "Omri Raz",
+    "Sanskriti Chitransh",
+    "Grant T. Smith",
+    "Leah R. Weiss",
+    "Magdalena H. Czyz",
+    "Shengsong Yang",
+    "Alex J. Fairhall",
+    "Kenji Watanabe",
+    "Takashi Taniguchi",
+    "D. D. Awschalom",
+    "A. Paul Alivisatos",
+    "Tongcang Li",
+    "Randall H. Goldsmith",
+    "George Chappell Schatz",
+    "Mark C. Hersam",
+    "Peter C. Maurer"
+   ],
+   "abstract": "Fluorescent spin qubits are central building blocks of quantum technologies. Placing these qubits on surfaces maximizes coupling to nearby spins and fields, enabling nanoscale sensing and facilitating integration with photonic and superconducting devices. However, reducing the dimensions or size of established qubit systems without compromising qubit performance or reducing the coherence time remains challenging. Here we introduce a surface molecular qubit formed by a nanoscale ensemble of pentacene molecular spins scaffolded on the two-dimensional material hexagonal boron nitride. The qubit exhibits stable fluorescence and optically detected magnetic resonance from cryogenic temperatures to ambient conditions. With fully deuterated pentacene, the Hahn-echo coherence time reaches 22 μs and extends to 214 μs under dynamical decoupling, outperforming state-of-the-art shallow nitrogen-vacancy centres in diamond, despite the molecular spins being located directly at the surface. We map the local spin environment, resolving couplings to nearby nuclear and electron spins, which can serve as auxiliary quantum resources. This platform combines direct surface integration, long qubit coherence and scalable fabrication. It establishes a surface-scaffolding strategy that could be extended to other molecular spin systems, enabling a broader family of two-dimensional-material-supported molecular qubits.",
+   "venue": "Nature Nanotechnology",
+   "created": "2026-01-30T00:00:00",
+   "published": "2026-12-09",
+   "doi": "10.1038/s41565-026-02324-9",
+   "_key": "10.1038/s41565-026-02324-9",
+   "score": 7
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1063/5.0359280",
+   "url": "https://doi.org/10.1063/5.0359280",
+   "title": "Machine learning-based fast and noise-resilient analysis of optically detected magnetic resonance spectra for nitrogen-vacancy center quantum sensing",
+   "authors": [
+    "Yaoting Cai",
+    "Yiting Yang",
+    "Die Fang",
+    "Zhaohua Pan",
+    "Ye Wang",
+    "Yurui Guo",
+    "Tianxiang Hu",
+    "Ming Guan",
+    "Guoqiang Zhang",
+    "Shansi Dong",
+    "Wuhui Chen",
+    "Jing-Wei Fan",
+    "Bing Chen"
+   ],
+   "abstract": "Nitrogen-vacancy (NV) centers in diamond enable high-sensitivity quantum sensing via optically detected magnetic resonance (ODMR); however, practical ODMR analysis is often limited by low signal-to-noise ratios and the poor robustness of conventional Lorentzian least squares (LS) fitting, especially for closely spaced resonance peaks. In this work, we propose a lightweight one-dimensional convolutional neural network for fast and noise-resilient extraction of ODMR resonance peak positions. A large synthetic dataset is generated using Lorentzian parameters derived from experimental measurements and augmented with controlled Gaussian noise to emulate realistic conditions. The trained network directly predicts peak locations without explicit curve fitting. Compared with LS fitting, the proposed method achieves higher accuracy and robustness under strong noise and small peak separations while providing up to a 200× improvement in inference speed. Owing to its compact architecture and low computational cost, the model is suitable for real-time and embedded NV-based quantum sensing applications.",
+   "venue": "Applied Physics Letters",
+   "created": "2026-12-10T10:16:31Z",
+   "published": "2026-12-7",
+   "doi": "10.1063/5.0359280",
+   "_key": "10.1063/5.0359280",
+   "score": 1
+  },
+  {
+   "source": "OpenAlex",
+   "id": "10.1103/5pgk-jxxb",
+   "url": "https://doi.org/10.1103/5pgk-jxxb",
+   "title": "Analytical forces from the Bethe-Salpeter equation for large-scale excited-state relaxation in solids",
+   "authors": [
+    "Y Jin",
+    "Victor Wen‐zhe Yu",
+    "Marco Govoni",
+    "Giulia Galli"
+   ],
+   "abstract": "We present an efficient plane-wave implementation of analytical nuclear forces for electronic excited states described by the Bethe-Salpeter equation (BSE). The formulation combines empty-state-free density-matrix perturbation theory with a Z -vector Lagrangian approach, avoiding explicit empty-state summations and separate orbital-response calculations for each atomic displacement. Combined with GPU acceleration, the formulation enables approximate BSE forces calculations for solid-state systems containing hundreds of atoms. We demonstrate the method on two point defects with distinct dielectric environments: the nitrogen-vacancy center in diamond, where BSE and time-dependent density functional theory (TDDFT) yield consistent excited-state relaxations, and the carbon-dimer defect in two-dimensional hexagonal boron nitride, where the screened electron-hole interaction included in the BSE stabilizes the localized defect excitation and corrects the relaxation pattern predicted by semilocal TDDFT. These results establish a scalable framework for BSE-level studies of excited-state relaxation and vibronic coupling in heterogeneous condensed systems.",
+   "venue": "Physical review. B./Physical review. B",
+   "created": "2026-07-25T00:00:00",
+   "published": "2026-12-09",
+   "doi": "10.1103/5pgk-jxxb",
+   "_key": "10.1103/5pgk-jxxb",
+   "score": 0
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1364/ao.616356",
+   "url": "https://doi.org/10.1364/ao.616356",
+   "title": "Pneumatically Sprayed Nanodiamond Layers on Flexible TPU for NV-Based Magnetic Field Sensing",
+   "authors": [
+    "Yifan Zhao",
+    "Shengkai Xia",
+    "Shanchuan Dong",
+    "Yiming Hu",
+    "Qingze Liu",
+    "Yanlong Liu",
+    "Mingjia Zhang",
+    "Zhen Shang",
+    "Yong-jian Gu"
+   ],
+   "abstract": "",
+   "venue": "Applied Optics",
+   "created": "2026-12-09T20:00:09Z",
+   "published": "2026-12-9",
+   "doi": "10.1364/ao.616356",
+   "_key": "10.1364/ao.616356",
+   "score": 0
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1007/s11182-026-03773-4",
+   "url": "https://doi.org/10.1007/s11182-026-03773-4",
+   "title": "Effective lasing in diamond with high concentration of NV¯ centers",
+   "authors": [
+    "D. E. Genin",
+    "E. I. Lipatov",
+    "P. E. Komarova",
+    "A. N. Panchenko",
+    "E. N. Telminov"
+   ],
+   "abstract": "",
+   "venue": "Russian Physics Journal",
+   "created": "2026-12-10T07:55:37Z",
+   "published": "2026-12-10",
+   "doi": "10.1007/s11182-026-03773-4",
+   "_key": "10.1007/s11182-026-03773-4",
+   "score": 0
+  }
+ ]
+}
