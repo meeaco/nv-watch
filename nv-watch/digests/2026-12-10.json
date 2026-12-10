@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-10T17:20:42+00:00",
+ "generated_utc": "2026-12-10T19:47:23+00:00",
  "date": "2026-12-10",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/48602751123",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/48632230853",
  "arxiv_announcement": "2026-12-10",
  "abstract_backfill": {
   "missing": 0,
@@ -9,8 +9,8 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-05T17:20+00:00",
-  "2026-12-10T17:20+00:00"
+  "2026-12-05T19:47+00:00",
+  "2026-12-10T19:47+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -22,7 +22,7 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 14,
-   "secs": 42
+   "secs": 50
   },
   "arXiv-API": {
    "ok": true,
@@ -31,8 +31,8 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 7,
-   "secs": 12
+   "hits": 8,
+   "secs": 13
   },
   "OpenAlex": {
    "ok": true,
@@ -224,6 +224,31 @@
    "doi": "10.1038/s41565-026-02324-9",
    "_key": "10.1038/s41565-026-02324-9",
    "score": 7
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/jfb17120654",
+   "url": "https://doi.org/10.3390/jfb17120654",
+   "title": "Effect of Nanodiamond Surface Functionalisation on the Pore Structure and Mechanical Properties of Glass-Ionomer Cement",
+   "authors": [
+    "Magdalena Mrózek",
+    "Totka Bakalova",
+    "Jiří Sobotka",
+    "Šárka Vávrová",
+    "Lada Svobodová",
+    "Danuta Lietz",
+    "Lidia Szczucka",
+    "Karolina Baldowska",
+    "Karolina Jezierska",
+    "Helena Gronwald"
+   ],
+   "abstract": "Objective: This study evaluated in parallel the porosity, 3D pore architecture, and mechanical properties of glass-ionomer cement (GIC) modified with commercially supplied detonated nanodiamonds (DND) and hydroxylated nanodiamonds (DND-OH). Methods: Three sample groups were prepared from SDI Riva Self Cure (SDI Dental Limited): a reference group and two modified groups containing 0.50 wt% DND or DND-OH. Flexural and compressive strengths were tested, X-ray computed tomography characterised the pore network (porosity, morphology, and spatial distribution), and attenuated total reflectance Fourier-transform infrared (ATR-FTIR) spectroscopy assessed functional groups. Results: Both modifications increased pore number and total porosity. ATR-FTIR spectra showed broadly similar profiles across all groups; although the unnormalised spectra of the DND-OH-modified cement exhibited higher absorbance in the O–H stretching region, ATR-FTIR alone does not independently confirm nanodiamond surface functionalisation. DND modification led to a decrease in median flexural strength by ~56% that was statistically significant at the nominal, unadjusted threshold (p = 0.0286; α = 0.05) and a descriptive median decrease in compressive strength by ~18% (p = 0.4857). DND-OH-modified cement exhibited a descriptive ~15% higher median compressive strength (p = 0.8857) and no statistically significant difference in flexural strength (p = 0.6857) relative to the reference group. Due to the exploratory pilot nature of the study (n = 4 per group), non-significant differences are interpreted strictly as descriptive trends rather than confirmed strengthening or strength equivalence. Despite exhibiting the highest pore number and total porosity alongside shorter inter-pore distances and a narrower pore-spacing distribution, the DND-OH-modified GIC did not exhibit the statistically significant flexural strength reduction observed for unmodified DND relative to the reference material. Conclusion: Mechanical performance was not explained by total porosity alone, as pore morphology and spatial organisation may also play a role. Differences between DND and DND-OH suggest that nanoparticle surface chemistry may influence GIC microstructure and mechanical behaviour, although the underlying mechanisms remain hypothetical. These structure–property relationships should be interpreted cautiously, as pore architecture was assessed only in representative flexural specimens.",
+   "venue": "Journal of Functional Biomaterials",
+   "created": "2026-12-10T16:56:03Z",
+   "published": "2026-12-10",
+   "doi": "10.3390/jfb17120654",
+   "_key": "10.3390/jfb17120654",
+   "score": 3
   },
   {
    "source": "Crossref",
