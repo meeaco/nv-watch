@@ -1,11 +1,11 @@
 # NV watch digest 2026-12-11
 
-Generated 2026-12-11T16:29:11+00:00 UTC. Search window 2026-12-06T16:29+00:00 → 2026-12-11T16:29+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-11T18:43:10+00:00 UTC. Search window 2026-12-06T18:43+00:00 → 2026-12-11T18:43+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 3 hits of 320 scanned; arXiv-OAI: ok, 14 hits; arXiv-API: ok, 12 hits; Crossref: ok, 11 hits; OpenAlex: ok, 45 hits; arXiv: ok, 15 hits
+Sources: arXiv-RSS: ok, 3 hits of 320 scanned; arXiv-OAI: ok, 14 hits; arXiv-API: FAILED – GET failed: https://export.arxiv.org/api/query?search_query=%28abs%3A%22nitrogen-vacancy%22+OR+ti%3A%22nitrogen-vacancy%22+OR+abs%3A%22nitrogen+vacancy%22+OR+abs%3A%22NV+center%22+OR+abs%3A%22NV+centers%22+OR+abs%3A%22NV+centre%22+OR+abs%3A%22NV+centres%22+OR+abs%3A%22NV+ensemble%22%29+AND+submitted; Crossref: ok, 12 hits; OpenAlex: ok, 45 hits; arXiv: ok, 15 hits
 
 arXiv announcement covered by RSS: 2026-12-11. Journal abstracts back-filled: 0/1 (Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque).
-Run: https://github.com/meeaco/nv-watch/actions/runs/48825433299
+Run: https://github.com/meeaco/nv-watch/actions/runs/48850348137
 
 ## arXiv (3 new)
 
@@ -21,7 +21,7 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/48825433299
 - Alakesh Baishya, Javad Kazemi, Hendrik Weimer · arXiv:2612.16944 · quant-ph (cats: quant-ph) · submitted 2026-12-10 · relevance score 2 · found by arXiv-RSS+arXiv-OAI+arXiv-API
 - Abstract: We investigate the non-equilibrium steady-state phase diagram of a driven-dissipative nitrogen-vacancy center in diamond coupled to a nuclear spin bath. We employ a variational approach and analyze the steady-state phase transition of the collective nuclear spin environment. We consider both regular and disordered distributions of the nuclear spins, finding in both cases a similar first-order transition between different nuclear spin polarizations. To this end, we develop a functional form for the variational parameters, which allows us to greatly reduce the number of optimization parameters in the disordered case. Our results demonstrate that driven-dissipative polarization of nuclear spins is also possible in strongly disordered spin ensembles.
 
-## Journals (5 new)
+## Journals (6 new)
 
 ### [Magnetometry: Physical Principles, Technologies, Applications and Future Prospectives](https://doi.org/10.3390/s26247803)
 - Monia Vadrucci · Sensors · created 2026-12-10 · published 2026-12-10 · via Crossref · relevance score 5
@@ -30,6 +30,10 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/48825433299
 ### [Positively charged filter from fibre glass and diatomaceous earth](https://doi.org/10.1016/j.cartre.2026.100721)
 - Soumen Mandal, Sailesh Patel, Bo Hou, Oliver Aneurin Williams · Carbon Trends · created 2026-08-21 · published 2026-12-01 · via OpenAlex · relevance score 3
 - Abstract: In this study, a simple and versatile approach is presented for fabricating electropositive filtration media through the attachment of positively charged nanodiamond particles onto commercially available glass fibre filter paper (GF), fibreglass cloth (FC), and diatomaceous earth (DE). Scanning electron and transmission electron microscopy confirmed successful nanodiamond attachment while preserving the morphology of the underlying substrates. Streaming potential measurements revealed a substantial shift in surface charge following coating, with the isoelectric points increasing from below pH 3 for the uncoated media to > 9, 7.8 and 7.2 for the coated GF, FC and DE, respectively, confirming the formation of electropositive surfaces. Filtration performance was evaluated using the anionic dye Acid black II as a model contaminant. Whereas the uncoated substrates exhibited negligible dye retention (0%–5%), the nanodiamond-coated media achieved dramatically enhanced adsorption, with retention efficiencies of approximately 95%, 76% and nearly 100% for GF, FC and DE, respectively. The superior performance of the DE-based filter is attributed to its highly porous structure and large internal surface area, which provide abundant adsorption sites in addition to favourable electrostatic interactions. These findings demonstrate that nanodiamond attachment offers a simple and versatile approach for producing electropositive media from commercially available substrates, highlighting the potential of this surface modification strategy for a range of applications.
+
+### [Synthesis of monodisperse nanodiamond by the Fe2C-Fe2O3 high-pressure-high-temperature redox chemistry in a large volume press](https://doi.org/10.1016/j.solidstatesciences.2026.108596)
+- Tengteng Lyu et al. (8 authors) · Solid State Sciences · created 2026-12-11 · published 2026-12 · via Crossref · relevance score 3
+- Abstract: (not provided by any index)
 
 ### [Monolithically Integrated Dual Wavelength, Polarization Selective Metalenses in Silicon Carbide](https://doi.org/10.1021/acs.nanolett.6c03936)
 - Xiaoying Huang et al. (10 authors) · Nano Letters · created 2026-08-20 · published 2026-12-10 · via OpenAlex · relevance score 0
