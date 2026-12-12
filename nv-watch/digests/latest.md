@@ -1,15 +1,19 @@
 # NV watch digest 2026-12-12
 
-Generated 2026-12-12T15:38:56+00:00 UTC. Search window 2026-12-07T15:38+00:00 → 2026-12-12T15:38+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-12T17:24:43+00:00 UTC. Search window 2026-12-07T17:24+00:00 → 2026-12-12T17:24+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 0 hits of 19 scanned; arXiv-OAI: ok, 14 hits; arXiv-API: ok, 9 hits; Crossref: ok, 11 hits; OpenAlex: ok, 46 hits; arXiv: ok, 14 hits
+Sources: arXiv-RSS: ok, 0 hits of 19 scanned; arXiv-OAI: ok, 14 hits; arXiv-API: ok, 9 hits; Crossref: ok, 12 hits; OpenAlex: ok, 46 hits; arXiv: ok, 14 hits
 
 arXiv announcement covered by RSS: 2026-12-12. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/48992670666
+Run: https://github.com/meeaco/nv-watch/actions/runs/49003560426
 
 ## arXiv (0 new)
 
-## Journals (3 new)
+## Journals (4 new)
+
+### [Physics-Constrained Reconstruction of Cell-Associated Interfacial Responses from Wide-Field NV Measurements](https://doi.org/10.1021/acsphotonics.6c02701)
+- Xiaojiang Wang et al. (11 authors) · ACS Photonics · created 2026-12-12 · published 2026-12-12 · via Crossref · relevance score 12
+- Abstract: Abstract Reconstructing interfacial thermal fields from wide-field nitrogen-vacancy (NV) measurements remains challenging because of optical diffraction, heat diffusion, and measurement noise. In this work, NV resonance shifts are converted into temperature-equivalent response maps using an experimental temperature calibration. We introduce a field diffusion decoupling model (FDDM), which performs regularized inversion under the physical constraints of Fourier heat conduction to estimate a model-consistent spatial response on the diamond side of the cell–diamond interface. The system achieves a continuous-wave electron spin resonance (CW-ESR) noise-equivalent temperature sensitivity of 10.19 mK·Hz−1/2. In live-cell measurements, the framework yields an effective model-reconstructed feature width of 269.8 nm, with a 95% confidence interval of 243.8–295.8 nm, under the defined FDDM assumptions. In live HeLa cells, the reconstructed maps display heterogeneous spatial responses near filopodial regions. Baicalein-induced filopodial collapse coincides with a lower mean reconstructed response and reduced spatial heterogeneity, suggesting an association between cellular morphology and the cell-associated interfacial response under the specified experimental conditions. This work provides a physics-constrained quantum sensing route to estimate spatial thermal details blurred by heat diffusion, enabling submicron interfacial thermal profiling of live cells without improving the fundamental optical diffraction limit.
 
 ### [Surface-Chemistry-Driven Enhancement of Spin Coherence in Nanodiamonds under Zero Applied Magnetic Field](https://doi.org/10.1021/acsnanoscienceau.6c00125)
 - Tulika Agrawal et al. (8 authors) · ACS Nanoscience Au · created 2026-05-26 · published 2026-12-11 · via OpenAlex · relevance score 8

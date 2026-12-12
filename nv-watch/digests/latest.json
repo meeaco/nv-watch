@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-12T15:38:56+00:00",
+ "generated_utc": "2026-12-12T17:24:43+00:00",
  "date": "2026-12-12",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/48992670666",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49003560426",
  "arxiv_announcement": "2026-12-12",
  "abstract_backfill": {
   "missing": 0,
@@ -9,14 +9,14 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-07T15:38+00:00",
-  "2026-12-12T15:38+00:00"
+  "2026-12-07T17:24+00:00",
+  "2026-12-12T17:24+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
    "hits": 0,
-   "secs": 14,
+   "secs": 15,
    "scanned": 19
   },
   "arXiv-OAI": {
@@ -31,8 +31,8 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 11,
-   "secs": 15
+   "hits": 12,
+   "secs": 20
   },
   "OpenAlex": {
    "ok": true,
@@ -46,6 +46,32 @@
  },
  "arxiv_new": [],
  "journal_new": [
+  {
+   "source": "Crossref",
+   "id": "10.1021/acsphotonics.6c02701",
+   "url": "https://doi.org/10.1021/acsphotonics.6c02701",
+   "title": "Physics-Constrained Reconstruction of Cell-Associated Interfacial Responses from Wide-Field NV Measurements",
+   "authors": [
+    "Xiaojiang Wang",
+    "Xin Li",
+    "Wanshan Shen",
+    "Zhitong Yin",
+    "Wen Yuan Hao",
+    "Huan Fei Wen",
+    "Zhong Hao Li",
+    "Hao Guo",
+    "Zongmin Ma",
+    "Jun Tang",
+    "Jun Liu"
+   ],
+   "abstract": "Abstract Reconstructing interfacial thermal fields from wide-field nitrogen-vacancy (NV) measurements remains challenging because of optical diffraction, heat diffusion, and measurement noise. In this work, NV resonance shifts are converted into temperature-equivalent response maps using an experimental temperature calibration. We introduce a field diffusion decoupling model (FDDM), which performs regularized inversion under the physical constraints of Fourier heat conduction to estimate a model-consistent spatial response on the diamond side of the cell–diamond interface. The system achieves a continuous-wave electron spin resonance (CW-ESR) noise-equivalent temperature sensitivity of 10.19 mK·Hz−1/2. In live-cell measurements, the framework yields an effective model-reconstructed feature width of 269.8 nm, with a 95% confidence interval of 243.8–295.8 nm, under the defined FDDM assumptions. In live HeLa cells, the reconstructed maps display heterogeneous spatial responses near filopodial regions. Baicalein-induced filopodial collapse coincides with a lower mean reconstructed response and reduced spatial heterogeneity, suggesting an association between cellular morphology and the cell-associated interfacial response under the specified experimental conditions. This work provides a physics-constrained quantum sensing route to estimate spatial thermal details blurred by heat diffusion, enabling submicron interfacial thermal profiling of live cells without improving the fundamental optical diffraction limit.",
+   "venue": "ACS Photonics",
+   "created": "2026-12-12T16:01:45Z",
+   "published": "2026-12-12",
+   "doi": "10.1021/acsphotonics.6c02701",
+   "_key": "10.1021/acsphotonics.6c02701",
+   "score": 12
+  },
   {
    "source": "OpenAlex",
    "id": "10.1021/acsnanoscienceau.6c00125",
