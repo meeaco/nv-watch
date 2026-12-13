@@ -1,0 +1,102 @@
+{
+ "generated_utc": "2026-12-13T14:30:15+00:00",
+ "date": "2026-12-13",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49121791562",
+ "arxiv_announcement": "2026-12-13",
+ "abstract_backfill": {
+  "missing": 1,
+  "filled": 0,
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
+ },
+ "search_window_utc": [
+  "2026-12-08T14:30+00:00",
+  "2026-12-13T14:30+00:00"
+ ],
+ "sources": {
+  "arXiv-RSS": {
+   "ok": true,
+   "hits": 0,
+   "secs": 14,
+   "scanned": 0
+  },
+  "arXiv-OAI": {
+   "ok": true,
+   "hits": 12,
+   "secs": 43
+  },
+  "arXiv-API": {
+   "ok": true,
+   "hits": 5,
+   "secs": 12
+  },
+  "Crossref": {
+   "ok": true,
+   "hits": 12,
+   "secs": 20
+  },
+  "OpenAlex": {
+   "ok": true,
+   "hits": 45,
+   "secs": 2
+  },
+  "arXiv": {
+   "ok": true,
+   "hits": 12
+  }
+ },
+ "arxiv_new": [],
+ "journal_new": [
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.diamond.2026.114466",
+   "url": "https://doi.org/10.1016/j.diamond.2026.114466",
+   "title": "Comparing biocompatibility of transfection protocols and studying the interaction of nanodiamonds with yeast cells for quantum sensing",
+   "authors": [
+    "A. Boskovic",
+    "H. Jain",
+    "J. Radakovic",
+    "P. Martucci",
+    "D. Calugaru",
+    "F.P. Perona Martinez",
+    "M. Volkova",
+    "C. Reyes-San Martin",
+    "S. Cinti",
+    "B.W. Peterson",
+    "R. Schirhagl"
+   ],
+   "abstract": "",
+   "venue": "Diamond and Related Materials",
+   "created": "2026-12-13T01:49:08Z",
+   "published": "2027-2",
+   "doi": "10.1016/j.diamond.2026.114466",
+   "_key": "10.1016/j.diamond.2026.114466",
+   "score": 3
+  },
+  {
+   "source": "OpenAlex",
+   "id": "10.1038/s42005-026-02952-6",
+   "url": "https://doi.org/10.1038/s42005-026-02952-6",
+   "title": "Double-bracket algorithmic cooling",
+   "authors": [
+    "Mohammed Alghadeer",
+    "Khanh Uyen Giang",
+    "Shuxiang Cao",
+    "Simone D Fasciati",
+    "Michèle Piscitelli",
+    "Nelly H. Y. Ng",
+    "Peter Leek",
+    "Marek Gluza",
+    "Mustafa S. Bakr"
+   ],
+   "abstract": "Algorithmic cooling shows that it is possible to locally reduce the entropy of a qubit belonging to an isolated ensemble such as nuclear spins in molecules or nitrogen-vacancy centers in diamonds. In the same physical setting, we introduce double-bracket algorithmic cooling (DBAC), a protocol that systematically suppresses quantum coherence of pure states. DBAC achieves this by simulating quantum imaginary-time evolution through recursive unitary synthesis of Riemannian steepest-descent flows and it utilizes density-matrix exponentiation as a subroutine. This subroutine makes DBAC a concrete instance of a dynamic quantum algorithm that operates using quantum information stored in copies of the input states. Thus, the physically executed circuit structure of DBAC is independent of the input state, while the effective operation is programmed by the instruction copies themselves, enabling the extension of algorithmic cooling from targeting entropy to quantum coherence without resorting to measurements. In analogy with Nernst’s principle, DBAC exhibits improved cooling performance as additional input qubits are supplied as quantum instructions. Our work demonstrates that dynamic quantum algorithms are a promising route toward new protocols for coherent state-manipulation tasks in isolated quantum systems for quantum thermodynamics.",
+   "venue": "Communications Physics",
+   "created": "2025-10-10T00:00:00",
+   "published": "2026-12-12",
+   "doi": "10.1038/s42005-026-02952-6",
+   "_key": "10.1038/s42005-026-02952-6",
+   "score": 2
+  }
+ ]
+}

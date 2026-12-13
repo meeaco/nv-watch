@@ -1,137 +1,102 @@
 {
- "generated_utc": "2026-12-12T19:44:22+00:00",
- "date": "2026-12-12",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49017941208",
- "arxiv_announcement": "2026-12-12",
+ "generated_utc": "2026-12-13T14:30:15+00:00",
+ "date": "2026-12-13",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49121791562",
+ "arxiv_announcement": "2026-12-13",
  "abstract_backfill": {
-  "missing": 0,
+  "missing": 1,
   "filled": 0,
-  "errors": []
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
  },
  "search_window_utc": [
-  "2026-12-07T19:44+00:00",
-  "2026-12-12T19:44+00:00"
+  "2026-12-08T14:30+00:00",
+  "2026-12-13T14:30+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
    "hits": 0,
    "secs": 14,
-   "scanned": 19
+   "scanned": 0
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 14,
-   "secs": 57
+   "hits": 12,
+   "secs": 43
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 8,
-   "secs": 11
+   "hits": 5,
+   "secs": 12
   },
   "Crossref": {
    "ok": true,
    "hits": 12,
-   "secs": 14
+   "secs": 20
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 46,
-   "secs": 1
+   "hits": 45,
+   "secs": 2
   },
   "arXiv": {
    "ok": true,
-   "hits": 14
+   "hits": 12
   }
  },
  "arxiv_new": [],
  "journal_new": [
   {
    "source": "Crossref",
-   "id": "10.1021/acsphotonics.6c02701",
-   "url": "https://doi.org/10.1021/acsphotonics.6c02701",
-   "title": "Physics-Constrained Reconstruction of Cell-Associated Interfacial Responses from Wide-Field NV Measurements",
+   "id": "10.1016/j.diamond.2026.114466",
+   "url": "https://doi.org/10.1016/j.diamond.2026.114466",
+   "title": "Comparing biocompatibility of transfection protocols and studying the interaction of nanodiamonds with yeast cells for quantum sensing",
    "authors": [
-    "Xiaojiang Wang",
-    "Xin Li",
-    "Wanshan Shen",
-    "Zhitong Yin",
-    "Wen Yuan Hao",
-    "Huan Fei Wen",
-    "Zhong Hao Li",
-    "Hao Guo",
-    "Zongmin Ma",
-    "Jun Tang",
-    "Jun Liu"
+    "A. Boskovic",
+    "H. Jain",
+    "J. Radakovic",
+    "P. Martucci",
+    "D. Calugaru",
+    "F.P. Perona Martinez",
+    "M. Volkova",
+    "C. Reyes-San Martin",
+    "S. Cinti",
+    "B.W. Peterson",
+    "R. Schirhagl"
    ],
-   "abstract": "Abstract Reconstructing interfacial thermal fields from wide-field nitrogen-vacancy (NV) measurements remains challenging because of optical diffraction, heat diffusion, and measurement noise. In this work, NV resonance shifts are converted into temperature-equivalent response maps using an experimental temperature calibration. We introduce a field diffusion decoupling model (FDDM), which performs regularized inversion under the physical constraints of Fourier heat conduction to estimate a model-consistent spatial response on the diamond side of the cell–diamond interface. The system achieves a continuous-wave electron spin resonance (CW-ESR) noise-equivalent temperature sensitivity of 10.19 mK·Hz−1/2. In live-cell measurements, the framework yields an effective model-reconstructed feature width of 269.8 nm, with a 95% confidence interval of 243.8–295.8 nm, under the defined FDDM assumptions. In live HeLa cells, the reconstructed maps display heterogeneous spatial responses near filopodial regions. Baicalein-induced filopodial collapse coincides with a lower mean reconstructed response and reduced spatial heterogeneity, suggesting an association between cellular morphology and the cell-associated interfacial response under the specified experimental conditions. This work provides a physics-constrained quantum sensing route to estimate spatial thermal details blurred by heat diffusion, enabling submicron interfacial thermal profiling of live cells without improving the fundamental optical diffraction limit.",
-   "venue": "ACS Photonics",
-   "created": "2026-12-12T16:01:45Z",
+   "abstract": "",
+   "venue": "Diamond and Related Materials",
+   "created": "2026-12-13T01:49:08Z",
+   "published": "2027-2",
+   "doi": "10.1016/j.diamond.2026.114466",
+   "_key": "10.1016/j.diamond.2026.114466",
+   "score": 3
+  },
+  {
+   "source": "OpenAlex",
+   "id": "10.1038/s42005-026-02952-6",
+   "url": "https://doi.org/10.1038/s42005-026-02952-6",
+   "title": "Double-bracket algorithmic cooling",
+   "authors": [
+    "Mohammed Alghadeer",
+    "Khanh Uyen Giang",
+    "Shuxiang Cao",
+    "Simone D Fasciati",
+    "Michèle Piscitelli",
+    "Nelly H. Y. Ng",
+    "Peter Leek",
+    "Marek Gluza",
+    "Mustafa S. Bakr"
+   ],
+   "abstract": "Algorithmic cooling shows that it is possible to locally reduce the entropy of a qubit belonging to an isolated ensemble such as nuclear spins in molecules or nitrogen-vacancy centers in diamonds. In the same physical setting, we introduce double-bracket algorithmic cooling (DBAC), a protocol that systematically suppresses quantum coherence of pure states. DBAC achieves this by simulating quantum imaginary-time evolution through recursive unitary synthesis of Riemannian steepest-descent flows and it utilizes density-matrix exponentiation as a subroutine. This subroutine makes DBAC a concrete instance of a dynamic quantum algorithm that operates using quantum information stored in copies of the input states. Thus, the physically executed circuit structure of DBAC is independent of the input state, while the effective operation is programmed by the instruction copies themselves, enabling the extension of algorithmic cooling from targeting entropy to quantum coherence without resorting to measurements. In analogy with Nernst’s principle, DBAC exhibits improved cooling performance as additional input qubits are supplied as quantum instructions. Our work demonstrates that dynamic quantum algorithms are a promising route toward new protocols for coherent state-manipulation tasks in isolated quantum systems for quantum thermodynamics.",
+   "venue": "Communications Physics",
+   "created": "2025-10-10T00:00:00",
    "published": "2026-12-12",
-   "doi": "10.1021/acsphotonics.6c02701",
-   "_key": "10.1021/acsphotonics.6c02701",
-   "score": 12
-  },
-  {
-   "source": "OpenAlex",
-   "id": "10.1021/acsnanoscienceau.6c00125",
-   "url": "https://doi.org/10.1021/acsnanoscienceau.6c00125",
-   "title": "Surface-Chemistry-Driven Enhancement of Spin Coherence in Nanodiamonds under Zero Applied Magnetic Field",
-   "authors": [
-    "Tulika Agrawal",
-    "Qi Lu",
-    "Kaiqi Wu",
-    "Zhen Wang",
-    "Robert Graf",
-    "Martin Bodo Plenio",
-    "Tanja Weil",
-    "Yingke Wu"
-   ],
-   "abstract": "Nanodiamonds hosting nitrogen−vacancy (NV) centers are promising quantum sensors for probing biological environments, yet their spin coherence is highly sensitive to surface chemistry which can limit the sensitivity. Here, we systematically investigate how bio-relevant surface coatings govern NV spin coherence under zero applied magnetic field. Bare nanodiamonds were compared with noncovalently encapsulated nanogel (NG) and covalently grafted polyglycerol (PG) coatings using Hahn echo and geometric spin echo sequences optimized for rapid biosensing. Relative to the bare ND Hahn echo baseline, the combined use of geometric spin echo and surface coating increased T2 by 73% for PG-coated NDs and 36% for NG-coated NDs in air, despite comparable high reduction in ensemble surface spins for NDNG and NDPG in electron paramagnetic resonance (EPR) measurement. These results reveal that covalent surface passivation additionally suppresses surface charge fluctuations more effectively than noncovalent encapsulation in air, directly linking surface chemistry to the quantum coherence performance. These findings establish a quantitative link between interface design and spin coherence under zero applied magnetic field, providing materials design rules for next-generation nanodiamond-based quantum biosensors.",
-   "venue": "ACS Nanoscience Au",
-   "created": "2026-05-26T00:00:00",
-   "published": "2026-12-11",
-   "doi": "10.1021/acsnanoscienceau.6c00125",
-   "_key": "10.1021/acsnanoscienceau.6c00125",
-   "score": 8
-  },
-  {
-   "source": "OpenAlex",
-   "id": "10.1103/v4xg-llk6",
-   "url": "https://doi.org/10.1103/v4xg-llk6",
-   "title": "Excited state optimization for strongly correlated quantum defects using ensemble variational Monte Carlo",
-   "authors": [
-    "Kevin G. Kleiner",
-    "Lucas K. Wagner"
-   ],
-   "abstract": "Using the recently introduced ensemble variational Monte Carlo (VMC) technique, we study optimized wave functions for strongly correlated point defects, including nitrogen-vacancy and silicon-vacancy centers in diamond and substitutional iron and chromium impurities in aluminum nitride. We study the effects of fully optimized determinant expansion parameters, orbitals, and Jastrow correlation factors on these systems. We find that orbitals from the hybrid functional PBE0 are much better (have lower objective functional) than semilocal PBE, which changes the excitation energies by 0.02-0.36 eV on average. Further variational optimization of the wave function parameters changes the excitation energies by 0.00-0.22 eV on average. The parameter class that most lowers the objective functional varies from defect to defect, so that optimizing all parameters is necessary to obtain the variationally best trial states within this .",
-   "venue": "Physical review. B./Physical review. B",
-   "created": "2026-08-01T00:00:00",
-   "published": "2026-12-11",
-   "doi": "10.1103/v4xg-llk6",
-   "_key": "10.1103/v4xg-llk6",
+   "doi": "10.1038/s42005-026-02952-6",
+   "_key": "10.1038/s42005-026-02952-6",
    "score": 2
-  },
-  {
-   "source": "OpenAlex",
-   "id": "10.3390/coatings16121467",
-   "url": "https://doi.org/10.3390/coatings16121467",
-   "title": "Characteristics of Detonation Nanodiamonds and Analysis of Their Aggregation and Deagglomeration Process",
-   "authors": [
-    "Julia Śniadek",
-    "L. Kukiełka",
-    "Petr Louda",
-    "Totka Bakalová",
-    "Magdalena Zdanowicz",
-    "K. Mitura"
-   ],
-   "abstract": "Detonation nanodiamonds (DNDs) are promising nanofillers for polymer composites due to their small particle size, high specific surface area, and exceptional mechanical properties. However, their high surface energy and strong interparticle interactions promote rapid agglomeration, limiting their effective dispersion in polymer matrices. The presence of large and stable agglomerates can reduce the accessible surface area of DNDs and limit their interaction with the polymer matrix. Accordingly, controlling agglomerate size is critical for achieving a uniform distribution of the nanofiller and fully utilizing its potential. This is particularly important when DNDs are intended for melt processing, where insufficient dispersion may lead to non-uniform material properties and localized defects. Therefore, deagglomeration is essential to improve particle dispersion. The aim of the study was DND deagglomeration, including milling in the presence of NaCl via ball milling and investigation of mechanical disintegration using rotating blades and evaluation of the influence of process parameters and the presence of NaCl as a solid milling aid on the size of nanodiamond agglomerates. DND size was determined by laser diffraction particle size analysis, and conditions that most effectively reduce agglomerate size and improve DND dispersion were identified. The results provide a basis for optimizing DND processing conditions prior to further incorporation into polymer matrices. The findings may contribute to the future development of more homogeneous DND-modified polymer films with improved and more predictable performance.",
-   "venue": "Coatings",
-   "created": "2026-12-12T00:00:00",
-   "published": "2026-12-11",
-   "doi": "10.3390/coatings16121467",
-   "_key": "10.3390/coatings16121467",
-   "score": 0
   }
  ]
 }
