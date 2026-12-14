@@ -1,20 +1,16 @@
-# NV watch digest 2026-12-13
+# NV watch digest 2026-12-14
 
-Generated 2026-12-13T19:10:54+00:00 UTC. Search window 2026-12-08T19:10+00:00 → 2026-12-13T19:10+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-14T15:46:37+00:00 UTC. Search window 2026-12-09T15:46+00:00 → 2026-12-14T15:46+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 0 hits of 0 scanned; arXiv-OAI: ok, 12 hits; arXiv-API: ok, 5 hits; Crossref: ok, 12 hits; OpenAlex: ok, 45 hits; arXiv: ok, 12 hits
+Sources: arXiv-RSS: ok, 0 hits of 281 scanned; arXiv-OAI: ok, 8 hits; arXiv-API: ok, 3 hits; Crossref: ok, 11 hits; OpenAlex: ok, 45 hits; arXiv: ok, 8 hits
 
-arXiv announcement covered by RSS: 2026-12-13. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/49151513705
+arXiv announcement covered by RSS: 2026-12-14. Journal abstracts back-filled: 0/0.
+Run: https://github.com/meeaco/nv-watch/actions/runs/49326050453
 
 ## arXiv (0 new)
 
-## Journals (2 new)
+## Journals (1 new)
 
-### [Comparing biocompatibility of transfection protocols and studying the interaction of nanodiamonds with yeast cells for quantum sensing](https://doi.org/10.1016/j.diamond.2026.114466)
-- A. Boskovic et al. (11 authors) · Diamond and Related Materials · created 2026-12-13 · published 2027-2 · via Crossref · relevance score 3
-- Abstract: (not provided by any index)
-
-### [Double-bracket algorithmic cooling](https://doi.org/10.1038/s42005-026-02952-6)
-- Mohammed Alghadeer et al. (9 authors) · Communications Physics · created 2025-10-10 · published 2026-12-12 · via OpenAlex · relevance score 2
-- Abstract: Algorithmic cooling shows that it is possible to locally reduce the entropy of a qubit belonging to an isolated ensemble such as nuclear spins in molecules or nitrogen-vacancy centers in diamonds. In the same physical setting, we introduce double-bracket algorithmic cooling (DBAC), a protocol that systematically suppresses quantum coherence of pure states. DBAC achieves this by simulating quantum imaginary-time evolution through recursive unitary synthesis of Riemannian steepest-descent flows and it utilizes density-matrix exponentiation as a subroutine. This subroutine makes DBAC a concrete instance of a dynamic quantum algorithm that operates using quantum information stored in copies of the input states. Thus, the physically executed circuit structure of DBAC is independent of the input state, while the effective operation is programmed by the instruction copies themselves, enabling the extension of algorithmic cooling from targeting entropy to quantum coherence without resorting to measurements. In analogy with Nernst’s principle, DBAC exhibits improved cooling performance as additional input qubits are supplied as quantum instructions. Our work demonstrates that dynamic quantum algorithms are a promising route toward new protocols for coherent state-manipulation tasks in isolated quantum systems for quantum thermodynamics.
+### [Live‐Cell Multimodal Cytoskeletal Motion Sensing via Actin‐Associated Nanodiamonds](https://doi.org/10.1002/smll.76875)
+- Takuya Genjo, Tamami Yanagi, Kiichi Kaminaga, Ryuji Igarashi · Small · created 2026-12-14 · published 2026-12-13 · via OpenAlex · relevance score 3
+- Abstract: Cells use cytoskeletal force to control migration, adhesion, morphogenesis, and tissue homeostasis. Although existing approaches can determine intracellular tension or visualize actin remodeling, the physical deformation of cytoskeletal fibers—stretching, distortion, and rotation—that links molecular‐scale mechanics to cell‐scale remodeling remains difficult to measure in living cells. Here we report an actin‐associated nanodiamond‐based method for live‐cell multimodal motion sensing of stress fibers. Fluorescent nanodiamonds conjugated with globular actin were engineered to associate with polymerized actin structures, combining photostable fluorescence with orientation sensing via nitrogen‐vacancy centers. After delivery into fibroblasts, these nanodiamonds associated with actin stress fibers and enabled drift‐resistant interprobe measurements. Two‐probe tracking captured axial contraction and extension, while three‐probe geometry resolved lateral distortion by comparing local path length with end‐to‐end distance. Nitrogen‐vacancy spin readout tracked changes in nanodiamond orientation, providing a local rotational readout associated with stress‐fiber dynamics. Our measurements were attenuated by a myosin‐II inhibitor, indicating they were coupled to stress‐fiber dynamics. These analyses convert nanodiamond position and orientation into readouts of axial and lateral deformation and local rotational dynamics associated with probe‐defined stress‐fiber segments. By accessing the missing layer of deformation between intracellular tension and force‐induced remodeling, actin‐associated nanodiamonds provide a generalizable strategy for live‐cell multimodal motion sensing of intracellular polymeric assemblies.

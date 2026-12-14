@@ -1,38 +1,38 @@
 {
- "generated_utc": "2026-12-13T19:10:54+00:00",
- "date": "2026-12-13",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49151513705",
- "arxiv_announcement": "2026-12-13",
+ "generated_utc": "2026-12-14T15:46:37+00:00",
+ "date": "2026-12-14",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49326050453",
+ "arxiv_announcement": "2026-12-14",
  "abstract_backfill": {
   "missing": 0,
   "filled": 0,
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-08T19:10+00:00",
-  "2026-12-13T19:10+00:00"
+  "2026-12-09T15:46+00:00",
+  "2026-12-14T15:46+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
    "hits": 0,
-   "secs": 13,
-   "scanned": 0
+   "secs": 14,
+   "scanned": 281
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 12,
-   "secs": 54
+   "hits": 8,
+   "secs": 35
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 5,
+   "hits": 3,
    "secs": 11
   },
   "Crossref": {
    "ok": true,
-   "hits": 12,
-   "secs": 13
+   "hits": 11,
+   "secs": 23
   },
   "OpenAlex": {
    "ok": true,
@@ -41,60 +41,29 @@
   },
   "arXiv": {
    "ok": true,
-   "hits": 12
+   "hits": 8
   }
  },
  "arxiv_new": [],
  "journal_new": [
   {
-   "source": "Crossref",
-   "id": "10.1016/j.diamond.2026.114466",
-   "url": "https://doi.org/10.1016/j.diamond.2026.114466",
-   "title": "Comparing biocompatibility of transfection protocols and studying the interaction of nanodiamonds with yeast cells for quantum sensing",
-   "authors": [
-    "A. Boskovic",
-    "H. Jain",
-    "J. Radakovic",
-    "P. Martucci",
-    "D. Calugaru",
-    "F.P. Perona Martinez",
-    "M. Volkova",
-    "C. Reyes-San Martin",
-    "S. Cinti",
-    "B.W. Peterson",
-    "R. Schirhagl"
-   ],
-   "abstract": "",
-   "venue": "Diamond and Related Materials",
-   "created": "2026-12-13T01:49:08Z",
-   "published": "2027-2",
-   "doi": "10.1016/j.diamond.2026.114466",
-   "_key": "10.1016/j.diamond.2026.114466",
-   "score": 3
-  },
-  {
    "source": "OpenAlex",
-   "id": "10.1038/s42005-026-02952-6",
-   "url": "https://doi.org/10.1038/s42005-026-02952-6",
-   "title": "Double-bracket algorithmic cooling",
+   "id": "10.1002/smll.76875",
+   "url": "https://doi.org/10.1002/smll.76875",
+   "title": "Live‐Cell Multimodal Cytoskeletal Motion Sensing via Actin‐Associated Nanodiamonds",
    "authors": [
-    "Mohammed Alghadeer",
-    "Khanh Uyen Giang",
-    "Shuxiang Cao",
-    "Simone D Fasciati",
-    "Michèle Piscitelli",
-    "Nelly H. Y. Ng",
-    "Peter Leek",
-    "Marek Gluza",
-    "Mustafa S. Bakr"
+    "Takuya Genjo",
+    "Tamami Yanagi",
+    "Kiichi Kaminaga",
+    "Ryuji Igarashi"
    ],
-   "abstract": "Algorithmic cooling shows that it is possible to locally reduce the entropy of a qubit belonging to an isolated ensemble such as nuclear spins in molecules or nitrogen-vacancy centers in diamonds. In the same physical setting, we introduce double-bracket algorithmic cooling (DBAC), a protocol that systematically suppresses quantum coherence of pure states. DBAC achieves this by simulating quantum imaginary-time evolution through recursive unitary synthesis of Riemannian steepest-descent flows and it utilizes density-matrix exponentiation as a subroutine. This subroutine makes DBAC a concrete instance of a dynamic quantum algorithm that operates using quantum information stored in copies of the input states. Thus, the physically executed circuit structure of DBAC is independent of the input state, while the effective operation is programmed by the instruction copies themselves, enabling the extension of algorithmic cooling from targeting entropy to quantum coherence without resorting to measurements. In analogy with Nernst’s principle, DBAC exhibits improved cooling performance as additional input qubits are supplied as quantum instructions. Our work demonstrates that dynamic quantum algorithms are a promising route toward new protocols for coherent state-manipulation tasks in isolated quantum systems for quantum thermodynamics.",
-   "venue": "Communications Physics",
-   "created": "2025-10-10T00:00:00",
-   "published": "2026-12-12",
-   "doi": "10.1038/s42005-026-02952-6",
-   "_key": "10.1038/s42005-026-02952-6",
-   "score": 2
+   "abstract": "Cells use cytoskeletal force to control migration, adhesion, morphogenesis, and tissue homeostasis. Although existing approaches can determine intracellular tension or visualize actin remodeling, the physical deformation of cytoskeletal fibers—stretching, distortion, and rotation—that links molecular‐scale mechanics to cell‐scale remodeling remains difficult to measure in living cells. Here we report an actin‐associated nanodiamond‐based method for live‐cell multimodal motion sensing of stress fibers. Fluorescent nanodiamonds conjugated with globular actin were engineered to associate with polymerized actin structures, combining photostable fluorescence with orientation sensing via nitrogen‐vacancy centers. After delivery into fibroblasts, these nanodiamonds associated with actin stress fibers and enabled drift‐resistant interprobe measurements. Two‐probe tracking captured axial contraction and extension, while three‐probe geometry resolved lateral distortion by comparing local path length with end‐to‐end distance. Nitrogen‐vacancy spin readout tracked changes in nanodiamond orientation, providing a local rotational readout associated with stress‐fiber dynamics. Our measurements were attenuated by a myosin‐II inhibitor, indicating they were coupled to stress‐fiber dynamics. These analyses convert nanodiamond position and orientation into readouts of axial and lateral deformation and local rotational dynamics associated with probe‐defined stress‐fiber segments. By accessing the missing layer of deformation between intracellular tension and force‐induced remodeling, actin‐associated nanodiamonds provide a generalizable strategy for live‐cell multimodal motion sensing of intracellular polymeric assemblies.",
+   "venue": "Small",
+   "created": "2026-12-14T00:00:00",
+   "published": "2026-12-13",
+   "doi": "10.1002/smll.76875",
+   "_key": "10.1002/smll.76875",
+   "score": 3
   }
  ]
 }

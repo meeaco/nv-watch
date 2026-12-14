@@ -1,0 +1,69 @@
+{
+ "generated_utc": "2026-12-14T15:46:37+00:00",
+ "date": "2026-12-14",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49326050453",
+ "arxiv_announcement": "2026-12-14",
+ "abstract_backfill": {
+  "missing": 0,
+  "filled": 0,
+  "errors": []
+ },
+ "search_window_utc": [
+  "2026-12-09T15:46+00:00",
+  "2026-12-14T15:46+00:00"
+ ],
+ "sources": {
+  "arXiv-RSS": {
+   "ok": true,
+   "hits": 0,
+   "secs": 14,
+   "scanned": 281
+  },
+  "arXiv-OAI": {
+   "ok": true,
+   "hits": 8,
+   "secs": 35
+  },
+  "arXiv-API": {
+   "ok": true,
+   "hits": 3,
+   "secs": 11
+  },
+  "Crossref": {
+   "ok": true,
+   "hits": 11,
+   "secs": 23
+  },
+  "OpenAlex": {
+   "ok": true,
+   "hits": 45,
+   "secs": 2
+  },
+  "arXiv": {
+   "ok": true,
+   "hits": 8
+  }
+ },
+ "arxiv_new": [],
+ "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1002/smll.76875",
+   "url": "https://doi.org/10.1002/smll.76875",
+   "title": "Live‐Cell Multimodal Cytoskeletal Motion Sensing via Actin‐Associated Nanodiamonds",
+   "authors": [
+    "Takuya Genjo",
+    "Tamami Yanagi",
+    "Kiichi Kaminaga",
+    "Ryuji Igarashi"
+   ],
+   "abstract": "Cells use cytoskeletal force to control migration, adhesion, morphogenesis, and tissue homeostasis. Although existing approaches can determine intracellular tension or visualize actin remodeling, the physical deformation of cytoskeletal fibers—stretching, distortion, and rotation—that links molecular‐scale mechanics to cell‐scale remodeling remains difficult to measure in living cells. Here we report an actin‐associated nanodiamond‐based method for live‐cell multimodal motion sensing of stress fibers. Fluorescent nanodiamonds conjugated with globular actin were engineered to associate with polymerized actin structures, combining photostable fluorescence with orientation sensing via nitrogen‐vacancy centers. After delivery into fibroblasts, these nanodiamonds associated with actin stress fibers and enabled drift‐resistant interprobe measurements. Two‐probe tracking captured axial contraction and extension, while three‐probe geometry resolved lateral distortion by comparing local path length with end‐to‐end distance. Nitrogen‐vacancy spin readout tracked changes in nanodiamond orientation, providing a local rotational readout associated with stress‐fiber dynamics. Our measurements were attenuated by a myosin‐II inhibitor, indicating they were coupled to stress‐fiber dynamics. These analyses convert nanodiamond position and orientation into readouts of axial and lateral deformation and local rotational dynamics associated with probe‐defined stress‐fiber segments. By accessing the missing layer of deformation between intracellular tension and force‐induced remodeling, actin‐associated nanodiamonds provide a generalizable strategy for live‐cell multimodal motion sensing of intracellular polymeric assemblies.",
+   "venue": "Small",
+   "created": "2026-12-14T00:00:00",
+   "published": "2026-12-13",
+   "doi": "10.1002/smll.76875",
+   "_key": "10.1002/smll.76875",
+   "score": 3
+  }
+ ]
+}
