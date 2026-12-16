@@ -1,30 +1,28 @@
 {
- "generated_utc": "2026-12-16T13:45:41+00:00",
+ "generated_utc": "2026-12-16T15:26:57+00:00",
  "date": "2026-12-16",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49811211222",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49832718417",
  "arxiv_announcement": "2026-12-16",
  "abstract_backfill": {
-  "missing": 1,
+  "missing": 0,
   "filled": 0,
-  "errors": [
-   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
-  ]
+  "errors": []
  },
  "search_window_utc": [
-  "2026-12-11T13:45+00:00",
-  "2026-12-16T13:45+00:00"
+  "2026-12-11T15:26+00:00",
+  "2026-12-16T15:26+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
    "hits": 2,
-   "secs": 14,
+   "secs": 13,
    "scanned": 339
   },
   "arXiv-OAI": {
    "ok": true,
    "hits": 9,
-   "secs": 61
+   "secs": 49
   },
   "arXiv-API": {
    "ok": true,
@@ -33,8 +31,8 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 9,
-   "secs": 31
+   "hits": 10,
+   "secs": 21
   },
   "OpenAlex": {
    "ok": true,
@@ -193,6 +191,28 @@
    "published": "2026-12-16",
    "doi": "10.1140/epjqt/s40507-026-00616-6",
    "_key": "10.1140/epjqt/s40507-026-00616-6",
+   "score": 1
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/s26247945",
+   "url": "https://doi.org/10.3390/s26247945",
+   "title": "Quantitative Measurement of Microgroove Width on Ferromagnetic Cylinders Using Diamond Nitrogen-Vacancy Magnetometry",
+   "authors": [
+    "Chaofan Sun",
+    "Xiaokuan Li",
+    "Wei Li",
+    "Yanchen Han",
+    "Shaochun Zhang",
+    "Xiangdong Chen",
+    "Yongjun Yang"
+   ],
+   "abstract": "Diamond nitrogen-vacancy (NV) center magnetometry has been applied to magnetic defect detection in ferromagnetic materials, whereas quantitative microgroove-width characterization on rotating cylindrical surfaces at low lift-off has received limited attention. Here, we developed a magnetic flux leakage (MFL) measurement system combining a stationary NV probe and a rotating steel cylinder. The peak-normalized integral breadth, β = A/D, where A and D denote the integrated area and peak amplitude of the MFL anomaly, respectively, was compared with peak amplitude, integrated area and full width at half maximum using power-law calibration and leave-one-width-out cross-validation, with optically measured groove widths as references. Measurements on eight specimens with groove widths of 102.17–301.05 μm and depths of approximately 200 μm showed that β consistently yielded the lowest condition-mean cross-validation error among the four features across the investigated lift-off distances. At 75 μm lift-off, leave-one-width-out cross-validation yielded mean absolute percentage errors of 1.02% and 0.88% for the two specimen sets using their respective calibrations. Increasing lift-off broadened the normalized MFL profiles and weakened the relative response of β to groove width. These results demonstrate the value of integral breadth for quantitative microgroove characterization in rotational NV-MFL measurements.",
+   "venue": "Sensors",
+   "created": "2026-12-16T13:01:48Z",
+   "published": "2026-12-16",
+   "doi": "10.3390/s26247945",
+   "_key": "10.3390/s26247945",
    "score": 1
   },
   {
