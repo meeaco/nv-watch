@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-15T22:14:02+00:00",
- "date": "2026-12-15",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49660717262",
+ "generated_utc": "2026-12-16T00:27:30+00:00",
+ "date": "2026-12-16",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49683506383",
  "arxiv_announcement": "2026-12-15",
  "abstract_backfill": {
   "missing": 0,
@@ -9,8 +9,8 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-10T22:14+00:00",
-  "2026-12-15T22:14+00:00"
+  "2026-12-11T00:27+00:00",
+  "2026-12-16T00:27+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -21,8 +21,8 @@
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 10,
-   "secs": 52
+   "hits": 7,
+   "secs": 36
   },
   "arXiv-API": {
    "ok": true,
@@ -31,194 +31,19 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 9,
-   "secs": 20
+   "hits": 5,
+   "secs": 28
   },
   "OpenAlex": {
    "ok": true,
    "hits": 45,
-   "secs": 1
+   "secs": 2
   },
   "arXiv": {
    "ok": true,
-   "hits": 10
+   "hits": 7
   }
  },
- "arxiv_new": [
-  {
-   "source": "arXiv",
-   "id": "2612.21566",
-   "url": "https://arxiv.org/abs/2612.21566",
-   "title": "Tip-enhanced optically detected magnetic resonance (TODMR) overcomes the brightness-contrast trade-off",
-   "authors": [
-    "Taeyoung Moon",
-    "Kijeong Park",
-    "Hyeongwoo Lee",
-    "Hyeonmin Oh",
-    "Jeonguk Park",
-    "Kyoung-Duck Park"
-   ],
-   "abstract": "Increasing optical excitation makes diamond nitrogen-vacancy (NV) centers brighter but can simultaneously suppress the optically detected magnetic resonance (ODMR) contrast essential for sensitive quantum sensing. Here, we demonstrate that a plasmonic tip cavity can overcome this brightness-contrast trade-off through tip-enhanced ODMR (TODMR). By independently quantifying a ~65-fold excitation enhancement and a 3.7-fold radiative decay rate enhancement, we disentangle the distinct roles of optical pumping and Purcell-enhanced emission in spin readout. Rate-equation analysis reveals that Purcell-accelerated optical cycling relieves pumping-induced contrast suppression, enabling fluorescence brightness and ODMR contrast to increase simultaneously. Compared with the same NV centers without the tip cavity, TODMR achieves a 2.2-fold enhancement in ODMR contrast and a ~2-fold improvement in magnetic-field sensitivity. These findings establish Purcell engineering of spin-dependent optical dynamics as a promising strategy for enhancing the performance of solid-state quantum sensors.",
-   "primary_category": "physics.optics",
-   "categories": [
-    "physics.optics",
-    "quant-ph"
-   ],
-   "published": "2026-12-14",
-   "updated": "2026-12-15",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 4
-  },
-  {
-   "source": "arXiv",
-   "id": "2612.22258",
-   "url": "https://arxiv.org/abs/2612.22258",
-   "title": "Single-Molecule Optical Spin Detection at Room Temperature",
-   "authors": [
-    "Julia Zolg",
-    "Philipp Neumann",
-    "Tobias A. Schaub",
-    "Jens Fuhrmann",
-    "Lev Kazak",
-    "Tim R. Eichhorn",
-    "Paul Mentzel",
-    "Fedor Jelezko",
-    "Alexander J. C. Kuehne",
-    "Ilai Schwartz"
-   ],
-   "abstract": "Molecular qubits offer a tunable platform for quantum technologies but remain limited by instability and poor optical spin control under ambient conditions. Here, we report a donor-functionalized, sterically protected carbene that overcomes these limitations. By embedding the reactive spin center within a rigid lattice, we achieve unprecedented room-temperature stability ($t_{1/2}$ = 191 days). The molecule exhibits a long living triplet ground state and bright charge-transfer emission with a photoluminescence quantum yield of 27%. We demonstrate coherent spin control via Rabi oscillations and optically detected magnetic resonance (ODMR) at room temperature with contrasts up to 25% alongside single-molecule control and readout. These results bridge the long-standing gap between synthetic molecular design and solid-state quantum technologies, delivering robust color-center performance at room temperature.",
-   "primary_category": "quant-ph",
-   "categories": [
-    "cond-mat.mtrl-sci",
-    "quant-ph"
-   ],
-   "published": "2026-12-14",
-   "updated": "2026-12-15",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 3
-  },
-  {
-   "source": "arXiv",
-   "id": "2612.19250",
-   "url": "https://arxiv.org/abs/2612.19250",
-   "title": "Spin-based readout of the mechanical motion of a levitated ferromagnet",
-   "authors": [
-    "Robert Smit",
-    "Martijn Janse",
-    "Eli van der Bent",
-    "Richard Wagner",
-    "M. Luisa Mattana",
-    "B\\'alint Bosman",
-    "Bas Hensen"
-   ],
-   "abstract": "Coupling mechanical oscillators to quantum spins, such as nitrogen-vacancy (NV) centers in diamond, provides a promising route toward spin-based sensing, control, and preparation of macroscopic mechanical systems in non-classical states. Levitated ferromagnetic particles are particularly promising in this context, combining environmental isolation with strong magnetic dipole interactions. Here, we explore a proof-of-principle system to examine the interaction between a spin ensemble and a levitated magnet. We demonstrate spin-based readout of the mechanical motion of a levitated 250 {\\mu}m ferromagnetic cube confined in a magnetic Paul trap. The position-dependent magnetic field couples to an NV spin ensemble in a nearby bulk diamond, transducing mechanical displacement into changes in NV fluorescence. We characterize this coupling through spatially resolved optically detected magnetic resonance (ODMR) spectra, quantitatively reproduced by numerical simulations. Resonant excitation of a translational eigenmode is detected through spin-dependent fluorescence and independently verified by optical reflection. Interestingly, mechanical motion remains detectable without microwave driving of the spins due to transverse-field-induced mixing of the spin states. These results demonstrate spin-based, non-contact readout of the motion of levitated ferromagnets and, upon miniaturization, provide a route toward spin-based cooling and zero-point-motion-resolved detection.",
-   "primary_category": "quant-ph",
-   "categories": [
-    "cond-mat.mes-hall",
-    "quant-ph"
-   ],
-   "published": "2026-12-11",
-   "updated": "2026-12-15",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 2
-  },
-  {
-   "source": "arXiv",
-   "id": "2612.19333",
-   "url": "https://arxiv.org/abs/2612.19333",
-   "title": "All-Optical NV-Center Magnetometry for Power Transformer Diagnostics",
-   "authors": [
-    "Fernando Hildago",
-    "O. T. Whaites",
-    "Ricardo Puebla",
-    "Erik Torrontegui",
-    "Jorge Casanova",
-    "Pablo Acedo"
-   ],
-   "abstract": "NV centers in diamond have proven useful in the field of quantum sensing of magnetic fields. In power transformers, an all-dielectric probe could complement diagnostics aimed at detecting insulation degradation before partial discharges develop. All-optical sensing techniques often operate over millitesla-scale field ranges around a single feature, whereas the magnetic flux density in a power transformer core can exceed $1\\,\\mathrm{T}$. In this manuscript, we demonstrate an all-optical NV-based device to measure the magnetic field at the power frequency. Our algorithm reconstructs the field waveform by timing optical landmark crossings in the NV photoluminescence. The excited- and ground-state anticrossings provide such landmarks even during large field excursions, as long as their dips can be resolved in time. Using this approach, we mapped the amplitude of the $50\\,\\mathrm{Hz}$ magnetic field across the air gap of a laboratory transformer, measuring values in the tens of millitesla. The fiber link could thus enable field monitoring near transformer windings without electrical connections at the sensing head.",
-   "primary_category": "quant-ph",
-   "categories": [
-    "quant-ph"
-   ],
-   "published": "2026-12-11",
-   "updated": "2026-12-15",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 1
-  },
-  {
-   "source": "arXiv",
-   "id": "2612.22651",
-   "url": "https://arxiv.org/abs/2612.22651",
-   "title": "Direct Detection of Light Dark Matter via Nitrogen-Vacancy Spin Transitions",
-   "authors": [
-    "Kai Ma"
-   ],
-   "abstract": "We propose a mechanism for the direct detection of light dark matter (DM) based on localized spin transitions in negatively charged nitrogen-vacancy (${\\rm NV}^{-}$) centers in diamond. The intrinsic zero-field spin splitting of $11.9\\,\\mu{\\rm eV}$ extends the kinematic mass reach of elastic scattering down to a few eV. For a $100\\,{\\rm g}$ diamond target with an ${\\rm NV}^{-}$ concentration of $10$ ppm and a one-year exposure, assuming negligible backgrounds and a detection efficiency of $100\\%$, the projected $90\\%$ C.L. sensitivity to the spin-dependent DM--electron cross section reaches $2.1\\times10^{-42}\\,{\\rm cm^2}$ at $m_\\chi\\simeq22\\,{\\rm eV}$. Inelastic scattering provides access to theoretically motivated $\\mu{\\rm eV}$-scale dark-sector mass splittings, while exothermic and absorptive scattering extend the kinematic mass reach well below the eV scale. Although the low-mass projections are subject to astrophysical constraints, the projected sensitivity to absorptive scattering is up to four orders of magnitude stronger than the existing CDEX-10 constraint in the mass range $130\\,{\\rm eV}\\lesssim m_\\chi\\lesssim600\\,{\\rm eV}$.",
-   "primary_category": "hep-ph",
-   "categories": [
-    "cond-mat.mtrl-sci",
-    "hep-ph",
-    "quant-ph"
-   ],
-   "published": "2026-12-14",
-   "updated": "2026-12-15",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 1
-  }
- ],
- "journal_new": [
-  {
-   "source": "OpenAlex",
-   "id": "10.1021/jacs.6c20072",
-   "url": "https://doi.org/10.1021/jacs.6c20072",
-   "title": "Spin-Optical Control of Isotopically Engineered Cr4+ Molecular Color Centers",
-   "authors": [
-    "Dane A. Johnson",
-    "Pratiti Deb",
-    "Noah Mendelson",
-    "David R. Ullery",
-    "Yifan Quan",
-    "Johan van Tol",
-    "D. D. Awschalom",
-    "Danna E. Freedman"
-   ],
-   "abstract": "Molecules featuring optically addressable electron spins, also known as molecular color centers, offer the potential to dramatically accelerate quantum technologies. Molecular color centers harness the inherent bottom-up atomistic control offered by synthetic chemistry toward specific quantum applications. One key feature enabled by molecules is site-specific isotopic labeling to modify spin properties. Here, we prepare isotopically modified Cr4+ complexes in Sn4+ hosts by directly deuterating the qubit and bath separately to prepare a series of mixed cocrystals, carefully tailoring the isotopic environment surrounding the electron spin qubit. With our deuteration study, we uncover key design principles for pushing molecular color centers toward functional quantum sensors. Isotopic modification of both the Cr4+ center and Sn4+ matrix results in a 27-fold increase in photoluminescence quantum yield, competitive with some of the best examples of improvement by deuteration. ODMR experiments illustrate deuteration preserves the spin-optical interface, though changes initialization dynamics. With pulse EPR studies, we highlight that Cr4+ electron spins can detect remote 2H and 1H nuclear spins located more than 5 Å away on proximal molecules. At the same time, Cr4+ deuteration makes electron spin coherences more orientationally robust to external magnetic fields, an effect arising from reduced hyperfine coupling. Finally, we reveal that identity of surrounding nuclear spin magnetic noise, whether 1H or 2H, does not significantly matter when using CPMG protocols, yielding coherence times of ∼ 40 μs with carefully calibrated sequences. The results of our deuteration studies present strategies to enhance the performance of next generation molecular sensors.",
-   "venue": "Journal of the American Chemical Society",
-   "created": "2026-12-15T00:00:00",
-   "published": "2026-12-14",
-   "doi": "10.1021/jacs.6c20072",
-   "_key": "10.1021/jacs.6c20072",
-   "score": 2
-  }
- ]
+ "arxiv_new": [],
+ "journal_new": []
 }
