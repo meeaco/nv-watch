@@ -1,28 +1,30 @@
 {
- "generated_utc": "2026-12-16T12:29:38+00:00",
+ "generated_utc": "2026-12-16T13:45:41+00:00",
  "date": "2026-12-16",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49796819596",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49811211222",
  "arxiv_announcement": "2026-12-16",
  "abstract_backfill": {
-  "missing": 0,
+  "missing": 1,
   "filled": 0,
-  "errors": []
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
  },
  "search_window_utc": [
-  "2026-12-11T12:29+00:00",
-  "2026-12-16T12:29+00:00"
+  "2026-12-11T13:45+00:00",
+  "2026-12-16T13:45+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
    "hits": 2,
-   "secs": 13,
+   "secs": 14,
    "scanned": 339
   },
   "arXiv-OAI": {
    "ok": true,
    "hits": 9,
-   "secs": 53
+   "secs": 61
   },
   "arXiv-API": {
    "ok": true,
@@ -31,13 +33,13 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 8,
-   "secs": 30
+   "hits": 9,
+   "secs": 31
   },
   "OpenAlex": {
    "ok": true,
    "hits": 45,
-   "secs": 2
+   "secs": 1
   },
   "arXiv": {
    "ok": true,
@@ -192,6 +194,23 @@
    "doi": "10.1140/epjqt/s40507-026-00616-6",
    "_key": "10.1140/epjqt/s40507-026-00616-6",
    "score": 1
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1063/5.0355386",
+   "url": "https://doi.org/10.1063/5.0355386",
+   "title": "Erratum: “Investigating the initialization and readout of relative populations of NV− and NV0 defects in diamond” [J. Appl. Phys. <b>135</b> , 245702, (2024)]",
+   "authors": [
+    "Rodrick Kuate Defo",
+    "Steven L. Richardson"
+   ],
+   "abstract": "",
+   "venue": "Journal of Applied Physics",
+   "created": "2026-12-16T12:03:49Z",
+   "published": "2026-12-16",
+   "doi": "10.1063/5.0355386",
+   "_key": "10.1063/5.0355386",
+   "score": 0
   }
  ]
 }

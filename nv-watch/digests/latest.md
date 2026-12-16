@@ -1,11 +1,11 @@
 # NV watch digest 2026-12-16
 
-Generated 2026-12-16T12:29:38+00:00 UTC. Search window 2026-12-11T12:29+00:00 → 2026-12-16T12:29+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-16T13:45:41+00:00 UTC. Search window 2026-12-11T13:45+00:00 → 2026-12-16T13:45+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 2 hits of 339 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: ok, 7 hits; Crossref: ok, 8 hits; OpenAlex: ok, 45 hits; arXiv: ok, 9 hits
+Sources: arXiv-RSS: ok, 2 hits of 339 scanned; arXiv-OAI: ok, 9 hits; arXiv-API: ok, 7 hits; Crossref: ok, 9 hits; OpenAlex: ok, 45 hits; arXiv: ok, 9 hits
 
-arXiv announcement covered by RSS: 2026-12-16. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/49796819596
+arXiv announcement covered by RSS: 2026-12-16. Journal abstracts back-filled: 0/1 (Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque).
+Run: https://github.com/meeaco/nv-watch/actions/runs/49811211222
 
 ## arXiv (2 new)
 
@@ -17,7 +17,7 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/49796819596
 - Anom Trenggana et al. (5 authors) · arXiv:2612.23163 · quant-ph (cats: quant-ph) · submitted 2026-12-14 · relevance score 0 · found by arXiv-RSS+arXiv-OAI+arXiv-API
 - Abstract: In this study, we investigate using a Mexican-hat or double-well potential in a Stern-Gerlach Interferometry (SGI) protocol to generate a large spatial superposition in a massive object. The massive object considered in this study is a nanodiamond particle embedded with a nitrogen-vacancy (NV) centre. By employing a double-well potential, we can increase the spatial separation and then return it to its initial condition, allowing the two wave packets to recombine at the end of the protocol. For a nanodiamond with a mass of $10^{-15}\,\mathrm{kg}$, we obtain a maximum spatial superposition distance of $\sim {\cal O}(400)\,\mathrm{\mu m}$ within a protocol duration of $0.305\,\mathrm{s}$. We can still vary this maximum spatial superposition distance by adjusting the width of the double-well potential, or more specifically, the separation between its two minima. In addition to investigating the spatial superposition distance, we also study the interference contrast at the end of the protocol by considering magnetic-field fluctuations, initial-position fluctuations, and initial-velocity fluctuations, which may arise from state preparation. The results show that the nanodiamond's wave function can still recombine when magnetic-field fluctuations or initial-position or initial-velocity deviations are sufficiently small; we quantify them systematically in this paper. We find that we can tolerate the linear magnetic field gradient to be of order $\delta \eta_{nl}/\eta_{nl} \sim 10^{-9}$, and $\delta \eta_{l}/\eta_{l}\sim 10^{-7}$ for the $99\%$ contrast, which is better than our previous studies. We also quantify the tolerance in the initial position of the nanodiamond to be $\delta x<10\times \delta x^{\rm zpf}$ for the Gaussian width of the initial wave packet at the time of initialisation, $2\times 10^{-11}$ m, for $99\%$ contrast in the interference.
 
-## Journals (4 new)
+## Journals (5 new)
 
 ### [Robust Scanning Thermal and Magnetic Imaging with an Optically Trapped Nanodiamond Quantum Probe](https://doi.org/10.1021/acsnano.6c14576)
 - Yihao Yan et al. (6 authors) · ACS Nano · created 2026-12-16 · published 2026-12-16 · via Crossref · relevance score 7
@@ -34,3 +34,7 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/49796819596
 ### [Quantum sensing for healthcare: advances, applications, and future directions in stationary diagnostics and wearables](https://doi.org/10.1140/epjqt/s40507-026-00616-6)
 - Samya Muhuri, Manisha Panjeta, Tanveer Ahmed · EPJ Quantum Technology · created 2026-12-16 · published 2026-12-16 · via Crossref · relevance score 1
 - Abstract: Abstract Quantum sensing is a nascent technology that could potentially expand the capabilities of medical diagnostics and wearable healthcare systems. The sensors use quantum coherence, spin dynamics and other quantum effects to provide highly sensitive measurements of physical and biochemical signals, and may be used for non-invasive diagnostics and continuous physiological monitoring. In this paper, we review recent progress and future directions for quantum sensing in healthcare, focusing on nitrogen-vacancy (NV) centers in diamond, optically pumped magnetometers (OPMs) and integrated photonic systems. Applications in neurology, cardiology, oncology, infectious disease detection, and wearable healthcare are discussed. We also address the technological and translational challenges associated with sensor miniaturization, stability of measurements, interpretation of signals, scalability, and regulatory adoption. We further discuss promising directions of artificial intelligence (AI)-assisted signal analysis, hybrid quantum-classical diagnostic architecture, and integration of quantum sensing into existing healthcare systems. Finally, a roadmap is presented outlining the technological, clinical and regulatory milestones for the development and uptake of quantum-enabled healthcare technologies. The survey gives an interdisciplinary perspective on the opportunities and limitations of quantum sensing for the advancement of stationary diagnostics, wearable monitoring, and future personalized healthcare.
+
+### [Erratum: “Investigating the initialization and readout of relative populations of NV− and NV0 defects in diamond” [J. Appl. Phys. <b>135</b> , 245702, (2024)]](https://doi.org/10.1063/5.0355386)
+- Rodrick Kuate Defo, Steven L. Richardson · Journal of Applied Physics · created 2026-12-16 · published 2026-12-16 · via Crossref · relevance score 0
+- Abstract: (not provided by any index)
