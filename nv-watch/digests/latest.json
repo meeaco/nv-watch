@@ -1,28 +1,28 @@
 {
- "generated_utc": "2026-12-16T15:26:57+00:00",
- "date": "2026-12-16",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49832718417",
- "arxiv_announcement": "2026-12-16",
+ "generated_utc": "2026-12-17T07:21:30+00:00",
+ "date": "2026-12-17",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/49999966076",
+ "arxiv_announcement": "2026-12-17",
  "abstract_backfill": {
   "missing": 0,
   "filled": 0,
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-11T15:26+00:00",
-  "2026-12-16T15:26+00:00"
+  "2026-12-12T07:21+00:00",
+  "2026-12-17T07:21+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
    "hits": 2,
    "secs": 13,
-   "scanned": 339
+   "scanned": 369
   },
   "arXiv-OAI": {
    "ok": true,
    "hits": 9,
-   "secs": 49
+   "secs": 50
   },
   "arXiv-API": {
    "ok": true,
@@ -31,8 +31,8 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 10,
-   "secs": 21
+   "hits": 8,
+   "secs": 29
   },
   "OpenAlex": {
    "ok": true,
@@ -47,190 +47,73 @@
  "arxiv_new": [
   {
    "source": "arXiv",
-   "id": "2612.24723",
-   "url": "https://arxiv.org/abs/2612.24723",
-   "title": "Bias-Field-Enhanced Rotation Sensing with Solid-State Spins",
+   "id": "2612.27013",
+   "url": "https://arxiv.org/abs/2612.27013",
+   "title": "A Low-Anisotropy Optically Polarizable Vacancy Defect in Diamond for Nuclear Hyperpolarization",
    "authors": [
-    "Yicheng Xiao",
-    "Siyu Li",
-    "Yifan Shi",
-    "Aoqin Liang",
-    "Xiaokang Li",
-    "Peixi Xia",
-    "Yanxi Wu",
-    "Bozu Zhang",
-    "Guoqing Wang"
+    "Yuliya Mindarava",
+    "Martin C. Korzeczek",
+    "Lev Kazak",
+    "Shinobu Onoda",
+    "Wolfgang Knolle",
+    "Hirokazu Tsuji",
+    "Yutaka Kobayashi",
+    "Junichi Isoya",
+    "R\\'emi Blinder",
+    "Martin B. Plenio",
+    "Fedor Jelezko"
    ],
-   "abstract": "Solid-state spin gyroscopes are promising candidates for inertial sensing, owing to their compact size and long-term stability under ambient conditions, yet their sensitivity is constrained by limited rotation-induced phase accumulation. In diamond nitrogen-vacancy (NV) centers, the adiabatic reorientation of nuclear spin polarization offers an alternative means of sensing rotation. However, the magnetic-field response of the NV Hamiltonian remains capped by the electron gyromagnetic ratio. Here, we show that a bias field fixed to the diamond can nevertheless produce closely spaced electron-nuclear eigenstates whose nuclear polarization is exceptionally sensitive to minute mechanical tilts. For a 500 G laboratory field and a 0.5 G residual field, we predict sensitivity gains of approximately 500 over hyperfine-enhanced sensing and $10^4$ over nuclear-spin Ramsey sensing at equal readout efficiency. We further derive a scaling law for the nuclear polarization lifetime, which can exceed the electron spin relaxation time by two orders of magnitude. These findings point to the potential of engineering the angular response of long-lived spin states for high-precision inertial sensing with existing solid-state spin technology.",
+   "abstract": "Optically polarized defects in diamond offer a route to room-temperature nuclear hyperpolarization, but commonly exhibit large zero-field splittings that limit polarization transfer in randomly oriented ensembles. Here, we investigate the excited quintet state of the neutral vacancy ($V^{0}({}^{5}A_{2})$), whose cubic symmetry suppresses all second-order zero-field splitting terms. Using electron paramagnetic resonance, we determine a fourth-order splitting parameter of $|a|/(2\\pi)=16.2 \\mathrm{kHz}$ and characterize the spin properties of the excited quintet. In diamond with natural isotopic abundance, we measure an inhomogeneous dephasing time of $3.7 \\mu\\mathrm{s}$, an effective Hahn-echo coherence time of $18.4 \\mu\\mathrm{s}$, and an effective lifetime of $0.6 \\mathrm{ms}$. We further demonstrate room-temperature $^{13}\\mathrm{C}$ hyperpolarization in bulk single-crystal diamond using a spin-2-adapted polarization-transfer sequence, achieving a nuclear magnetic resonance signal enhancement of 6280 relative to thermal equilibrium at a polarization field of $0.34 \\mathrm{T}$. These results establish the neutral-vacancy quintet as a promising platform for room-temperature nuclear hyperpolarization, particularly in randomly oriented diamond particles, including nanodiamonds.",
    "primary_category": "quant-ph",
    "categories": [
+    "cond-mat.mtrl-sci",
+    "physics.app-ph",
     "quant-ph"
    ],
-   "published": "2026-12-15",
-   "updated": "2026-12-16",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 1
-  },
-  {
-   "source": "arXiv",
-   "id": "2612.23163",
-   "url": "https://arxiv.org/abs/2612.23163",
-   "title": "Spatially enhanced superposition in a Mexican-Hat potential via the Stern-Gerlach mechanism",
-   "authors": [
-    "Anom Trenggana",
-    "Ryan Rizaldy",
-    "Andrew Geraci",
-    "Sougato Bose",
-    "Anupam Mazumdar"
-   ],
-   "abstract": "In this study, we investigate using a Mexican-hat or double-well potential in a Stern-Gerlach Interferometry (SGI) protocol to generate a large spatial superposition in a massive object. The massive object considered in this study is a nanodiamond particle embedded with a nitrogen-vacancy (NV) centre. By employing a double-well potential, we can increase the spatial separation and then return it to its initial condition, allowing the two wave packets to recombine at the end of the protocol. For a nanodiamond with a mass of $10^{-15}\\,\\mathrm{kg}$, we obtain a maximum spatial superposition distance of $\\sim {\\cal O}(400)\\,\\mathrm{\\mu m}$ within a protocol duration of $0.305\\,\\mathrm{s}$. We can still vary this maximum spatial superposition distance by adjusting the width of the double-well potential, or more specifically, the separation between its two minima. In addition to investigating the spatial superposition distance, we also study the interference contrast at the end of the protocol by considering magnetic-field fluctuations, initial-position fluctuations, and initial-velocity fluctuations, which may arise from state preparation. The results show that the nanodiamond's wave function can still recombine when magnetic-field fluctuations or initial-position or initial-velocity deviations are sufficiently small; we quantify them systematically in this paper. We find that we can tolerate the linear magnetic field gradient to be of order $\\delta \\eta_{nl}/\\eta_{nl} \\sim 10^{-9}$, and $\\delta \\eta_{l}/\\eta_{l}\\sim 10^{-7}$ for the $99\\%$ contrast, which is better than our previous studies. We also quantify the tolerance in the initial position of the nanodiamond to be $\\delta x<10\\times \\delta x^{\\rm zpf}$ for the Gaussian width of the initial wave packet at the time of initialisation, $2\\times 10^{-11}$ m, for $99\\%$ contrast in the interference.",
-   "primary_category": "quant-ph",
-   "categories": [
-    "quant-ph"
-   ],
-   "published": "2026-12-14",
-   "updated": "2026-12-16",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 0
-  }
- ],
- "journal_new": [
-  {
-   "source": "Crossref",
-   "id": "10.1021/acsnano.6c14576",
-   "url": "https://doi.org/10.1021/acsnano.6c14576",
-   "title": "Robust Scanning Thermal and Magnetic Imaging with an Optically Trapped Nanodiamond Quantum Probe",
-   "authors": [
-    "Yihao Yan",
-    "Jun Yin",
-    "Min Li",
-    "Yiheng Lin",
-    "Qi Zhang",
-    "Fazhan Shi"
-   ],
-   "abstract": "Abstract Nanodiamonds containing nitrogen-vacancy (NV) centers provide photostable, multiparameter quantum sensors for probing local physical fields such as temperature and magnetic fields. While optically trapped nanodiamonds offer a noncontact route for liquid-phase sensing, previous efforts have largely been restricted to local point measurements or line scans. Extending this platform to robust spatial imaging remains a formidable challenge, because the high refractive index of diamond compromises trapping stability under laser propulsion, while background particles in suspension induce stochastic collisions and disrupt the sensing baseline. Here, we demonstrate a scanning quantum nanodiamond microscope enabled by stratified single-particle selection and stabilized optical trapping. This approach enables isolation of a single nanodiamond probe, long-term trapping stability (&amp;gt;8 h), and sub-40 nm lateral positioning precision at low optical power (10 mW). Using this platform, we demonstrate spatially resolved imaging of thermal and magnetic-field distributions in a microfluidic channel.",
-   "venue": "ACS Nano",
-   "created": "2026-12-16T08:08:22Z",
    "published": "2026-12-16",
-   "doi": "10.1021/acsnano.6c14576",
-   "_key": "10.1021/acsnano.6c14576",
+   "updated": "2026-12-17",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
    "score": 7
   },
   {
-   "source": "OpenAlex",
-   "id": "10.1016/j.mtnano.2026.101019",
-   "url": "https://doi.org/10.1016/j.mtnano.2026.101019",
-   "title": "Spin defects in hBN based micro/nano resonators for room temperature quantum sensing",
+   "source": "arXiv",
+   "id": "2612.25368",
+   "url": "https://arxiv.org/abs/2612.25368",
+   "title": "Probing the Stray Fields of Magnetic Skyrmions with NV-Center Sensors",
    "authors": [
-    "Amir Farokh Payam",
-    "Aleksander Misic",
-    "Dogu Kaan Bugra Ozyigit",
-    "Ahmet Gülsaran",
-    "Mahmoud Galal",
-    "Pratik Adhikary",
-    "Michal Bajcsy",
-    "Eihab Muhammed Abdel-Rahman",
-    "Mustafa Yavuz",
-    "Lijie Li"
+    "Mykhailo I. Bratchenko",
+    "Anton V. Hlushchenko",
+    "Fernando Iemini",
+    "Aleksei V. Chechkin",
+    "Jaros\\l{}aw W. K\\l{}os",
+    "Oleg A. Tretiakov",
+    "Sunil K. Mishra",
+    "Gia Giorgadze",
+    "Andreas Sinner",
+    "Levan Chotorlishvili"
    ],
-   "abstract": "Quantum sensors that integrate solid-state spin defects with high-quality factor micro- and nano-mechanical resonators are emerging as powerful platforms for room-temperature nanoscale sensing. Hexagonal boron nitride (hBN), a mechanically robust two-dimensional wide-bandgap material hosting optically addressable and carbon related spin defects, enables resonators with direct optical and microwave access to spin degrees of freedom. These hybrid spin–mechanical systems offer a unique combination of multimodal sensitivity, including magnetic fields, strain, temperature, force, and radio-frequency signals, together with nanoscale spatial resolution, ambient room temperature operation, and compatibility with on-chip integration. In this review, we synthesise recent advances in micro- and nano-electromechanical (MEMS/NEMS) quantum sensors based on spin defects, with particular emphasis on hBN and its relationship to the more established diamond NV platform. We discuss the underlying spin physics and transduction mechanisms, including spin–strain, spin–phonon, magnetic, and thermal couplings, and present analytical and numerical frameworks describing resonator dynamics, nonlinearity, and fundamental sensitivity limits. We further summarise state-of-the-art fabrication and defect-engineering strategies, approaches to optical and microwave system-level integration, and the rapidly expanding application landscape. Finally, we identify key challenges to scalability, reproducibility, and device robustness, and outline practical pathways toward the reliable deployment of hBN-based quantum sensors for next-generation sensing technologies.",
-   "venue": "Materials Today Nano",
-   "created": "2026-12-12T00:00:00",
-   "published": "2026-12-11",
-   "doi": "10.1016/j.mtnano.2026.101019",
-   "_key": "10.1016/j.mtnano.2026.101019",
-   "score": 4
-  },
-  {
-   "source": "Crossref",
-   "id": "10.1134/s0021364026608420",
-   "url": "https://doi.org/10.1134/s0021364026608420",
-   "title": "Coherent Control of Remote 13C Nuclei in NV Centers of an Isotopically Enriched Crystal 6H-28SiC",
-   "authors": [
-    "F. F. Murzakhanov",
-    "Yu. E. Ermakova",
-    "I. N. Gracheva",
-    "D. V. Shurtakova",
-    "O. P. Kazarova",
-    "G. V. Mamin",
-    "M. R. Gafurov"
+   "abstract": "We investigate the information available about the stray magnetic field of an isolated N\\'eel skyrmion in the eigenstates of a nitrogen-vacancy (NV) center. Combining micromagnetic field profiles with the quantum Fisher information (QFI) of the spin-one NV Hamiltonian, we resolve the dependence on field component, sensor position, eigenstate, and sensor--film separation. Calculations for magnetic textures at $0\\,\\mathrm{K}$ and $100\\,\\mathrm{K}$ temperatures and separations between skyrmion and NV-center order of $10$-$30\\,\\mathrm{nm}$ reveal a pronounced distinction between longitudinal and transverse field estimation. The lowest spin eigenstate provides a comparatively uniform transverse QFI of order $10^2\\,[\\mathrm{T}^{-2}]$, whereas its longitudinal QFI is strongly suppressed. The two upper spin eigenstates exhibit localized longitudinal enhancements reaching approximately $10^5\\,[\\mathrm{T}^{-2}]$ or higher in the displayed profiles. These enhancements reflect the combined dependence on spin-transition matrix elements and energy separations, rather than the field amplitude alone. Increasing the sensor height smooths the skyrmion-related spatial structure, while the local QFI need not decrease monotonically. The $100\\,\\mathrm{K}$ texture modifies the detailed profiles without removing their principal state-dependent anisotropy. The results identify complementary eigenstate responses for magnetic-texture sensing and provide local precision benchmarks, conditional on eigenstate preparation and optimal readout, for selecting the sensor position and measured field component.",
+   "primary_category": "cond-mat.mes-hall",
+   "categories": [
+    "cond-mat.mes-hall"
    ],
-   "abstract": "In an isotopically modified semiconductor crystal $$6H$$ -SiC ( 28 Si, 99%) with natural nuclear content 13 C coherent control of nuclear spins of remote coordination spheres of nitrogen-vacancy (NV) centers was achieved using high-frequency (94 GHz) magnetic resonance spectroscopy. Under optical excitation ( $$\\lambda = 980$$ nm, $$T = 120$$ K, in a magnetic field ~3.4 T) of the spin system, stable Rabi oscillations were obtained at the Larmor frequency of nuclei 13 C with dephasing time ~10 ms. Using the electron-nuclear double resonance method, hyperfine interactions with constants of 115(7) and 220(10) kHz were established, which, according to calculations from first principles, belong to distant 13 C nuclei of the NV center of the sixth and fifth coordination spheres, respectively. The results expand the potential of the SiC platform for creating scalable multi-qubit quantum registers compatible with existing silicon technologies.",
-   "venue": "JETP Letters",
-   "created": "2026-12-16T11:37:13Z",
-   "published": "2026-11",
-   "doi": "10.1134/s0021364026608420",
-   "_key": "10.1134/s0021364026608420",
-   "score": 2
-  },
-  {
-   "source": "Crossref",
-   "id": "10.1140/epjqt/s40507-026-00616-6",
-   "url": "https://doi.org/10.1140/epjqt/s40507-026-00616-6",
-   "title": "Quantum sensing for healthcare: advances, applications, and future directions in stationary diagnostics and wearables",
-   "authors": [
-    "Samya Muhuri",
-    "Manisha Panjeta",
-    "Tanveer Ahmed"
+   "published": "2026-12-15",
+   "updated": "2026-12-17",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
    ],
-   "abstract": "Abstract Quantum sensing is a nascent technology that could potentially expand the capabilities of medical diagnostics and wearable healthcare systems. The sensors use quantum coherence, spin dynamics and other quantum effects to provide highly sensitive measurements of physical and biochemical signals, and may be used for non-invasive diagnostics and continuous physiological monitoring. In this paper, we review recent progress and future directions for quantum sensing in healthcare, focusing on nitrogen-vacancy (NV) centers in diamond, optically pumped magnetometers (OPMs) and integrated photonic systems. Applications in neurology, cardiology, oncology, infectious disease detection, and wearable healthcare are discussed. We also address the technological and translational challenges associated with sensor miniaturization, stability of measurements, interpretation of signals, scalability, and regulatory adoption. We further discuss promising directions of artificial intelligence (AI)-assisted signal analysis, hybrid quantum-classical diagnostic architecture, and integration of quantum sensing into existing healthcare systems. Finally, a roadmap is presented outlining the technological, clinical and regulatory milestones for the development and uptake of quantum-enabled healthcare technologies. The survey gives an interdisciplinary perspective on the opportunities and limitations of quantum sensing for the advancement of stationary diagnostics, wearable monitoring, and future personalized healthcare.",
-   "venue": "EPJ Quantum Technology",
-   "created": "2026-12-16T09:46:04Z",
-   "published": "2026-12-16",
-   "doi": "10.1140/epjqt/s40507-026-00616-6",
-   "_key": "10.1140/epjqt/s40507-026-00616-6",
-   "score": 1
-  },
-  {
-   "source": "Crossref",
-   "id": "10.3390/s26247945",
-   "url": "https://doi.org/10.3390/s26247945",
-   "title": "Quantitative Measurement of Microgroove Width on Ferromagnetic Cylinders Using Diamond Nitrogen-Vacancy Magnetometry",
-   "authors": [
-    "Chaofan Sun",
-    "Xiaokuan Li",
-    "Wei Li",
-    "Yanchen Han",
-    "Shaochun Zhang",
-    "Xiangdong Chen",
-    "Yongjun Yang"
-   ],
-   "abstract": "Diamond nitrogen-vacancy (NV) center magnetometry has been applied to magnetic defect detection in ferromagnetic materials, whereas quantitative microgroove-width characterization on rotating cylindrical surfaces at low lift-off has received limited attention. Here, we developed a magnetic flux leakage (MFL) measurement system combining a stationary NV probe and a rotating steel cylinder. The peak-normalized integral breadth, β = A/D, where A and D denote the integrated area and peak amplitude of the MFL anomaly, respectively, was compared with peak amplitude, integrated area and full width at half maximum using power-law calibration and leave-one-width-out cross-validation, with optically measured groove widths as references. Measurements on eight specimens with groove widths of 102.17–301.05 μm and depths of approximately 200 μm showed that β consistently yielded the lowest condition-mean cross-validation error among the four features across the investigated lift-off distances. At 75 μm lift-off, leave-one-width-out cross-validation yielded mean absolute percentage errors of 1.02% and 0.88% for the two specimen sets using their respective calibrations. Increasing lift-off broadened the normalized MFL profiles and weakened the relative response of β to groove width. These results demonstrate the value of integral breadth for quantitative microgroove characterization in rotational NV-MFL measurements.",
-   "venue": "Sensors",
-   "created": "2026-12-16T13:01:48Z",
-   "published": "2026-12-16",
-   "doi": "10.3390/s26247945",
-   "_key": "10.3390/s26247945",
-   "score": 1
-  },
-  {
-   "source": "Crossref",
-   "id": "10.1063/5.0355386",
-   "url": "https://doi.org/10.1063/5.0355386",
-   "title": "Erratum: “Investigating the initialization and readout of relative populations of NV− and NV0 defects in diamond” [J. Appl. Phys. <b>135</b> , 245702, (2024)]",
-   "authors": [
-    "Rodrick Kuate Defo",
-    "Steven L. Richardson"
-   ],
-   "abstract": "",
-   "venue": "Journal of Applied Physics",
-   "created": "2026-12-16T12:03:49Z",
-   "published": "2026-12-16",
-   "doi": "10.1063/5.0355386",
-   "_key": "10.1063/5.0355386",
-   "score": 0
+   "score": 3
   }
- ]
+ ],
+ "journal_new": []
 }
