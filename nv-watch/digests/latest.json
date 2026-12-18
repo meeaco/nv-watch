@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-18T08:53:05+00:00",
+ "generated_utc": "2026-12-18T10:37:00+00:00",
  "date": "2026-12-18",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50260756858",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50277615734",
  "arxiv_announcement": "2026-12-18",
  "abstract_backfill": {
   "missing": 0,
@@ -9,8 +9,8 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-13T08:53+00:00",
-  "2026-12-18T08:53+00:00"
+  "2026-12-13T10:37+00:00",
+  "2026-12-18T10:37+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -22,22 +22,22 @@
   "arXiv-OAI": {
    "ok": false,
    "error": "GET failed: https://export.arxiv.org/oai2?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-13&set=physics :: HTTP 429 Unknown Error | Rate exceeded.",
-   "secs": 668
+   "secs": 797
   },
   "arXiv-API": {
    "ok": true,
    "hits": 8,
-   "secs": 13
+   "secs": 12
   },
   "Crossref": {
    "ok": true,
    "hits": 7,
-   "secs": 34
+   "secs": 19
   },
   "OpenAlex": {
    "ok": true,
    "hits": 43,
-   "secs": 2
+   "secs": 1
   },
   "arXiv": {
    "ok": true,

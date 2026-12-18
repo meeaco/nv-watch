@@ -1,11 +1,11 @@
 # NV watch digest 2026-12-18
 
-Generated 2026-12-18T08:53:05+00:00 UTC. Search window 2026-12-13T08:53+00:00 → 2026-12-18T08:53+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-18T10:37:00+00:00 UTC. Search window 2026-12-13T10:37+00:00 → 2026-12-18T10:37+00:00 (items already reported in earlier digests are excluded).
 
 Sources: arXiv-RSS: ok, 1 hits of 357 scanned; arXiv-OAI: FAILED – GET failed: https://export.arxiv.org/oai2?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-13&set=physics :: HTTP 429 Unknown Error | Rate exceeded.; arXiv-API: ok, 8 hits; Crossref: ok, 7 hits; OpenAlex: ok, 43 hits; arXiv: ok, 8 hits
 
 arXiv announcement covered by RSS: 2026-12-18. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/50260756858
+Run: https://github.com/meeaco/nv-watch/actions/runs/50277615734
 
 ## arXiv (1 new)
 
