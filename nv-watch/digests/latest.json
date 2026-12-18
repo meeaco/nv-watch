@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-18T06:42:09+00:00",
+ "generated_utc": "2026-12-18T08:53:05+00:00",
  "date": "2026-12-18",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50242063034",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50260756858",
  "arxiv_announcement": "2026-12-18",
  "abstract_backfill": {
   "missing": 0,
@@ -9,8 +9,8 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-13T06:42+00:00",
-  "2026-12-18T06:42+00:00"
+  "2026-12-13T08:53+00:00",
+  "2026-12-18T08:53+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -21,23 +21,23 @@
   },
   "arXiv-OAI": {
    "ok": false,
-   "error": "GET failed: https://export.arxiv.org/oai2?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-13&set=physics :: TimeoutError('The read operation timed out')",
-   "secs": 701
+   "error": "GET failed: https://export.arxiv.org/oai2?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-13&set=physics :: HTTP 429 Unknown Error | Rate exceeded.",
+   "secs": 668
   },
   "arXiv-API": {
    "ok": true,
    "hits": 8,
-   "secs": 11
+   "secs": 13
   },
   "Crossref": {
    "ok": true,
    "hits": 7,
-   "secs": 26
+   "secs": 34
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 44,
-   "secs": 1
+   "hits": 43,
+   "secs": 2
   },
   "arXiv": {
    "ok": true,
@@ -74,6 +74,37 @@
   }
  ],
  "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1103/h7dm-zmgm",
+   "url": "https://doi.org/10.1103/h7dm-zmgm",
+   "title": "Optically detected nuclear magnetic resonance of carbon-13 in bulk diamond",
+   "authors": [
+    "Maxwell D. Aiello",
+    "Jānis Šmits",
+    "Yaser Silani",
+    "Andris Bērziņš",
+    "David Lidsky",
+    "Bryan A. Richards",
+    "Amilcar Jeronimo Perez",
+    "Chandrasekhar Ramanathan",
+    "Sebastián C. Carrasco",
+    "Jabir Chathanathil",
+    "Michael H. Goerz",
+    "Vladimir S. Malinovsky",
+    "Dmitry Budker",
+    "Sean Lourette",
+    "Andrey Jarmola",
+    "Víctor M. Acosta"
+   ],
+   "abstract": "Precision measurements based on optically detected nuclear magnetic resonance offer exquisite sensitivity to absolute shifts in spin transition frequencies, with potential applications in fundamental physics experiments and inertial sensing. We investigate 13C nuclear spins in diamond as a candidate system for solid-state implementations, which hold the promise for high-fidelity readout of large numbers of coherent nuclear spins in millitesla or lower magnetic fields. We demonstrate a technique that allows for both optical polarization and readout of large ensembles of ~10^16 polarized nuclear spins. Our method takes advantage of state-selective Landau-Zener transitions under microwave frequency sweeping, which bidirectionally transfer spin polarization between Nitrogen-Vacancy (NV) electron spins and remote 13C nuclear spins. Using natural isotopic abundance diamonds with nitrogen densities of ~0.5-10 ppm, we perform optically-detected 13C Ramsey spectroscopy and realize a nuclear-spin-dependent fluorescence contrast exceeding 0.5% peak-to-peak. We observe nuclear spin dephasing times T2* ~2 ms that only modestly improve with homonuclear dipolar decoupling, indicating that they are limited by the longitudinal spin relaxation of nearby NV electron spins. We study the magnetic field dependence of the optical readout and find comparable contrast and dephasing times for magnetic fields in the range 8-20 mT. Our method can be interpreted as a type of repetitive readout, where each NV center optically reads out the spin state of ~10^2 nuclei before nuclear spins depolarize.",
+   "venue": "PRX Quantum",
+   "created": "2026-05-05T00:00:00",
+   "published": "2026-12-17",
+   "doi": "10.1103/h7dm-zmgm",
+   "_key": "10.1103/h7dm-zmgm",
+   "score": 5
+  },
   {
    "source": "Crossref",
    "id": "10.1038/s41467-026-80051-4",
