@@ -1,0 +1,102 @@
+{
+ "generated_utc": "2026-12-18T06:42:09+00:00",
+ "date": "2026-12-18",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50242063034",
+ "arxiv_announcement": "2026-12-18",
+ "abstract_backfill": {
+  "missing": 0,
+  "filled": 0,
+  "errors": []
+ },
+ "search_window_utc": [
+  "2026-12-13T06:42+00:00",
+  "2026-12-18T06:42+00:00"
+ ],
+ "sources": {
+  "arXiv-RSS": {
+   "ok": true,
+   "hits": 1,
+   "secs": 14,
+   "scanned": 357
+  },
+  "arXiv-OAI": {
+   "ok": false,
+   "error": "GET failed: https://export.arxiv.org/oai2?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-13&set=physics :: TimeoutError('The read operation timed out')",
+   "secs": 701
+  },
+  "arXiv-API": {
+   "ok": true,
+   "hits": 8,
+   "secs": 11
+  },
+  "Crossref": {
+   "ok": true,
+   "hits": 7,
+   "secs": 26
+  },
+  "OpenAlex": {
+   "ok": true,
+   "hits": 44,
+   "secs": 1
+  },
+  "arXiv": {
+   "ok": true,
+   "hits": 8
+  }
+ },
+ "arxiv_new": [
+  {
+   "source": "arXiv",
+   "id": "2612.27982",
+   "url": "https://arxiv.org/abs/2612.27982",
+   "title": "Laser-threshold magnetic readout with metastable spin pairs",
+   "authors": [
+    "Qiang Sun",
+    "David A. Broadway",
+    "Andrew D. Greentree"
+   ],
+   "abstract": "Optically detected magnetic resonance allows solid-state spins to measure magnetic fields at room temperature. Standard fluorescence readout relies on spontaneous emission that spreads over a wide solid angle and is only partly collected, and low spin contrast and weak optical coupling further limit its sensitivity. Laser-threshold magnetometry replaces spontaneous emission with spin-dependent gain in an optical cavity. A spin-dependent shift of the lasing threshold can switch the intensity of a single guided mode. Earlier studies focused on nitrogen-vacancy centres in diamond, where broad emission bandwidth, photoionisation and photonic-integration challenges constrain gain-based operation. Here we explore laser-threshold magnetometry with metastable charge-transfer spin pairs, a general class of spin-1/2 optical cycles, demonstrated by carbon-related emitters in two-dimensional hexagonal boron nitride as an example. Resonant microwave mixing releases population stored in a slow-return pair state back into a separate bright cycle, raising its gain and lowering the lasing threshold at fixed cavity loss. For a selective rate class at loss-to-gain ratio $\\chi=0.01$, resonant mixing opens a pump window equal to 9.25% of the microwave-off threshold. On the bright lasing branch, the cavity amplifies this threshold shift into a continuous field response, giving a shot-noise-limited sensitivity of 66 pT/$\\sqrt{\\rm Hz}$ at a detected photon rate equivalent to 1 mW. The analytical model turns measured spin kinetics into concrete targets for cavity quality factor, modal overlap and gain-active density. Metastable spin pairs thus emerge as a promising gain medium for laser-threshold magnetometry, opening a route to room-temperature, chip-integrated magnetometers.",
+   "primary_category": "physics.optics",
+   "categories": [
+    "cond-mat.mes-hall",
+    "physics.optics",
+    "quant-ph"
+   ],
+   "published": "2026-12-17T06:03:04Z",
+   "updated": "2026-12-17T06:03:04Z",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-API"
+   ],
+   "score": 5
+  }
+ ],
+ "journal_new": [
+  {
+   "source": "Crossref",
+   "id": "10.1038/s41467-026-80051-4",
+   "url": "https://doi.org/10.1038/s41467-026-80051-4",
+   "title": "Laser intracavity absorption magnetometry for optical quantum sensing",
+   "authors": [
+    "J. M. Wollenberg",
+    "F. Perona",
+    "A. Palaci",
+    "H. Wenzel",
+    "H. Christopher",
+    "A. Knigge",
+    "W. Knolle",
+    "J. M. Bopp",
+    "T. Schröder"
+   ],
+   "abstract": "Abstract Intracavity absorption spectroscopy (ICAS) is a well-established technique for detecting weak absorption signals with ultrahigh sensitivity. Here, we extend this concept to magnetometry using nitrogen-vacancy (NV) centers in diamond. We introduce laser intracavity absorption magnetometry (LICAM), a concept that is in principle applicable to a broader class of optical quantum sensors, including optically pumped magnetometers. Using an electrically driven, edge-emitting diode laser that operates self-sustainably, we show that LICAM enables highly sensitive magnetometers operating under ambient conditions. Near the lasing threshold, we achieve a 475-fold enhancement in optical contrast and a 180-fold improvement in magnetic sensitivity compared with a conventional single-pass geometry. The experimental results are accurately described by a rate-equation model for single-mode diode lasers. From our measurements, we determine a projected shot-noise-limited sensitivity in the pT Hz −1/2 range and simulate that, with realistic device improvements, shot-noise limited sensitivities down to the fT Hz −1/2 scale are attainable.",
+   "venue": "Nature Communications",
+   "created": "2026-12-17T20:55:06Z",
+   "published": "2026-12-17",
+   "doi": "10.1038/s41467-026-80051-4",
+   "_key": "10.1038/s41467-026-80051-4",
+   "score": 2
+  }
+ ]
+}

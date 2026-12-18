@@ -1,119 +1,102 @@
 {
- "generated_utc": "2026-12-17T11:00:09+00:00",
- "date": "2026-12-17",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50037220594",
- "arxiv_announcement": "2026-12-17",
+ "generated_utc": "2026-12-18T06:42:09+00:00",
+ "date": "2026-12-18",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50242063034",
+ "arxiv_announcement": "2026-12-18",
  "abstract_backfill": {
   "missing": 0,
   "filled": 0,
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-12T11:00+00:00",
-  "2026-12-17T11:00+00:00"
+  "2026-12-13T06:42+00:00",
+  "2026-12-18T06:42+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
-   "hits": 2,
-   "secs": 15,
-   "scanned": 369
+   "hits": 1,
+   "secs": 14,
+   "scanned": 357
   },
   "arXiv-OAI": {
    "ok": false,
-   "error": "GET failed: https://export.arxiv.org/oai2?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-12&set=physics :: HTTP 429 Unknown Error | Rate exceeded.",
-   "secs": 831
+   "error": "GET failed: https://export.arxiv.org/oai2?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-13&set=physics :: TimeoutError('The read operation timed out')",
+   "secs": 701
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 7,
+   "hits": 8,
    "secs": 11
   },
   "Crossref": {
    "ok": true,
-   "hits": 8,
+   "hits": 7,
    "secs": 26
   },
   "OpenAlex": {
    "ok": true,
    "hits": 44,
-   "secs": 2
+   "secs": 1
   },
   "arXiv": {
    "ok": true,
-   "hits": 7
+   "hits": 8
   }
  },
  "arxiv_new": [
   {
    "source": "arXiv",
-   "id": "2612.27013",
-   "url": "https://arxiv.org/abs/2612.27013",
-   "title": "A Low-Anisotropy Optically Polarizable Vacancy Defect in Diamond for Nuclear Hyperpolarization",
+   "id": "2612.27982",
+   "url": "https://arxiv.org/abs/2612.27982",
+   "title": "Laser-threshold magnetic readout with metastable spin pairs",
    "authors": [
-    "Yuliya Mindarava",
-    "Martin C. Korzeczek",
-    "Lev Kazak",
-    "Shinobu Onoda",
-    "Wolfgang Knolle",
-    "Hirokazu Tsuji",
-    "Yutaka Kobayashi",
-    "Junichi Isoya",
-    "R\\'emi Blinder",
-    "Martin B. Plenio",
-    "Fedor Jelezko"
+    "Qiang Sun",
+    "David A. Broadway",
+    "Andrew D. Greentree"
    ],
-   "abstract": "Optically polarized defects in diamond offer a route to room-temperature nuclear hyperpolarization, but commonly exhibit large zero-field splittings that limit polarization transfer in randomly oriented ensembles. Here, we investigate the excited quintet state of the neutral vacancy ($V^{0}({}^{5}A_{2})$), whose cubic symmetry suppresses all second-order zero-field splitting terms. Using electron paramagnetic resonance, we determine a fourth-order splitting parameter of $|a|/(2\\pi)=16.2 \\mathrm{kHz}$ and characterize the spin properties of the excited quintet. In diamond with natural isotopic abundance, we measure an inhomogeneous dephasing time of $3.7 \\mu\\mathrm{s}$, an effective Hahn-echo coherence time of $18.4 \\mu\\mathrm{s}$, and an effective lifetime of $0.6 \\mathrm{ms}$. We further demonstrate room-temperature $^{13}\\mathrm{C}$ hyperpolarization in bulk single-crystal diamond using a spin-2-adapted polarization-transfer sequence, achieving a nuclear magnetic resonance signal enhancement of 6280 relative to thermal equilibrium at a polarization field of $0.34 \\mathrm{T}$. These results establish the neutral-vacancy quintet as a promising platform for room-temperature nuclear hyperpolarization, particularly in randomly oriented diamond particles, including nanodiamonds.",
-   "primary_category": "quant-ph",
+   "abstract": "Optically detected magnetic resonance allows solid-state spins to measure magnetic fields at room temperature. Standard fluorescence readout relies on spontaneous emission that spreads over a wide solid angle and is only partly collected, and low spin contrast and weak optical coupling further limit its sensitivity. Laser-threshold magnetometry replaces spontaneous emission with spin-dependent gain in an optical cavity. A spin-dependent shift of the lasing threshold can switch the intensity of a single guided mode. Earlier studies focused on nitrogen-vacancy centres in diamond, where broad emission bandwidth, photoionisation and photonic-integration challenges constrain gain-based operation. Here we explore laser-threshold magnetometry with metastable charge-transfer spin pairs, a general class of spin-1/2 optical cycles, demonstrated by carbon-related emitters in two-dimensional hexagonal boron nitride as an example. Resonant microwave mixing releases population stored in a slow-return pair state back into a separate bright cycle, raising its gain and lowering the lasing threshold at fixed cavity loss. For a selective rate class at loss-to-gain ratio $\\chi=0.01$, resonant mixing opens a pump window equal to 9.25% of the microwave-off threshold. On the bright lasing branch, the cavity amplifies this threshold shift into a continuous field response, giving a shot-noise-limited sensitivity of 66 pT/$\\sqrt{\\rm Hz}$ at a detected photon rate equivalent to 1 mW. The analytical model turns measured spin kinetics into concrete targets for cavity quality factor, modal overlap and gain-active density. Metastable spin pairs thus emerge as a promising gain medium for laser-threshold magnetometry, opening a route to room-temperature, chip-integrated magnetometers.",
+   "primary_category": "physics.optics",
    "categories": [
-    "cond-mat.mtrl-sci",
-    "physics.app-ph",
+    "cond-mat.mes-hall",
+    "physics.optics",
     "quant-ph"
    ],
-   "published": "2026-12-16",
-   "updated": "2026-12-17",
+   "published": "2026-12-17T06:03:04Z",
+   "updated": "2026-12-17T06:03:04Z",
    "doi": "",
    "journal_ref": "",
    "found_by": [
     "arXiv-RSS",
-    "arXiv-OAI",
     "arXiv-API"
    ],
-   "score": 7
-  },
-  {
-   "source": "arXiv",
-   "id": "2612.25368",
-   "url": "https://arxiv.org/abs/2612.25368",
-   "title": "Probing the Stray Fields of Magnetic Skyrmions with NV-Center Sensors",
-   "authors": [
-    "Mykhailo I. Bratchenko",
-    "Anton V. Hlushchenko",
-    "Fernando Iemini",
-    "Aleksei V. Chechkin",
-    "Jaros\\l{}aw W. K\\l{}os",
-    "Oleg A. Tretiakov",
-    "Sunil K. Mishra",
-    "Gia Giorgadze",
-    "Andreas Sinner",
-    "Levan Chotorlishvili"
-   ],
-   "abstract": "We investigate the information available about the stray magnetic field of an isolated N\\'eel skyrmion in the eigenstates of a nitrogen-vacancy (NV) center. Combining micromagnetic field profiles with the quantum Fisher information (QFI) of the spin-one NV Hamiltonian, we resolve the dependence on field component, sensor position, eigenstate, and sensor--film separation. Calculations for magnetic textures at $0\\,\\mathrm{K}$ and $100\\,\\mathrm{K}$ temperatures and separations between skyrmion and NV-center order of $10$-$30\\,\\mathrm{nm}$ reveal a pronounced distinction between longitudinal and transverse field estimation. The lowest spin eigenstate provides a comparatively uniform transverse QFI of order $10^2\\,[\\mathrm{T}^{-2}]$, whereas its longitudinal QFI is strongly suppressed. The two upper spin eigenstates exhibit localized longitudinal enhancements reaching approximately $10^5\\,[\\mathrm{T}^{-2}]$ or higher in the displayed profiles. These enhancements reflect the combined dependence on spin-transition matrix elements and energy separations, rather than the field amplitude alone. Increasing the sensor height smooths the skyrmion-related spatial structure, while the local QFI need not decrease monotonically. The $100\\,\\mathrm{K}$ texture modifies the detailed profiles without removing their principal state-dependent anisotropy. The results identify complementary eigenstate responses for magnetic-texture sensing and provide local precision benchmarks, conditional on eigenstate preparation and optimal readout, for selecting the sensor position and measured field component.",
-   "primary_category": "cond-mat.mes-hall",
-   "categories": [
-    "cond-mat.mes-hall"
-   ],
-   "published": "2026-12-15",
-   "updated": "2026-12-17",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 3
+   "score": 5
   }
  ],
- "journal_new": []
+ "journal_new": [
+  {
+   "source": "Crossref",
+   "id": "10.1038/s41467-026-80051-4",
+   "url": "https://doi.org/10.1038/s41467-026-80051-4",
+   "title": "Laser intracavity absorption magnetometry for optical quantum sensing",
+   "authors": [
+    "J. M. Wollenberg",
+    "F. Perona",
+    "A. Palaci",
+    "H. Wenzel",
+    "H. Christopher",
+    "A. Knigge",
+    "W. Knolle",
+    "J. M. Bopp",
+    "T. Schröder"
+   ],
+   "abstract": "Abstract Intracavity absorption spectroscopy (ICAS) is a well-established technique for detecting weak absorption signals with ultrahigh sensitivity. Here, we extend this concept to magnetometry using nitrogen-vacancy (NV) centers in diamond. We introduce laser intracavity absorption magnetometry (LICAM), a concept that is in principle applicable to a broader class of optical quantum sensors, including optically pumped magnetometers. Using an electrically driven, edge-emitting diode laser that operates self-sustainably, we show that LICAM enables highly sensitive magnetometers operating under ambient conditions. Near the lasing threshold, we achieve a 475-fold enhancement in optical contrast and a 180-fold improvement in magnetic sensitivity compared with a conventional single-pass geometry. The experimental results are accurately described by a rate-equation model for single-mode diode lasers. From our measurements, we determine a projected shot-noise-limited sensitivity in the pT Hz −1/2 range and simulate that, with realistic device improvements, shot-noise limited sensitivities down to the fT Hz −1/2 scale are attainable.",
+   "venue": "Nature Communications",
+   "created": "2026-12-17T20:55:06Z",
+   "published": "2026-12-17",
+   "doi": "10.1038/s41467-026-80051-4",
+   "_key": "10.1038/s41467-026-80051-4",
+   "score": 2
+  }
+ ]
 }
