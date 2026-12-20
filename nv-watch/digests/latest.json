@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T10:06:30+00:00",
- "date": "2026-12-19",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50474273361",
- "arxiv_announcement": "2026-12-19",
+ "generated_utc": "2026-12-20T06:29:53+00:00",
+ "date": "2026-12-20",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50591366102",
+ "arxiv_announcement": "2026-12-20",
  "abstract_backfill": {
   "missing": 0,
   "filled": 0,
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-14T10:06+00:00",
-  "2026-12-19T10:06+00:00"
+  "2026-12-15T06:29+00:00",
+  "2026-12-20T06:29+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -22,17 +22,17 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 9,
-   "secs": 70
+   "secs": 35
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 7,
+   "hits": 4,
    "secs": 11
   },
   "Crossref": {
    "ok": true,
    "hits": 6,
-   "secs": 13
+   "secs": 19
   },
   "OpenAlex": {
    "ok": true,
@@ -45,77 +45,5 @@
   }
  },
  "arxiv_new": [],
- "journal_new": [
-  {
-   "source": "OpenAlex",
-   "id": "10.3390/bios16120736",
-   "url": "https://doi.org/10.3390/bios16120736",
-   "title": "Bridging Cellular and Clinical Electrophysiology: The Potential of Contactless Monophasic Ventricular Action Potential Waveform Reconstruction from Magnetocardiography",
-   "authors": [
-    "Riccardo Fenici",
-    "Marco Picerni",
-    "Peter Fenici",
-    "Donatella Brisinda"
-   ],
-   "abstract": "Magnetocardiography: (MCG) allows the noninvasive reconstruction of a monophasic waveform related to the ventricular action potential (VAPw) from pseudocurrent maps, potentially bridging cellular and clinical electrophysiology. In this exploratory study, we assessed the reproducibility and physiological plausibility of VAPw reconstruction from 36-channel unshielded SQUID MCG, using new proprietary software for automatic reconstruction and artifact editing. Fifteen healthy subjects were recorded twice at rest; ten healthy subjects and ten cardiac patients were recorded at rest and after bicycle exercise. The reconstructed duration at 80% repolarization (rVAPw80) was as reproducible as the automatically measured per-channel QT (standard error of measurement 3.4 vs. 3.7 ms) and about three times more reproducible than the manually measured QT (10.1 ms). rVAPw80 shortened consistently with heart rate after exercise (within-subject slope 0.145 ms/ms in healthy subjects and 0.299 in patients), mainly before the T-wave peak, whereas reconstructed phase 0 was rate-independent in healthy subjects. In two illustrative recordings, strong 50-Hz interference did not visibly degrade the reconstruction. Finally, as perspectives not tested in this study, we discuss how quantum sensors, particularly nitrogen-vacancy diamond magnetometers, and artificial intelligence could improve the resolution of noninvasive electrophysiology.",
-   "venue": "Biosensors",
-   "created": "2026-10-31T00:00:00",
-   "published": "2026-12-18",
-   "doi": "10.3390/bios16120736",
-   "_key": "10.3390/bios16120736",
-   "score": 4
-  },
-  {
-   "source": "OpenAlex",
-   "id": "10.1126/sciadv.aeh7164",
-   "url": "https://doi.org/10.1126/sciadv.aeh7164",
-   "title": "Integrated quantum-secured cryptographic memory in customizable single nanodiamonds",
-   "authors": [
-    "Tongtong Zhang",
-    "Jiaqi Li",
-    "Zhiqin Chu"
-   ],
-   "abstract": "As advanced physical cloning and cyber-extraction techniques escalate, achieving robust hardware-level information security has become a critical global challenge. Conventional hardware architectures are inherently vulnerable because memory and cryptographic components are physically separated, exposing sensitive data to interception. While physical unclonable functions (PUFs) offer robust authentication, integrating them with high-density data writing within a unified nanoscale medium remains challenging. Here, we present an intrinsically secure all-in-one architecture that combines high-dimensional data encoding with multiscale physical encryption within single nanodiamonds (NDs). Through precise focused-electron-beam irradiation, we achieve single-nanoparticle defect engineering, enabling deterministic base-36 data writing within individual NDs. This customized memory layer is locked within the medium’s inherent stochasticity, combining microscale spatial PUFs with strictly irreproducible atomic-scale quantum fingerprints extracted via optically detected magnetic resonance (ODMR). By embedding deterministic memory into an unclonable physical environment, our approach mitigates the vulnerabilities of separated hardware, providing a highly resilient solid-state foundation for tamper-proof memory, zero-trust architectures and next-generation information technologies.",
-   "venue": "Science Advances",
-   "created": "2026-09-17T00:00:00",
-   "published": "2026-12-18",
-   "doi": "10.1126/sciadv.aeh7164",
-   "_key": "10.1126/sciadv.aeh7164",
-   "score": 3
-  },
-  {
-   "source": "OpenAlex",
-   "id": "10.3390/urbansci10120743",
-   "url": "https://doi.org/10.3390/urbansci10120743",
-   "title": "The Jetsons’ Kitchen Concept: Decentralized Washing Water Upcycling for Waste Valorization and Urban Agriculture",
-   "authors": [
-    "Fiammetta Costa",
-    "Matteo Meraviglia",
-    "Attilio Nebuloni",
-    "Annamaria Alabiso",
-    "Roberto Braglia",
-    "Valerio Cantelmo",
-    "Giulia Costa",
-    "Natalia Marzia Gusmerotti",
-    "Antonio Licheri",
-    "Massimo Longo",
-    "Claudia Mazzuca",
-    "Laura Micheli",
-    "Giuseppe Pio Rizzi",
-    "Francesco Scuderi",
-    "Gabriele Tempesta",
-    "Carlo Arnaldo Vezzoli",
-    "Shuang Wang",
-    "Silvia Orlanducci",
-    "Luciana Migliore"
-   ],
-   "abstract": "Managing waste through waste valorization, upcycling, and resource recovery is a promising approach to building sustainable cities and driving the transition to a circular urban economy. In this context, the recovery of valuable outputs from wastewater is an area of study of growing interest. This paper aims to present interdisciplinary research on decentralized filtering systems able to turn harmful and non-served waste contained in household washing wastewater into valuable resources, by upcycling nutrients and carbon-based materials from wastewater in plant fertilizers and nanodiamonds. The article combines previously published and new results of two research projects. The first, Zero Mile, focuses on the development of a biotechnological solution for fertilizer recovery from dishwasher wastewater. The second, Nanodiamonds, investigates the upcycling of synthetic microfibers released in household washing machines. Novelties of this study are the cross-cutting analysis of the activities carried out in the two projects and the development of an integrated concept for the valorization of the whole kitchen wastewater, from the domestic environment to community gardens and urban agriculture applications. The proposed concept, not yet experimentally validated in its complete integration, envisages the implementation of technological solutions for valorizing the waste contained in washing water to support a cultural change in the perception of materials’ value, encouraging people to move from a waste (linear) economy to a regenerative (circular) economy.",
-   "venue": "Urban Science",
-   "created": "2026-12-19T00:00:00",
-   "published": "2026-12-18",
-   "doi": "10.3390/urbansci10120743",
-   "_key": "10.3390/urbansci10120743",
-   "score": 0
-  }
- ]
+ "journal_new": []
 }
