@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-21T07:20:19+00:00",
+ "generated_utc": "2026-12-21T09:46:28+00:00",
  "date": "2026-12-21",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50750311044",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50773238754",
  "arxiv_announcement": "2026-12-21",
  "abstract_backfill": {
   "missing": 0,
@@ -9,8 +9,8 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-16T07:20+00:00",
-  "2026-12-21T07:20+00:00"
+  "2026-12-16T09:46+00:00",
+  "2026-12-21T09:46+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -22,7 +22,7 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 6,
-   "secs": 29
+   "secs": 36
   },
   "arXiv-API": {
    "ok": true,
@@ -32,11 +32,11 @@
   "Crossref": {
    "ok": true,
    "hits": 6,
-   "secs": 27
+   "secs": 22
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 42,
+   "hits": 43,
    "secs": 1
   },
   "arXiv": {
@@ -70,5 +70,26 @@
    "score": 0
   }
  ],
- "journal_new": []
+ "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1002/jtrb.70034",
+   "url": "https://doi.org/10.1002/jtrb.70034",
+   "title": "Tribological Performance of Ti 3 C 2 T x MXenes as Lubricant Additives: Interactions With Nanodiamonds and Organic Friction Modifier",
+   "authors": [
+    "Afrina Khan Piya",
+    "Ajay Pratap Singh Lodhi",
+    "Liuquan Yang",
+    "Nazanin Emami",
+    "Ardian Morina"
+   ],
+   "abstract": "Two‐dimensional (2D) transition metal carbides, nitrides and carbonitrides collectively referred to as MXenes demonstrate significant potential within the lubrication industry owing to their inherent ease of shear, superior mechanical properties and exceptional capability for reducing friction and wear. In the present investigation, lubricant formulations incorporating Glycerol Monooleate (GMO), MXene (Ti 3 C 2 Tx nanoflakes), nanodiamonds and zinc dialkyldithiophosphate (ZDDP) were prepared and evaluated under boundary lubrication conditions. Tribological testing demonstrated that the PGNMx formulation, containing GMO, Ti 3 C 2 T x nanoflakes and nanodiamonds, delivered the most favourable overall balance between friction reduction and wear protection among the phosphorus‐ and sulphur‐free lubricant formulations, particularly at 80°C. While PZMx achieved the lowest pin wear, its performance was accompanied by higher friction coefficients and depended on the presence of ZDDP, a conventional phosphorus‐containing additive. Post‐test characterisation of worn surfaces was performed using a three‐dimensional (3D) profilometer, scanning electron microscopy (SEM), high‐resolution transmission electron microscopy (HRTEM) and static secondary ion mass spectrometry (SIMS) to elucidate the chemical composition of the tribofilms and to gain insight into the underlying mechanisms governing friction and wear reduction. Cross‐sectional FIB‐TEM and HRTEM analyses revealed the formation of a continuous tribofilm with an average thickness of approximately 150 nm, although local variations in thickness and morphology were observed. The tribofilm contained both Ti 3 C 2 T x nanoflakes and nanodiamond‐derived features, indicating their incorporation into the interfacial layer during sliding. The presence of this composite tribofilm is consistent with the superior friction‐reducing and wear‐protective performance exhibited by PGNMx at 80°C.",
+   "venue": "Journal of Tribology",
+   "created": "2026-11-20T00:00:00",
+   "published": "2026-12-20",
+   "doi": "10.1002/jtrb.70034",
+   "_key": "10.1002/jtrb.70034",
+   "score": 3
+  }
+ ]
 }
