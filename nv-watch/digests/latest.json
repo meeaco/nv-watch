@@ -1,38 +1,38 @@
 {
- "generated_utc": "2026-12-20T10:12:05+00:00",
- "date": "2026-12-20",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50611835429",
- "arxiv_announcement": "2026-12-20",
+ "generated_utc": "2026-12-21T07:20:19+00:00",
+ "date": "2026-12-21",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50750311044",
+ "arxiv_announcement": "2026-12-21",
  "abstract_backfill": {
   "missing": 0,
   "filled": 0,
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-15T10:12+00:00",
-  "2026-12-20T10:12+00:00"
+  "2026-12-16T07:20+00:00",
+  "2026-12-21T07:20+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
-   "hits": 0,
+   "hits": 1,
    "secs": 14,
-   "scanned": 0
+   "scanned": 342
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 9,
+   "hits": 6,
    "secs": 29
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 4,
+   "hits": 3,
    "secs": 11
   },
   "Crossref": {
    "ok": true,
    "hits": 6,
-   "secs": 19
+   "secs": 27
   },
   "OpenAlex": {
    "ok": true,
@@ -41,29 +41,34 @@
   },
   "arXiv": {
    "ok": true,
-   "hits": 9
+   "hits": 6
   }
  },
- "arxiv_new": [],
- "journal_new": [
+ "arxiv_new": [
   {
-   "source": "OpenAlex",
-   "id": "10.1016/j.carbon.2026.122339",
-   "url": "https://doi.org/10.1016/j.carbon.2026.122339",
-   "title": "Molecular control of electronic states in hydrogenated nanodiamonds: The 1330 cm−1 Fano feature as an interfacial probe",
+   "source": "arXiv",
+   "id": "2612.30303",
+   "url": "https://arxiv.org/abs/2612.30303",
+   "title": "Chlorine- and bromine-vacancy color centers in diamond",
    "authors": [
-    "Neha Sharma",
-    "Ondrej Szabó",
-    "Kateřina Kolářová",
-    "Štěpán Stehlík"
+    "P\\'eter Udvarhelyi"
    ],
-   "abstract": "Hydrogenated nanodiamonds combine unusual electrokinetic charging with electronic properties that are highly sensitive to their surrounding environment, yet the relationship between molecular adsorption, interfacial charge, and carrier state remains poorly understood. Here, a homologous series of anionic and cationic surfactants with C3–C16 alkyl chains is used to systematically investigate molecular regulation of the interfacial electronic state of oxidized and hydrogenated detonation (DND) and high-pressure high-temperature (HPHT) nanodiamonds. By combining ζ-potential measurements, FTIR spectroscopy and electrical resistance measurements, we examine how surfactant polarity and chain length affect these chemically and structurally distinct interfaces. We demonstrate that molecular interactions can substantially modulate the electronic state of HPHT H-NDs, with the ∼1330 cm -1 Fano-type infrared feature providing a sensitive spectroscopic probe of these changes. The comparison reveals a marked contrast between the comparatively electrostatically hard H-DND interface and the electronically responsive HPHT H-ND surface, where molecular interactions can substantially modify the charge-transfer state. Importantly, the distinct surfactant-induced electronic responses persist over at least 14 days, both in dried deposits exposed to ambient air and in samples stored as aqueous dispersions. More broadly, the results demonstrate that molecular adsorption, electrokinetic charge, and electronic carrier response need not evolve in parallel, establishing molecular interactions as a means of regulating the electronic state of hydrogenated nanodiamonds and the Fano-type feature as a sensitive probe of this regulation.",
-   "venue": "Carbon",
-   "created": "2026-09-30T00:00:00",
-   "published": "2026-12-16",
-   "doi": "10.1016/j.carbon.2026.122339",
-   "_key": "10.1016/j.carbon.2026.122339",
-   "score": 3
+   "abstract": "Color centers in diamond are promising platforms for quantum technologies, with well-established examples including the nitrogen-vacancy and silicon-vacancy centers. However, the optical properties of many impurity-vacancy complexes remain largely unexplored. Here, we employ first-principles density functional theory calculations to investigate chlorine- and bromine-vacancy complexes in diamond. Our results reveal optically active electronic transitions in several configurations, although strong electron-phonon coupling generally limits their suitability as coherent optical emitters. Among the defects investigated, the negatively charged bromine-vacancy complex emerges as the most promising candidate, combining relatively low formation energy with optical properties comparable to established diamond color centers.",
+   "primary_category": "cond-mat.mtrl-sci",
+   "categories": [
+    "cond-mat.mtrl-sci"
+   ],
+   "published": "2026-12-18",
+   "updated": "2026-12-21",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 0
   }
- ]
+ ],
+ "journal_new": []
 }
