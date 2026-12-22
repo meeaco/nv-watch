@@ -1,38 +1,40 @@
 {
- "generated_utc": "2026-12-21T11:55:11+00:00",
- "date": "2026-12-21",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/50794958193",
- "arxiv_announcement": "2026-12-21",
+ "generated_utc": "2026-12-22T07:37:05+00:00",
+ "date": "2026-12-22",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51001862393",
+ "arxiv_announcement": "2026-12-22",
  "abstract_backfill": {
-  "missing": 0,
+  "missing": 2,
   "filled": 0,
-  "errors": []
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 429  | {\"mess"
+  ]
  },
  "search_window_utc": [
-  "2026-12-16T11:55+00:00",
-  "2026-12-21T11:55+00:00"
+  "2026-12-17T07:37+00:00",
+  "2026-12-22T07:37+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
-   "hits": 1,
+   "hits": 0,
    "secs": 14,
-   "scanned": 342
+   "scanned": 0
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 6,
-   "secs": 31
+   "hits": 8,
+   "secs": 28
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 3,
-   "secs": 12
+   "hits": 4,
+   "secs": 11
   },
   "Crossref": {
    "ok": true,
-   "hits": 6,
-   "secs": 28
+   "hits": 3,
+   "secs": 44
   },
   "OpenAlex": {
    "ok": true,
@@ -41,29 +43,89 @@
   },
   "arXiv": {
    "ok": true,
-   "hits": 6
+   "hits": 8
   }
  },
  "arxiv_new": [
   {
    "source": "arXiv",
-   "id": "2612.30303",
-   "url": "https://arxiv.org/abs/2612.30303",
-   "title": "Chlorine- and bromine-vacancy color centers in diamond",
+   "id": "2612.32388",
+   "url": "https://arxiv.org/abs/2612.32388",
+   "title": "High-Contrast, Low-Ambiguity RF Detection Using (111)-Aligned NV Ensembles in Diamond",
    "authors": [
-    "P\\'eter Udvarhelyi"
+    "Paul Haas",
+    "Volker Cimalla",
+    "Felix Hoffmann",
+    "Marina Davydova",
+    "Michael Kunzer",
+    "Patricie Merkert"
    ],
-   "abstract": "Color centers in diamond are promising platforms for quantum technologies, with well-established examples including the nitrogen-vacancy and silicon-vacancy centers. However, the optical properties of many impurity-vacancy complexes remain largely unexplored. Here, we employ first-principles density functional theory calculations to investigate chlorine- and bromine-vacancy complexes in diamond. Our results reveal optically active electronic transitions in several configurations, although strong electron-phonon coupling generally limits their suitability as coherent optical emitters. Among the defects investigated, the negatively charged bromine-vacancy complex emerges as the most promising candidate, combining relatively low formation energy with optical properties comparable to established diamond color centers.",
-   "primary_category": "cond-mat.mtrl-sci",
+   "abstract": "Magnetically biased ensembles of nitrogen-vacancy (NV) centers in diamond are an emerging and promising quantum platform for broadband radio-frequency sensing. However, their performance is limited by simultaneous contributions of all four crystallographic NV axes, which degrade sensitivity and create frequency ambiguities. Here, we demonstrate a radio-frequency spectrum analyzer with quasi-single-axis ensemble response based on a (111)-oriented diamond facet hosting out-of-plane-oriented NV centers. This crystallographic arrangement enables two independent mechanisms for enhancing NV selectivity. First, signal isolation arises from NV optical dipole-related effects, namely selective laser excitation and the anisotropy of fluorescence emission. Second, preferential NV incorporation during chemical vapor deposition (CVD) growth, which strongly favors the out-of-plane [111] orientation, further enhances NV selectivity. In our detector platform, the optical signal isolation effect alone provides a 1.93-fold relative sensitivity improvement over a (100) facet geometry. Preferential CVD growth gives an atomic alignment ratio of 86% in a $12\\,μ$m-thick NV layer. Combining this growth-induced alignment with the optical effects yields an effective signal isolation of 95% and a 3.92-fold improvement in relative sensitivity, a 3.65-fold increase in ODMR contrast to 14.6%, and a substantial reduction in intrinsic frequency ambiguities for NV-based RF detection.",
+   "primary_category": "quant-ph",
    "categories": [
-    "cond-mat.mtrl-sci"
+    "physics.app-ph",
+    "quant-ph"
    ],
-   "published": "2026-12-18",
-   "updated": "2026-12-21",
+   "published": "2026-12-19",
+   "updated": "2026-12-22",
    "doi": "",
    "journal_ref": "",
    "found_by": [
-    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 3
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.34697",
+   "url": "https://arxiv.org/abs/2612.34697",
+   "title": "Field-controlled localization in $^{13}$C nuclear spin networks in diamond",
+   "authors": [
+    "I. Peshko",
+    "Y. Talochka",
+    "A. B. Mikhalychev",
+    "A. P. Nizovtsev",
+    "A. Khvedelidze"
+   ],
+   "abstract": "$^{13}$C nuclear-spin networks in diamond are promising platforms for quantum information processing owing to their long coherence times and the possibility of initialization and readout via nitrogen-vacancy (NV) centers. We investigate how the orientation of an external magnetic field controls excitation and polarization dynamics in three-dimensional $^{13}$C networks governed by dipolar interactions. Numerical simulations show that suitable field orientations strongly suppress the spreading of a single excitation in a fully polarized spin bath and of a local polarization perturbation in an initially unpolarized bath. A group-theoretical analysis identifies symmetry-forbidden excitation-transfer channels in symmetric clusters and establishes the corresponding restrictions on the accessible dynamical subspace. At atomically rough $^{12}$C-$^{13}$C interfaces, we find localized single-excitation states and suppressed polarization leakage into the bulk over the simulated time interval. These results demonstrate that magnetic-field orientation and network geometry provide control over excitation and polarization dynamics in diamond-based spin networks.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "quant-ph"
+   ],
+   "published": "2026-12-21",
+   "updated": "2026-12-22",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 2
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.31502",
+   "url": "https://arxiv.org/abs/2612.31502",
+   "title": "Efficient quantum control of the intrinsic nuclear spin in an NV-NV pair in diamond",
+   "authors": [
+    "Roberto Sailer",
+    "Jingfu Zhang",
+    "Genko Genov",
+    "Tobias Spohn",
+    "Shinobu Onoda",
+    "Fedor Jelezko"
+   ],
+   "abstract": "Nitrogen-vacancy (NV) centers in diamond are a promising platform for quantum technologies with the potential to construct large hybrid quantum registers. Scalability while maintaining high fidelity of operations requires efficient controls of both NV electron spins and their surrounding nuclear spins. In this work we propose and implement a general and efficient quantum control protocol based on the indirect manipulation of an intrinsic nuclear spin ($^{15}\\mathrm{N}$) in an NV-NV pair by applying microwave pulses to one of the NV centers. With this scheme we implement a set of fundamental experiments such as measuring the nuclear free induction decay, polarizing the nuclear spin, selectively turning on and off interactions, and performing two-qubit electron gates by decoupling the intrinsic nuclear spins. The protocol is an essential step towards scalable diamond quantum processors that support error-corrected operation of logical qubits, and is applicable to other hybrid systems.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "quant-ph"
+   ],
+   "published": "2026-12-18",
+   "updated": "2026-12-22",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
     "arXiv-OAI",
     "arXiv-API"
    ],
@@ -72,24 +134,44 @@
  ],
  "journal_new": [
   {
-   "source": "OpenAlex",
-   "id": "10.1002/jtrb.70034",
-   "url": "https://doi.org/10.1002/jtrb.70034",
-   "title": "Tribological Performance of Ti 3 C 2 T x MXenes as Lubricant Additives: Interactions With Nanodiamonds and Organic Friction Modifier",
+   "source": "Crossref",
+   "id": "10.1038/s41534-026-01456-z",
+   "url": "https://doi.org/10.1038/s41534-026-01456-z",
+   "title": "Floquet diamond sensor with Heisenberg-scaling precision",
    "authors": [
-    "Afrina Khan Piya",
-    "Ajay Pratap Singh Lodhi",
-    "Liuquan Yang",
-    "Nazanin Emami",
-    "Ardian Morina"
+    "Qi-Tao Duan",
+    "Teng Li",
+    "Si-Qi Chen",
+    "Shengshi Pang",
+    "He Lu"
    ],
-   "abstract": "Two‐dimensional (2D) transition metal carbides, nitrides and carbonitrides collectively referred to as MXenes demonstrate significant potential within the lubrication industry owing to their inherent ease of shear, superior mechanical properties and exceptional capability for reducing friction and wear. In the present investigation, lubricant formulations incorporating Glycerol Monooleate (GMO), MXene (Ti 3 C 2 Tx nanoflakes), nanodiamonds and zinc dialkyldithiophosphate (ZDDP) were prepared and evaluated under boundary lubrication conditions. Tribological testing demonstrated that the PGNMx formulation, containing GMO, Ti 3 C 2 T x nanoflakes and nanodiamonds, delivered the most favourable overall balance between friction reduction and wear protection among the phosphorus‐ and sulphur‐free lubricant formulations, particularly at 80°C. While PZMx achieved the lowest pin wear, its performance was accompanied by higher friction coefficients and depended on the presence of ZDDP, a conventional phosphorus‐containing additive. Post‐test characterisation of worn surfaces was performed using a three‐dimensional (3D) profilometer, scanning electron microscopy (SEM), high‐resolution transmission electron microscopy (HRTEM) and static secondary ion mass spectrometry (SIMS) to elucidate the chemical composition of the tribofilms and to gain insight into the underlying mechanisms governing friction and wear reduction. Cross‐sectional FIB‐TEM and HRTEM analyses revealed the formation of a continuous tribofilm with an average thickness of approximately 150 nm, although local variations in thickness and morphology were observed. The tribofilm contained both Ti 3 C 2 T x nanoflakes and nanodiamond‐derived features, indicating their incorporation into the interfacial layer during sliding. The presence of this composite tribofilm is consistent with the superior friction‐reducing and wear‐protective performance exhibited by PGNMx at 80°C.",
-   "venue": "Journal of Tribology",
-   "created": "2026-11-20T00:00:00",
-   "published": "2026-12-20",
-   "doi": "10.1002/jtrb.70034",
-   "_key": "10.1002/jtrb.70034",
-   "score": 3
+   "abstract": "",
+   "venue": "npj Quantum Information",
+   "created": "2026-12-21T11:16:10Z",
+   "published": "2026-12-21",
+   "doi": "10.1038/s41534-026-01456-z",
+   "_key": "10.1038/s41534-026-01456-z",
+   "score": 0
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1109/jsen.2026.3763733",
+   "url": "https://doi.org/10.1109/jsen.2026.3763733",
+   "title": "Comparison of Fiber Excitation Configurations and Power Optimization for an NV-Diamond Magnetic Probe",
+   "authors": [
+    "Junchang Huang",
+    "Qi Nie",
+    "Han Wang",
+    "Haoliang Hu",
+    "Xiaofei Li"
+   ],
+   "abstract": "",
+   "venue": "IEEE Sensors Journal",
+   "created": "2026-12-21T21:14:00Z",
+   "published": "2026",
+   "doi": "10.1109/jsen.2026.3763733",
+   "_key": "10.1109/jsen.2026.3763733",
+   "score": 0
   }
  ]
 }
