@@ -1,11 +1,11 @@
 # NV watch digest 2026-12-23
 
-Generated 2026-12-23T07:19:54+00:00 UTC. Search window 2026-12-18T07:19+00:00 → 2026-12-23T07:19+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-23T09:11:54+00:00 UTC. Search window 2026-12-18T09:11+00:00 → 2026-12-23T09:11+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 5 hits of 401 scanned; arXiv-OAI: ok, 8 hits; arXiv-API: ok, 5 hits; Crossref: ok, 3 hits; OpenAlex: ok, 45 hits; arXiv: ok, 12 hits
+Sources: arXiv-RSS: ok, 5 hits of 401 scanned; arXiv-OAI: ok, 8 hits; arXiv-API: ok, 4 hits; Crossref: ok, 3 hits; OpenAlex: ok, 45 hits; arXiv: ok, 12 hits
 
-arXiv announcement covered by RSS: 2026-12-23. Journal abstracts back-filled: 0/1 (Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque).
-Run: https://github.com/meeaco/nv-watch/actions/runs/51274686508
+arXiv announcement covered by RSS: 2026-12-23. Journal abstracts back-filled: 0/0.
+Run: https://github.com/meeaco/nv-watch/actions/runs/51294837992
 
 ## arXiv (2 new)
 

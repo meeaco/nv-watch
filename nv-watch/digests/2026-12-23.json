@@ -1,18 +1,16 @@
 {
- "generated_utc": "2026-12-23T07:19:54+00:00",
+ "generated_utc": "2026-12-23T09:11:54+00:00",
  "date": "2026-12-23",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51274686508",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51294837992",
  "arxiv_announcement": "2026-12-23",
  "abstract_backfill": {
-  "missing": 1,
+  "missing": 0,
   "filled": 0,
-  "errors": [
-   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
-  ]
+  "errors": []
  },
  "search_window_utc": [
-  "2026-12-18T07:19+00:00",
-  "2026-12-23T07:19+00:00"
+  "2026-12-18T09:11+00:00",
+  "2026-12-23T09:11+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -24,17 +22,17 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 8,
-   "secs": 30
+   "secs": 32
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 5,
-   "secs": 37
+   "hits": 4,
+   "secs": 11
   },
   "Crossref": {
    "ok": true,
    "hits": 3,
-   "secs": 61
+   "secs": 57
   },
   "OpenAlex": {
    "ok": true,
