@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-23T09:11:54+00:00",
+ "generated_utc": "2026-12-23T11:33:53+00:00",
  "date": "2026-12-23",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51294837992",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51321984646",
  "arxiv_announcement": "2026-12-23",
  "abstract_backfill": {
   "missing": 0,
@@ -9,8 +9,8 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-18T09:11+00:00",
-  "2026-12-23T09:11+00:00"
+  "2026-12-18T11:33+00:00",
+  "2026-12-23T11:33+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -22,7 +22,7 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 8,
-   "secs": 32
+   "secs": 29
   },
   "arXiv-API": {
    "ok": true,
@@ -32,12 +32,12 @@
   "Crossref": {
    "ok": true,
    "hits": 3,
-   "secs": 57
+   "secs": 65
   },
   "OpenAlex": {
    "ok": true,
    "hits": 45,
-   "secs": 2
+   "secs": 1
   },
   "arXiv": {
    "ok": true,
@@ -103,6 +103,73 @@
   }
  ],
  "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1021/acsomega.6c09255",
+   "url": "https://doi.org/10.1021/acsomega.6c09255",
+   "title": "Synthesis of Nanodiamonds via Oligomeric Diamondoid Templates",
+   "authors": [
+    "Andreas Schelhorn",
+    "Haoyuan Qi",
+    "Nilesh Vats",
+    "Mohamed M. Elnagar",
+    "Mateja Guimarães",
+    "Jens Fuhrmann",
+    "Johannes Biskupek",
+    "Masfer Alkahtani",
+    "Faisal S. Alghannam",
+    "Boryslav A. Tkachenko",
+    "Peter R. Schreiner",
+    "Philip R. Hemmer",
+    "Ute A. Kaiser",
+    "Timo Jacob",
+    "Fedor Jelezko",
+    "Ulrich Ziener"
+   ],
+   "abstract": "Nanodiamonds (NDs) can be prepared by high-pressure high-temperature processes (HPHT). For this purpose, an appropriate carbon source often has to be used in conjunction with tailored template molecules. Such template molecules preferably consist of diamond-related molecules such as derivatives of adamantane. We present the synthesis of oligomers from 4-vinyldiamantane and N-(octenyl)adamantan-2-amine by cationic or metal-catalyzed polymerization. The heteroatom containing oligomer consists of four to seven repeating units with unsaturated end groups caused by common termination reactions during polymerization. The oligomers show thermal stability of up to 350 °C. The octyl spacer between the backbone and the adamantane unit ensures sufficient flexibility of the molecules and therefore provides high solubility in the nonpolar reaction mixture for the HPHT process below 500 °C. Characterization of the HPHT products by Raman spectroscopy and electron microscopy suggests the formation of amorphous and graphitic carbon for the pure hydrocarbon template. In contrast, NDs are found as polycrystalline aggregates in the size range of 5 nm for the amino comprising template. Raman spectroscopy of this sample hints at the formation of NV0 centers, which are thought to originate from the nitrogen-containing template. The successful growth of ultrasmall NDs is further supported by the observation of silicon vacancy (SiV) color center emission, an optical defect signature uniquely associated with the diamond lattice and therefore a strong indicator of diamond crystal growth rather than graphitic or amorphous carbon formation.",
+   "venue": "ACS Omega",
+   "created": "2026-12-23T00:00:00",
+   "published": "2026-12-22",
+   "doi": "10.1021/acsomega.6c09255",
+   "_key": "10.1021/acsomega.6c09255",
+   "score": 6
+  },
+  {
+   "source": "OpenAlex",
+   "id": "10.1103/5dh5-zn3j",
+   "url": "https://doi.org/10.1103/5dh5-zn3j",
+   "title": "Robust coherence protection for clock-transition spin qubits",
+   "authors": [
+    "Tangjiang Qian",
+    "Xin-Gao Gong",
+    "Ji‐Hui Yang"
+   ],
+   "abstract": "Decoherence remains a major barrier to the deployment of spin qubits in quantum technologies. Although clock transitions provide intrinsic protection through first-order insensitivity to magnetic field noise, strategies for further extending the coherence of clock transition spin qubits with dynamical decoupling remain largely unexplored. Here we propose a robust protocol for clock transition spin qubits and simulate it for a nitrogen vacancy (NV) center in diamond. By combining magic detuning with phase control, the protocol simultaneously suppresses intrinsic system noise and driving field noise, offering a significant advantage over traditional schemes at small driving ratios Ω2/Ω1. We further show that this technique can be utilized for enhancing sensitivity to ac magnetic field signals, enabling sub-kHz high-resolution quantum sensing. Our method establishes a general route to robust coherence protection in clock transition spin qubits and can be extended to a broad class of spin platforms, including solid-state spin defects, donor spins, molecular spins, and quantum dots.",
+   "venue": "Physical Review A",
+   "created": "2026-12-22T00:00:00",
+   "published": "2026-12-21",
+   "doi": "10.1103/5dh5-zn3j",
+   "_key": "10.1103/5dh5-zn3j",
+   "score": 3
+  },
+  {
+   "source": "OpenAlex",
+   "id": "10.1103/xwkj-b6r2",
+   "url": "https://doi.org/10.1103/xwkj-b6r2",
+   "title": "Dilute-limit defect displacements enabled by Brillouin-zone sampling",
+   "authors": [
+    "Mark E. Turiansky",
+    "John L. Lyons",
+    "Noam Bernstein"
+   ],
+   "abstract": "When a point defect in a semiconductor changes electronic state, subtle atomic displacements ripple hundreds of \\AA{}ngstr\\\"oms through the crystal, far beyond standard first-principles supercells. The authors introduce a Brillouin-zone sampling method that converts modest supercell displacements into short-ranged harmonic forces and unfolds them to the dilute limit. This resolves lattice relaxations across millions of atoms without diagonalizing massive dynamical matrices. Tested on the diamond NV center and silicon T center, their approach accurately reproduces experimental luminescence spectra and delivers true dilute-limit configuration coordinate diagrams for defect modeling.",
+   "venue": "Physical Review Materials",
+   "created": "2026-09-01T00:00:00",
+   "published": "2026-12-22",
+   "doi": "10.1103/xwkj-b6r2",
+   "_key": "10.1103/xwkj-b6r2",
+   "score": 0
+  },
   {
    "source": "Crossref",
    "id": "10.1103/p9kq-pgpp",
