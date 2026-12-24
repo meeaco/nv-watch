@@ -1,28 +1,30 @@
 {
- "generated_utc": "2026-12-23T11:33:53+00:00",
- "date": "2026-12-23",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51321984646",
- "arxiv_announcement": "2026-12-23",
+ "generated_utc": "2026-12-24T07:29:06+00:00",
+ "date": "2026-12-24",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51536227568",
+ "arxiv_announcement": "2026-12-24",
  "abstract_backfill": {
-  "missing": 0,
+  "missing": 2,
   "filled": 0,
-  "errors": []
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
  },
  "search_window_utc": [
-  "2026-12-18T11:33+00:00",
-  "2026-12-23T11:33+00:00"
+  "2026-12-19T07:29+00:00",
+  "2026-12-24T07:29+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
-   "hits": 5,
-   "secs": 14,
-   "scanned": 401
+   "hits": 2,
+   "secs": 13,
+   "scanned": 404
   },
   "arXiv-OAI": {
    "ok": true,
    "hits": 8,
-   "secs": 29
+   "secs": 31
   },
   "arXiv-API": {
    "ok": true,
@@ -31,67 +33,44 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 3,
-   "secs": 65
+   "hits": 5,
+   "secs": 57
   },
   "OpenAlex": {
    "ok": true,
    "hits": 45,
-   "secs": 1
+   "secs": 2
   },
   "arXiv": {
    "ok": true,
-   "hits": 12
+   "hits": 8
   }
  },
  "arxiv_new": [
   {
    "source": "arXiv",
-   "id": "2609.37596",
-   "url": "https://arxiv.org/abs/2609.37596",
-   "title": "Bias-field and nitrogen-isotope dependence of nitrogen-vacancy ensemble coherence: a semiclassical spin-bath analysis for diamond magnetometry",
+   "id": "2612.39480",
+   "url": "https://arxiv.org/abs/2612.39480",
+   "title": "Neutron Fluence-Dependent Photoluminescence Response of Nitrogen-Vacancy Centers in Diamond",
    "authors": [
-    "Chikara Shinei"
+    "L. Shoen",
+    "L. Lewis",
+    "J. Remy",
+    "Y. Tong",
+    "R. Vidrio",
+    "J. T. Choy",
+    "L. R. Cao"
    ],
-   "abstract": "Ensemble magnetometers based on nitrogen-vacancy (NV$^-$) centers in diamond are limited by the bath of substitutional nitrogen (P1) electron spins, and two design choices act directly on that bath: the nitrogen isotope used for doping and the bias magnetic field. We generalize the semiclassical spin-bath model of Bauch et al. to arbitrary field strength and direction by diagonalizing the electron-nuclear Hamiltonian of each P1 center exactly and coupling the centers through the full dipolar tensor. First, counting the hyperfine-degenerate P1 pairs with exact eigenenergies gives a $^{15}$N-to-$^{14}$N ratio of resonant flip-flop channels of 1.51 above about 100 G for both [111] and [100] fields, set by the nuclear spin multiplicity; the value 5/4 obtained in the first-order secular approximation is an artifact of a degeneracy that second-order hyperfine shifts remove. Second, below about 10 G the P1 electron and nucleus form total-angular-momentum states, and for $^{15}$N half of these carry almost no electron moment. The static field at the NV is then smaller for $^{15}$N, which lengthens $T_2^{*}$, while the bath flip-flops faster. At 300 G along [111] we find $T_2(^{14}\\mathrm{N})/T_2(^{15}\\mathrm{N}) = 1.23$ with $T_2^{*}$ isotope independent; at 2.23 G along [100], the configuration of a recent $^{15}$N magnetometer, $T_2^{*}(^{14}\\mathrm{N})/T_2^{*}(^{15}\\mathrm{N}) = 0.81$ and the $T_2$ ratio is 0.96. Evaluated under the conditions of each experiment, the model gives a ratio of $T_2/T_2^{*}$ between the $^{14}$N data of Bauch et al. and the $^{15}$N magnetometer of 2.09, of which, at the concentration of the $^{15}$N sample, a factor 1.6 comes from the bias field and 1.29 from the isotope. The measured ratio lies between 1.1 and 2.1 depending on how the non-exponential dephasing curve is fitted. We give predictions for matched-sample tests that separate the two effects.",
-   "primary_category": "",
+   "abstract": "Neutron-induced lattice damage in nitrogen-rich diamond can promote the formation of optically active nitrogen-vacancy (NV) centers following thermal annealing, providing a potential basis for passive neutron-fluence sensing. Type Ib high-pressure high-temperature diamond samples containing $<200$ ppm nitrogen were irradiated using fission-spectrum neutrons at two positions of the Ohio State University Research Reactor over total neutron fluences ranging from $10^{9}$ to $10^{17}$ n cm$^{-2}$. Following irradiation and annealing at $800^{\\circ}$C, the samples were characterized using confocal photoluminescence (PL), Raman spectroscopy, optically detected magnetic resonance (ODMR), and electron paramagnetic resonance (EPR). Experimental measurements were complemented by spectrum-weighted displacement-per-atom calculations and Monte Carlo simulations of carbon primary knock-on atoms. The PL response exhibited a power-law dependence on neutron fluence, with fitted exponents of 0.315 ($R^2=0.991$) and 1.075 ($R^2=0.999$) for two different irradiation sites, i.e., the Rabbit and Auxiliary Irradiation Facility (AIF), respectively. At a common fluence of $10^{15}$ n cm$^{-2}$, the AIF samples exhibited approximately 106% higher PL intensity, compared with an approximately 78% increase in calculated displacement production. EPR measurements confirmed an approximately linear increase in NV$^{-}$ concentration with neutron fluence, with estimated concentrations ranging from 0.14-0.394 ppm at $10^{16}$ to 0.79-2.90 ppm at $10^{17}$ n cm$^{-2}$, depending on the calibration method. Carbon recoil kinetic-energy production was approximately 1.92 times greater per source neutron for the AIF spectrum. ODMR contrast decreased approximately linearly from 4.62% to 3.45% across the AIF fluence range, while the area-normalized diamond Raman response at 1332 cm$^{-1}$ also decreased with increasing fluence.",
+   "primary_category": "cond-mat.mtrl-sci",
    "categories": [
+    "cond-mat.mes-hall",
     "cond-mat.mtrl-sci",
-    "quant-ph"
+    "physics.app-ph",
+    "physics.ins-det"
    ],
-   "published": "2026-12-23",
-   "updated": "",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS"
-   ],
-   "score": 5
-  },
-  {
-   "source": "arXiv",
-   "id": "2612.36534",
-   "url": "https://arxiv.org/abs/2612.36534",
-   "title": "Origin of the room-temperature Faraday effect of nitrogen-vacancy spins and its implications for light-spin interfaces",
-   "authors": [
-    "Shuyuan Chen",
-    "Lennart H. Bosch",
-    "Stuart M. Graham",
-    "Xian Shi",
-    "A. T. M. Anishur Rahman",
-    "Arne Wickenbrock",
-    "Dmitry Budker",
-    "Gavin W. Morley",
-    "Martin B. Plenio"
-   ],
-   "abstract": "At room temperature, phonon broadening obscures the optical fine structure of nitrogen-vacancy (NV$^-$) centers in diamond without eliminating the coupling between light and spin. We use broadband magneto-optical spectroscopy to identify what information about the spin remains accessible and why dispersive spin readout and coherent optical control respond so differently to the same broadening. We orient the spins by optical pumping and microwaves and measure their circular birefringence and dichroism between 421 and 780 nm at 430 K and near the zero-phonon line (ZPL) at 350-430 K. The rotation and ellipticity spectra agree with the Kramers-Kronig relations without an adjustable scale factor. Transitions throughout the vibronic band carry information about the sign of the spin projection. By the first-moment theorem, the centers of gravity of the two circular absorption bands for a fully oriented spin are separated by the intrinsic spin-orbit splitting of the $^3E$ excited state. At 430 K the ZPL shift is $(3.0\\pm1.3)\\%$ of the band shift. Our analysis indicates that phonon-driven hops between orbital branches interrupt the optical coherence and therefore broaden the ZPL rather than average its shift to zero. We introduce a criterion for assessing light-spin interfaces: the ratio $\\zeta$ of a spin-dependent energy in the excited state to the optical width. For the spin-orbit shift of NV$^-$ near room temperature, $\\zeta_\\parallel$ is of order $10^{-4}$ for both the band and the ZPL. Faraday readout and vector light shifts are first order in this ratio and remain observable. For the two strongly overlapping transitions we consider, the contrast of electromagnetically induced transparency is second order in the ratio $\\zeta_\\perp$ of spin-mixing energy to homogeneous linewidth. The same analysis can be applied to other spin defects with orbitally degenerate excited states.",
-   "primary_category": "quant-ph",
-   "categories": [
-    "physics.optics",
-    "quant-ph"
-   ],
-   "published": "2026-12-22",
-   "updated": "2026-12-23",
+   "published": "2026-12-21",
+   "updated": "2026-12-24",
    "doi": "",
    "journal_ref": "",
    "found_by": [
@@ -100,95 +79,81 @@
     "arXiv-API"
    ],
    "score": 3
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.39621",
+   "url": "https://arxiv.org/abs/2612.39621",
+   "title": "Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration",
+   "authors": [
+    "Chenyu Wang",
+    "Xuanyu Zhou",
+    "Luke Suter",
+    "Zubaida Younus",
+    "Quanxi Jia",
+    "Matthias Muehle",
+    "Jung-Hun Seo"
+   ],
+   "abstract": "Heterogeneous integration of polycrystalline diamond (PCD) is limited by the fine-grained, defect-rich nucleation layer at the film-substrate interface. This study examines how progressive etching of the nucleation side of freestanding PCD membranes (PCDms) affects the grain structure exposed for bonding and the electrical properties of the resulting heterointerfaces. Boron-doped PCDms are released from their growth substrates and inverted to provide direct access to the nucleation side. Plasma etching progressively exposes larger cross sections of the diamond grains and reduces the relative contribution of sp^2-bonded carbon. After 5 min of etching, the mean lateral grain size reaches approximately 1.16 um, comparable to that at the growth surface. Despite the reduction in membrane thickness, the sheet resistance remains comparable to that of the unetched control, while the Ti/Au contact resistance decreases by nearly half. As a proof of concept, Si/PCDm heterojunctions fabricated on PCDms etched for 5 min exhibit higher current magnitudes at negative bias and weaker frequency dispersion in capacitance than those formed on unetched membranes. This PCDm-based approach decouples diamond nucleation from heterointerface formation, providing a practical route toward high-quality heterointegration of polycrystalline diamond for advanced electronic applications.",
+   "primary_category": "cond-mat.mtrl-sci",
+   "categories": [
+    "cond-mat.mtrl-sci",
+    "physics.app-ph"
+   ],
+   "published": "2026-12-23",
+   "updated": "2026-12-24",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI"
+   ],
+   "score": 2
   }
  ],
  "journal_new": [
   {
-   "source": "OpenAlex",
-   "id": "10.1021/acsomega.6c09255",
-   "url": "https://doi.org/10.1021/acsomega.6c09255",
-   "title": "Synthesis of Nanodiamonds via Oligomeric Diamondoid Templates",
+   "source": "Crossref",
+   "id": "10.1016/j.ceramint.2026.156116",
+   "url": "https://doi.org/10.1016/j.ceramint.2026.156116",
+   "title": "Preparation and thermal stability of novel nanodiamond-reinforced glass fibers",
    "authors": [
-    "Andreas Schelhorn",
-    "Haoyuan Qi",
-    "Nilesh Vats",
-    "Mohamed M. Elnagar",
-    "Mateja Guimarães",
-    "Jens Fuhrmann",
-    "Johannes Biskupek",
-    "Masfer Alkahtani",
-    "Faisal S. Alghannam",
-    "Boryslav A. Tkachenko",
-    "Peter R. Schreiner",
-    "Philip R. Hemmer",
-    "Ute A. Kaiser",
-    "Timo Jacob",
-    "Fedor Jelezko",
-    "Ulrich Ziener"
+    "Ziping Zhang",
+    "Shaohui Yin",
+    "Qiu Hong",
+    "Renchen Zhou",
+    "Rong Li",
+    "Fotao Ji",
+    "Wei Shi"
    ],
-   "abstract": "Nanodiamonds (NDs) can be prepared by high-pressure high-temperature processes (HPHT). For this purpose, an appropriate carbon source often has to be used in conjunction with tailored template molecules. Such template molecules preferably consist of diamond-related molecules such as derivatives of adamantane. We present the synthesis of oligomers from 4-vinyldiamantane and N-(octenyl)adamantan-2-amine by cationic or metal-catalyzed polymerization. The heteroatom containing oligomer consists of four to seven repeating units with unsaturated end groups caused by common termination reactions during polymerization. The oligomers show thermal stability of up to 350 °C. The octyl spacer between the backbone and the adamantane unit ensures sufficient flexibility of the molecules and therefore provides high solubility in the nonpolar reaction mixture for the HPHT process below 500 °C. Characterization of the HPHT products by Raman spectroscopy and electron microscopy suggests the formation of amorphous and graphitic carbon for the pure hydrocarbon template. In contrast, NDs are found as polycrystalline aggregates in the size range of 5 nm for the amino comprising template. Raman spectroscopy of this sample hints at the formation of NV0 centers, which are thought to originate from the nitrogen-containing template. The successful growth of ultrasmall NDs is further supported by the observation of silicon vacancy (SiV) color center emission, an optical defect signature uniquely associated with the diamond lattice and therefore a strong indicator of diamond crystal growth rather than graphitic or amorphous carbon formation.",
-   "venue": "ACS Omega",
-   "created": "2026-12-23T00:00:00",
-   "published": "2026-12-22",
-   "doi": "10.1021/acsomega.6c09255",
-   "_key": "10.1021/acsomega.6c09255",
-   "score": 6
-  },
-  {
-   "source": "OpenAlex",
-   "id": "10.1103/5dh5-zn3j",
-   "url": "https://doi.org/10.1103/5dh5-zn3j",
-   "title": "Robust coherence protection for clock-transition spin qubits",
-   "authors": [
-    "Tangjiang Qian",
-    "Xin-Gao Gong",
-    "Ji‐Hui Yang"
-   ],
-   "abstract": "Decoherence remains a major barrier to the deployment of spin qubits in quantum technologies. Although clock transitions provide intrinsic protection through first-order insensitivity to magnetic field noise, strategies for further extending the coherence of clock transition spin qubits with dynamical decoupling remain largely unexplored. Here we propose a robust protocol for clock transition spin qubits and simulate it for a nitrogen vacancy (NV) center in diamond. By combining magic detuning with phase control, the protocol simultaneously suppresses intrinsic system noise and driving field noise, offering a significant advantage over traditional schemes at small driving ratios Ω2/Ω1. We further show that this technique can be utilized for enhancing sensitivity to ac magnetic field signals, enabling sub-kHz high-resolution quantum sensing. Our method establishes a general route to robust coherence protection in clock transition spin qubits and can be extended to a broad class of spin platforms, including solid-state spin defects, donor spins, molecular spins, and quantum dots.",
-   "venue": "Physical Review A",
-   "created": "2026-12-22T00:00:00",
-   "published": "2026-12-21",
-   "doi": "10.1103/5dh5-zn3j",
-   "_key": "10.1103/5dh5-zn3j",
-   "score": 3
-  },
-  {
-   "source": "OpenAlex",
-   "id": "10.1103/xwkj-b6r2",
-   "url": "https://doi.org/10.1103/xwkj-b6r2",
-   "title": "Dilute-limit defect displacements enabled by Brillouin-zone sampling",
-   "authors": [
-    "Mark E. Turiansky",
-    "John L. Lyons",
-    "Noam Bernstein"
-   ],
-   "abstract": "When a point defect in a semiconductor changes electronic state, subtle atomic displacements ripple hundreds of \\AA{}ngstr\\\"oms through the crystal, far beyond standard first-principles supercells. The authors introduce a Brillouin-zone sampling method that converts modest supercell displacements into short-ranged harmonic forces and unfolds them to the dilute limit. This resolves lattice relaxations across millions of atoms without diagonalizing massive dynamical matrices. Tested on the diamond NV center and silicon T center, their approach accurately reproduces experimental luminescence spectra and delivers true dilute-limit configuration coordinate diagrams for defect modeling.",
-   "venue": "Physical Review Materials",
-   "created": "2026-09-01T00:00:00",
-   "published": "2026-12-22",
-   "doi": "10.1103/xwkj-b6r2",
-   "_key": "10.1103/xwkj-b6r2",
+   "abstract": "",
+   "venue": "Ceramics International",
+   "created": "2026-12-23T19:27:48Z",
+   "published": "2026-12",
+   "doi": "10.1016/j.ceramint.2026.156116",
+   "_key": "10.1016/j.ceramint.2026.156116",
    "score": 0
   },
   {
    "source": "Crossref",
-   "id": "10.1103/p9kq-pgpp",
-   "url": "https://doi.org/10.1103/p9kq-pgpp",
-   "title": "Gate optimization via efficient two-qubit benchmarking for NV centers in diamond",
+   "id": "10.1016/j.sna.2026.118997",
+   "url": "https://doi.org/10.1016/j.sna.2026.118997",
+   "title": "Exfoliated SnSe2-nanodiamond-ZnO hybrid materials with enhanced photoresponsivity for high performance smartphone-based UV Photodetector applications",
    "authors": [
-    "Alessandro Marcomini",
-    "Philipp J. Vetter",
-    "Tommaso Calarco",
-    "Felix Motzoi",
-    "Fedor Jelezko",
-    "Matthias M. Müller"
+    "Adhimoorthy Saravanan",
+    "Bohr-Ran Huang",
+    "Nur Achmad Sulistyo Putro",
+    "Jenq-Shiou Leu",
+    "K. Cinthamani",
+    "Velmurugan Kathiravan",
+    "Nabil Bachroin"
    ],
    "abstract": "",
-   "venue": "APS Open Science",
-   "created": "2026-12-22T17:37:04Z",
-   "published": "2026-12-22",
-   "doi": "10.1103/p9kq-pgpp",
-   "_key": "10.1103/p9kq-pgpp",
+   "venue": "Sensors and Actuators A: Physical",
+   "created": "2026-12-23T23:55:19Z",
+   "published": "2026-12",
+   "doi": "10.1016/j.sna.2026.118997",
+   "_key": "10.1016/j.sna.2026.118997",
    "score": 0
   }
  ]
