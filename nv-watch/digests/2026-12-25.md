@@ -1,11 +1,11 @@
 # NV watch digest 2026-12-25
 
-Generated 2026-12-25T07:43:00+00:00 UTC. Search window 2026-12-20T07:43+00:00 → 2026-12-25T07:43+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-25T09:34:17+00:00 UTC. Search window 2026-12-20T09:34+00:00 → 2026-12-25T09:34+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 1 hits of 277 scanned; arXiv-OAI: ok, 7 hits; arXiv-API: ok, 4 hits; Crossref: ok, 5 hits; OpenAlex: ok, 40 hits; arXiv: ok, 7 hits
+Sources: arXiv-RSS: ok, 1 hits of 277 scanned; arXiv-OAI: ok, 7 hits; arXiv-API: ok, 4 hits; Crossref: ok, 5 hits; OpenAlex: ok, 39 hits; arXiv: ok, 7 hits
 
 arXiv announcement covered by RSS: 2026-12-25. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/51749414888
+Run: https://github.com/meeaco/nv-watch/actions/runs/51763754033
 
 ## arXiv (1 new)
 
@@ -13,4 +13,8 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/51749414888
 - David A. Fehr et al. (5 authors) · arXiv:2612.40019 · cond-mat.mes-hall (cats: cond-mat.mes-hall, quant-ph) · submitted 2026-12-23 · relevance score 6 · found by arXiv-RSS+arXiv-OAI+arXiv-API
 - Abstract: Silicon vacancy color centers in silicon carbide (SiC) are a promising quantum sensing platform due to their long coherence times and room-temperature optically detected magnetic resonance (ODMR) contrast. Recent studies of silicon vacancies in isotopically-purified SiC have reported significantly prolonged coherence times and the emergence of new spectral lines, but the implications for enhanced magnetic field sensitivity remain incompletely explored. In this work, we present room-temperature ODMR measurements and simulations of V$_{\rm 2}$ silicon vacancies in isotopically-pure 4H-SiC which identify and explain the frequencies, intensities, power-dependence, lineshapes, and RF polarization selection rules of a rich spectrum of multi-photon and multi-quantum spin transitions, radio-frequency (RF) drive frequency-independent spectral lines, and anticrossings of spectral lines. We fully characterize these novel features beyond the rotating wave approximation with a Floquet-Schrieffer-Wolff transformation, allowing for the analytical derivation of multi-photon effective Hamiltonians, Rabi frequencies, AC Stark shifts, and RF-drive-modified magnetic and electric field susceptibilities. Finally, we explored the interplay between inhomogeneous noise, RF power, and double quantum (DQ) sensitivity enhancement; measuring $\ge 32$ % DQ sensitivity enhancement at room temperature.
 
-## Journals (0 new)
+## Journals (1 new)
+
+### [Diamond‐Derived Graphite with Flexible Li‐Ion Pathways for Fast‐Charging Lithium‐Ion Batteries](https://doi.org/10.1002/adfm.80447)
+- Jongkwon Park et al. (16 authors) · Advanced Functional Materials · created 2026-12-25 · published 2026-12-24 · via OpenAlex · relevance score 0
+- Abstract: Graphite dominates commercial lithium‐ion battery anodes but struggles to meet fast‐charging and long‐lifetime demands without sacrificing safety or sustainability. Here we upcycle nanodiamond detonation soot—currently discarded as low‐value carbon waste—into a diamond‐derived corrugated graphite (DCG) supporting rapid and high‐density Li + storage. DCG consists of concentric graphitic layers with highly corrugated basal planes forming a 3D‐network of flexible Li + diffusion pathways. Galvanostatic measurements reveal that DCG delivers 186.65 mAh g −1 at 5 C and retains 94.82% of its initial capacity (311.66 mAh g −1) after 700 cycles at 1 C, outperforming previously reported high‐rate graphite. In situ X‐ray diffraction and galvanostatic intermittent titration show that the thin and corrugated lattice accommodates full transition to the stage‐1 LiC 6 phase even under high‐rate conditions, while maintaining Li + diffusion coefficients up to ∼10 −9 cm 2 s −1. Nudged elastic band calculations further show lower Li + diffusion barriers in the corrugated slab than in the flat slab, accompanied by greater local relaxation of the layers. Complementary interfacial analyses demonstrate the formation of a thin and spatially uniform solid‐electrolyte interphase that stabilizes fast cycling. This work establishes DCG as a structurally adaptive graphite architecture that integrates waste upcycling and corrugated lattice design for fast‐charging lithium‐ion batteries.

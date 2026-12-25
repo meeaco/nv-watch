@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-25T07:43:00+00:00",
+ "generated_utc": "2026-12-25T09:34:17+00:00",
  "date": "2026-12-25",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51749414888",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51763754033",
  "arxiv_announcement": "2026-12-25",
  "abstract_backfill": {
   "missing": 0,
@@ -9,8 +9,8 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-20T07:43+00:00",
-  "2026-12-25T07:43+00:00"
+  "2026-12-20T09:34+00:00",
+  "2026-12-25T09:34+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -27,17 +27,17 @@
   "arXiv-API": {
    "ok": true,
    "hits": 4,
-   "secs": 13
+   "secs": 25
   },
   "Crossref": {
    "ok": true,
    "hits": 5,
-   "secs": 86
+   "secs": 45
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 40,
-   "secs": 3
+   "hits": 39,
+   "secs": 2
   },
   "arXiv": {
    "ok": true,
@@ -75,5 +75,37 @@
    "score": 6
   }
  ],
- "journal_new": []
+ "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1002/adfm.80447",
+   "url": "https://doi.org/10.1002/adfm.80447",
+   "title": "Diamond‐Derived Graphite with Flexible Li‐Ion Pathways for Fast‐Charging Lithium‐Ion Batteries",
+   "authors": [
+    "Jongkwon Park",
+    "Yujin Lee",
+    "Bonyoung Ku",
+    "Ji Hun Yeom",
+    "Su‐Hyeong Chae",
+    "Abraham Seo",
+    "Seyeon Kim",
+    "Junha Lim",
+    "Junhyeop Shin",
+    "Jae Hyun Kim",
+    "Seyoung Choi",
+    "Seohyeon Jang",
+    "Jin Woo Bae",
+    "Jongsoon Kim",
+    "Inho Nam",
+    "Soomin Park"
+   ],
+   "abstract": "Graphite dominates commercial lithium‐ion battery anodes but struggles to meet fast‐charging and long‐lifetime demands without sacrificing safety or sustainability. Here we upcycle nanodiamond detonation soot—currently discarded as low‐value carbon waste—into a diamond‐derived corrugated graphite (DCG) supporting rapid and high‐density Li + storage. DCG consists of concentric graphitic layers with highly corrugated basal planes forming a 3D‐network of flexible Li + diffusion pathways. Galvanostatic measurements reveal that DCG delivers 186.65 mAh g −1 at 5 C and retains 94.82% of its initial capacity (311.66 mAh g −1) after 700 cycles at 1 C, outperforming previously reported high‐rate graphite. In situ X‐ray diffraction and galvanostatic intermittent titration show that the thin and corrugated lattice accommodates full transition to the stage‐1 LiC 6 phase even under high‐rate conditions, while maintaining Li + diffusion coefficients up to ∼10 −9 cm 2 s −1. Nudged elastic band calculations further show lower Li + diffusion barriers in the corrugated slab than in the flat slab, accompanied by greater local relaxation of the layers. Complementary interfacial analyses demonstrate the formation of a thin and spatially uniform solid‐electrolyte interphase that stabilizes fast cycling. This work establishes DCG as a structurally adaptive graphite architecture that integrates waste upcycling and corrugated lattice design for fast‐charging lithium‐ion batteries.",
+   "venue": "Advanced Functional Materials",
+   "created": "2026-12-25T00:00:00",
+   "published": "2026-12-24",
+   "doi": "10.1002/adfm.80447",
+   "_key": "10.1002/adfm.80447",
+   "score": 0
+  }
+ ]
 }
