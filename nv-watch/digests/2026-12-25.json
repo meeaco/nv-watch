@@ -1,0 +1,79 @@
+{
+ "generated_utc": "2026-12-25T07:43:00+00:00",
+ "date": "2026-12-25",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51749414888",
+ "arxiv_announcement": "2026-12-25",
+ "abstract_backfill": {
+  "missing": 0,
+  "filled": 0,
+  "errors": []
+ },
+ "search_window_utc": [
+  "2026-12-20T07:43+00:00",
+  "2026-12-25T07:43+00:00"
+ ],
+ "sources": {
+  "arXiv-RSS": {
+   "ok": true,
+   "hits": 1,
+   "secs": 14,
+   "scanned": 277
+  },
+  "arXiv-OAI": {
+   "ok": true,
+   "hits": 7,
+   "secs": 36
+  },
+  "arXiv-API": {
+   "ok": true,
+   "hits": 4,
+   "secs": 13
+  },
+  "Crossref": {
+   "ok": true,
+   "hits": 5,
+   "secs": 86
+  },
+  "OpenAlex": {
+   "ok": true,
+   "hits": 40,
+   "secs": 3
+  },
+  "arXiv": {
+   "ok": true,
+   "hits": 7
+  }
+ },
+ "arxiv_new": [
+  {
+   "source": "arXiv",
+   "id": "2612.40019",
+   "url": "https://arxiv.org/abs/2612.40019",
+   "title": "Room Temperature Multiphoton Optically Detected Magnetic Resonance and Double Quantum Enhanced Sensing with V$_{\\rm 2}$ Silicon Vacancies in Isotopically Purified 4H-SiC",
+   "authors": [
+    "David A. Fehr",
+    "Samuel G. Carter",
+    "Rachael L. Myers-Ward",
+    "Andrew P. Purdy",
+    "Michael E. Flatt\\'e"
+   ],
+   "abstract": "Silicon vacancy color centers in silicon carbide (SiC) are a promising quantum sensing platform due to their long coherence times and room-temperature optically detected magnetic resonance (ODMR) contrast. Recent studies of silicon vacancies in isotopically-purified SiC have reported significantly prolonged coherence times and the emergence of new spectral lines, but the implications for enhanced magnetic field sensitivity remain incompletely explored. In this work, we present room-temperature ODMR measurements and simulations of V$_{\\rm 2}$ silicon vacancies in isotopically-pure 4H-SiC which identify and explain the frequencies, intensities, power-dependence, lineshapes, and RF polarization selection rules of a rich spectrum of multi-photon and multi-quantum spin transitions, radio-frequency (RF) drive frequency-independent spectral lines, and anticrossings of spectral lines. We fully characterize these novel features beyond the rotating wave approximation with a Floquet-Schrieffer-Wolff transformation, allowing for the analytical derivation of multi-photon effective Hamiltonians, Rabi frequencies, AC Stark shifts, and RF-drive-modified magnetic and electric field susceptibilities. Finally, we explored the interplay between inhomogeneous noise, RF power, and double quantum (DQ) sensitivity enhancement; measuring $\\ge 32$ % DQ sensitivity enhancement at room temperature.",
+   "primary_category": "cond-mat.mes-hall",
+   "categories": [
+    "cond-mat.mes-hall",
+    "quant-ph"
+   ],
+   "published": "2026-12-23",
+   "updated": "2026-12-25",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 6
+  }
+ ],
+ "journal_new": []
+}
