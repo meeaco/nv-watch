@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-26T07:20:58+00:00",
+ "generated_utc": "2026-12-26T09:08:23+00:00",
  "date": "2026-12-26",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51914781210",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/51926066690",
  "arxiv_announcement": "2026-12-26",
  "abstract_backfill": {
   "missing": 0,
@@ -9,20 +9,20 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-21T07:20+00:00",
-  "2026-12-26T07:20+00:00"
+  "2026-12-21T09:08+00:00",
+  "2026-12-26T09:08+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
    "hits": 0,
-   "secs": 14,
+   "secs": 13,
    "scanned": 0
   },
   "arXiv-OAI": {
    "ok": true,
    "hits": 6,
-   "secs": 37
+   "secs": 36
   },
   "arXiv-API": {
    "ok": true,
@@ -32,12 +32,12 @@
   "Crossref": {
    "ok": true,
    "hits": 23,
-   "secs": 36
+   "secs": 44
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 39,
-   "secs": 1
+   "hits": 41,
+   "secs": 2
   },
   "arXiv": {
    "ok": true,
@@ -46,6 +46,46 @@
  },
  "arxiv_new": [],
  "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1134/s2635167626603323",
+   "url": "https://doi.org/10.1134/s2635167626603323",
+   "title": "Perfluorinated Sulfonic Acid Membranes Reinforced with Carbon Nanofillers for Hydrogen Energy",
+   "authors": [
+    "O. N. Primachenko",
+    "В. Т. Лебедев",
+    "Elena A. Marinenko",
+    "Svetlana Viktorovna Kononova"
+   ],
+   "abstract": "Strategies and approaches for creating composite membranes by modifying Nafion and Aquivion type copolymers with carbon nanoparticles (fullerenes, fullerenols, nanotubes, graphene, graphene oxide, quantum dots, detonation nanodiamonds, mesoporous carbon) are considered. The dependences of the composite membrane proton conductivity on the structure and amount of the modifier and the preparation conditions are analyzed to achieve improved functional properties (conductivity, strength, mechanical and thermal stability, and fuel cell performance) relative to the original copolymers. It has been shown that carbon particles in nanocomposites help overcome the negative effects in the characteristics of perfluorinated membranes – loss of moisture and proton conductivity at elevated temperatures under fuel cell operating conditions – which is most clearly illustrated by the example of nanocomposites with detonation nanodiamonds.",
+   "venue": "Nanobiotechnology Reports",
+   "created": "2026-12-23T00:00:00",
+   "published": "2026-12-22",
+   "doi": "10.1134/s2635167626603323",
+   "_key": "10.1134/s2635167626603323",
+   "score": 11
+  },
+  {
+   "source": "OpenAlex",
+   "id": "10.1134/s2635167626604080",
+   "url": "https://doi.org/10.1134/s2635167626604080",
+   "title": "Analysis of the Effects of Rifampicin-Conjugated Diamond Nanoparticles on Human Macrophages and M. tuberculosis",
+   "authors": [
+    "Alexander G. Masyutin",
+    "Gennadii A. Badun",
+    "T. Shen",
+    "Ekaterina K. Tarasova",
+    "И. В. Бочарова",
+    "Maria V. Erokhina"
+   ],
+   "abstract": "Diamond nanoparticles are currently being considered as a promising carrier for delivering anti-tuberculosis drugs to the lungs. An experimental complex based on nanodiamonds and rifampicin has been created; the drug loading is approximately 28% by weight (0.39 mg rifampicin per 1 mg nanodiamond). The active substance is released in two stages: a rapid phase during the first 30 minutes and a slow phase for up to 70 h, with desorption slowing in an acidic environment and accelerating at neutral pH values. In vitro results indicate that the complex does not exhibit significant cytotoxicity for macrophages in the studied concentration range, but it disrupts the integrity of the M. tuberculosis cell wall. These data support further testing of the conjugate in an experimental tuberculosis model.",
+   "venue": "Nanobiotechnology Reports",
+   "created": "2026-12-23T00:00:00",
+   "published": "2026-12-22",
+   "doi": "10.1134/s2635167626604080",
+   "_key": "10.1134/s2635167626604080",
+   "score": 6
+  },
   {
    "source": "Crossref",
    "id": "10.83906/eos.2024.01.58295.8-24",
@@ -295,6 +335,30 @@
    "score": 3
   },
   {
+   "source": "OpenAlex",
+   "id": "10.83906/jtf.2027.01.64184.85-26",
+   "url": "https://doi.org/10.83906/jtf.2027.01.64184.85-26",
+   "title": "100-летию кафедры химии и технологии органических соединений азота [-1.5mm] Ленинградского технологического института им. Ленсовета посвящается Влияние кислородного баланса высокоэнергетических веществ на параметры процесса синтеза и выход детонационных наноалмазов",
+   "authors": [
+    "Valery Yu. Dolmatov",
+    "А.А. Меркин",
+    "Е.Д. Эйдельман",
+    "А.Л. Колодяжный",
+    "И.А. Макаров",
+    "А.А. Алымов",
+    "К.В. Лотникова",
+    "А.С. Слобожанинова",
+    "А.С. Дубовицкий"
+   ],
+   "abstract": "The influence of the oxygen balance of high-energy substances on the yield of detonation nanodiamonds and the main characteristics of the decomposition process of high-energy substances in the chemical reaction zone were studied. Within the recommended oxygen balance range, it was found that all determined process characteristics (temperature, pressure, detonation velocity, time, and the length (width) of the chemical reaction zone) exhibit a clearly defined relationship between various parameters and are satisfactorily described mathematically.",
+   "venue": "Soviet physics. Technical physics",
+   "created": "2026-12-26T00:00:00",
+   "published": "2026-12-25",
+   "doi": "10.83906/jtf.2027.01.64184.85-26",
+   "_key": "10.83906/jtf.2027.01.64184.85-26",
+   "score": 3
+  },
+  {
    "source": "Crossref",
    "id": "10.83906/os.2026.10.63937.10579-26",
    "url": "https://doi.org/10.83906/os.2026.10.63937.10579-26",
@@ -362,6 +426,25 @@
    "doi": "10.83906/pjtf.2025.13.60695.20258",
    "_key": "10.83906/pjtf.2025.13.60695.20258",
    "score": 1
+  },
+  {
+   "source": "OpenAlex",
+   "id": "10.1134/s2635167626603529",
+   "url": "https://doi.org/10.1134/s2635167626603529",
+   "title": "Modeling and Experimental Study of the Morphological and Heterostructural State of Graphene–Diamond",
+   "authors": [
+    "Петр Петрович Шарин",
+    "E. P. Sharin",
+    "M. P. Akimova",
+    "A. A. Pavlov"
+   ],
+   "abstract": "The paper presents the results of modeling and experimental studies aimed at identifying the morphology and structural state of a graphene–diamond heterostructure containing graphene/multilayer graphene with hexagonal symmetry and three-dimensional diamond crystallites belonging to the cubic crystal system. Experimental investigations focused on the detection, identification, and verification of the graphene–diamond heterostructure model were carried out using nanodiamond samples produced by mechanical milling of natural diamond microparticles and by detonation synthesis, both before and after thermal annealing. HRTEM and confocal Raman spectroscopy revealed heterostructures composed of bulk diamond crystallites with sp3-bonded carbon, whose boundaries are lined with electrically conductive mono- and multilayer graphene regions characterized by sp2 bonding.",
+   "venue": "Nanobiotechnology Reports",
+   "created": "2026-12-23T00:00:00",
+   "published": "2026-12-22",
+   "doi": "10.1134/s2635167626603529",
+   "_key": "10.1134/s2635167626603529",
+   "score": 0
   },
   {
    "source": "Crossref",

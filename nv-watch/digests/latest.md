@@ -1,15 +1,23 @@
 # NV watch digest 2026-12-26
 
-Generated 2026-12-26T07:20:58+00:00 UTC. Search window 2026-12-21T07:20+00:00 → 2026-12-26T07:20+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-26T09:08:23+00:00 UTC. Search window 2026-12-21T09:08+00:00 → 2026-12-26T09:08+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 0 hits of 0 scanned; arXiv-OAI: ok, 6 hits; arXiv-API: ok, 4 hits; Crossref: ok, 23 hits; OpenAlex: ok, 39 hits; arXiv: ok, 6 hits
+Sources: arXiv-RSS: ok, 0 hits of 0 scanned; arXiv-OAI: ok, 6 hits; arXiv-API: ok, 4 hits; Crossref: ok, 23 hits; OpenAlex: ok, 41 hits; arXiv: ok, 6 hits
 
 arXiv announcement covered by RSS: 2026-12-26. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/51914781210
+Run: https://github.com/meeaco/nv-watch/actions/runs/51926066690
 
 ## arXiv (0 new)
 
-## Journals (18 new)
+## Journals (22 new)
+
+### [Perfluorinated Sulfonic Acid Membranes Reinforced with Carbon Nanofillers for Hydrogen Energy](https://doi.org/10.1134/s2635167626603323)
+- O. N. Primachenko, В. Т. Лебедев, Elena A. Marinenko, Svetlana Viktorovna Kononova · Nanobiotechnology Reports · created 2026-12-23 · published 2026-12-22 · via OpenAlex · relevance score 11
+- Abstract: Strategies and approaches for creating composite membranes by modifying Nafion and Aquivion type copolymers with carbon nanoparticles (fullerenes, fullerenols, nanotubes, graphene, graphene oxide, quantum dots, detonation nanodiamonds, mesoporous carbon) are considered. The dependences of the composite membrane proton conductivity on the structure and amount of the modifier and the preparation conditions are analyzed to achieve improved functional properties (conductivity, strength, mechanical and thermal stability, and fuel cell performance) relative to the original copolymers. It has been shown that carbon particles in nanocomposites help overcome the negative effects in the characteristics of perfluorinated membranes – loss of moisture and proton conductivity at elevated temperatures under fuel cell operating conditions – which is most clearly illustrated by the example of nanocomposites with detonation nanodiamonds.
+
+### [Analysis of the Effects of Rifampicin-Conjugated Diamond Nanoparticles on Human Macrophages and M. tuberculosis](https://doi.org/10.1134/s2635167626604080)
+- Alexander G. Masyutin et al. (6 authors) · Nanobiotechnology Reports · created 2026-12-23 · published 2026-12-22 · via OpenAlex · relevance score 6
+- Abstract: Diamond nanoparticles are currently being considered as a promising carrier for delivering anti-tuberculosis drugs to the lungs. An experimental complex based on nanodiamonds and rifampicin has been created; the drug loading is approximately 28% by weight (0.39 mg rifampicin per 1 mg nanodiamond). The active substance is released in two stages: a rapid phase during the first 30 minutes and a slow phase for up to 70 h, with desorption slowing in an acidic environment and accelerating at neutral pH values. In vitro results indicate that the complex does not exhibit significant cytotoxicity for macrophages in the studied concentration range, but it disrupts the integrity of the M. tuberculosis cell wall. These data support further testing of the conjugate in an experimental tuberculosis model.
 
 ### [Bicolour single photon source based on HPHT nanodiamond](https://doi.org/10.83906/eos.2024.01.58295.8-24)
 - Pasternak D. G. et al. (6 authors) · Оптика и спектроскопия · created 2026-12-25 · published 2024 · via Crossref · relevance score 6
@@ -55,6 +63,10 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/51914781210
 - Ф.Ф. Мурзаханов et al. (6 authors) · Physics of the Solid State · created 2026-12-25 · published 2024 · via Crossref · relevance score 3
 - Abstract: The possibility of creating negatively charged nitrogen-vacancy defects (NV‾) in crystals of hexagonal (6H) silicon carbide by irradiating the latter with high-energy electrons (E = 2 MeV) and subsequent high-temperature annealing at T = 900°C was investigated. Using electron paramagnetic resonance (EPR) it was shown that SiC crystals contain triplet (S = 1) centers of axial symmetry with fine structure parameters D = 1344 MHz, 1318 MHz and 1268 MHz. The corresponding components of the fine structure are split by a spectrally resolved hyperfine interaction with the nuclear spin of nitrogen (14N, I = 1), which is characterized by a hyperfine interaction constant A ≈ 1.23 MHz, which makes it possible to unambiguously identify the presence of NV‾ centers in the samples under study. It is shown that optical excitation by an IR laser λ = 980 nm leads to the creation of an inverse population of the spin sublevels of these triplet centers, which is the basis for their use as quantum sensors, qubits and masers with optical pumping.
 
+### [100-летию кафедры химии и технологии органических соединений азота [-1.5mm] Ленинградского технологического института им. Ленсовета посвящается Влияние кислородного баланса высокоэнергетических веществ на параметры процесса синтеза и выход детонационных наноалмазов](https://doi.org/10.83906/jtf.2027.01.64184.85-26)
+- Valery Yu. Dolmatov et al. (9 authors) · Soviet physics. Technical physics · created 2026-12-26 · published 2026-12-25 · via OpenAlex · relevance score 3
+- Abstract: The influence of the oxygen balance of high-energy substances on the yield of detonation nanodiamonds and the main characteristics of the decomposition process of high-energy substances in the chemical reaction zone were studied. Within the recommended oxygen balance range, it was found that all determined process characteristics (temperature, pressure, detonation velocity, time, and the length (width) of the chemical reaction zone) exhibit a clearly defined relationship between various parameters and are satisfactorily described mathematically.
+
 ### [Влияние радиационно-термической обработки на характеристики NV-центров в алмазе](https://doi.org/10.83906/os.2026.10.63937.10579-26)
 - А.М. Скоморохов et al. (12 authors) · Оптика и спектроскопия · created 2026-12-25 · published 2026 · via Crossref · relevance score 2
 - Abstract: The effect of electron irradiation dose on the characteristics of NV centers was analyzed for a series of diamond samples with approximately the same nitrogen concentration. The studies were conducted using optical methods, including zero-field optically detected magnetic resonance, as well as X-band electron paramagnetic resonance. Spin-spin (T2) and spin-lattice (T1) relaxation times were measured using electron spin echo detection mode. The irradiation dose ranged from 10¹⁷ to 60 · 10¹⁷ e⁻/cm².
@@ -66,6 +78,10 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/51914781210
 ### [Наносенсор слабых магнитных полей на основе крамерсово-вырожденной спиновой системы -=SUP=-14-=/SUP=-NV--=SUP=-13-=/SUP=-C](https://doi.org/10.83906/pjtf.2025.13.60695.20258)
 - А.Т. Салказанов et al. (8 authors) · Письма в журнал технической физики · created 2026-12-25 · published 2025 · via Crossref · relevance score 1
 - Abstract: A nanosensor for weak magnetic fields based on an individual 14NV–13C complex in diamond has been implemented, where the 13C carbon atom is located in the third coordination shell of the 14NV center. Using this sensor, the background magnetic field in the laboratory was measured: the projection onto the quantization axis of the complex Bz was approximately 40 µT, which is close to the Earth's magnetic field strength. Comparative modeling of the optically detected magnetic resonance (ODMR) spectra of the 14NV and 14NV–13C systems under various magnetic and electric fields was performed using their respective spin Hamiltonians. It was shown that employing the 14NV–13C complex mitigates the influence of internal crystal fields on the nanomagnetometer.
+
+### [Modeling and Experimental Study of the Morphological and Heterostructural State of Graphene–Diamond](https://doi.org/10.1134/s2635167626603529)
+- Петр Петрович Шарин, E. P. Sharin, M. P. Akimova, A. A. Pavlov · Nanobiotechnology Reports · created 2026-12-23 · published 2026-12-22 · via OpenAlex · relevance score 0
+- Abstract: The paper presents the results of modeling and experimental studies aimed at identifying the morphology and structural state of a graphene–diamond heterostructure containing graphene/multilayer graphene with hexagonal symmetry and three-dimensional diamond crystallites belonging to the cubic crystal system. Experimental investigations focused on the detection, identification, and verification of the graphene–diamond heterostructure model were carried out using nanodiamond samples produced by mechanical milling of natural diamond microparticles and by detonation synthesis, both before and after thermal annealing. HRTEM and confocal Raman spectroscopy revealed heterostructures composed of bulk diamond crystallites with sp3-bonded carbon, whose boundaries are lined with electrically conductive mono- and multilayer graphene regions characterized by sp2 bonding.
 
 ### [Nuclear Spin Control in the NV-C Complex by Double Resonance](https://doi.org/10.83906/s0044451026060011)
 - A.T. Salkazanov et al. (9 authors) · Журнал экспериментальной и теоретической физики / Journal of Experimental and Theoretical Physics · created 2026-12-25 · published 2026 · via Crossref · relevance score 0
