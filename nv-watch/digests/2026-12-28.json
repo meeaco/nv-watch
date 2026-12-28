@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-28T08:16:04+00:00",
+ "generated_utc": "2026-12-28T10:26:55+00:00",
  "date": "2026-12-28",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52254944913",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52275687122",
  "arxiv_announcement": "2026-12-28",
  "abstract_backfill": {
   "missing": 0,
@@ -9,8 +9,8 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-23T08:16+00:00",
-  "2026-12-28T08:16+00:00"
+  "2026-12-23T10:26+00:00",
+  "2026-12-28T10:26+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -22,7 +22,7 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 3,
-   "secs": 18
+   "secs": 17
   },
   "arXiv-API": {
    "ok": true,
@@ -31,8 +31,8 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 22,
-   "secs": 65
+   "hits": 23,
+   "secs": 47
   },
   "OpenAlex": {
    "ok": true,
@@ -88,6 +88,23 @@
    "doi": "10.66279/wbvd4b70",
    "_key": "10.66279/wbvd4b70",
    "score": 5
+  },
+  {
+   "source": "Crossref",
+   "id": "10.67440/ahj.vi.4948",
+   "url": "https://doi.org/10.67440/ahj.vi.4948",
+   "title": "Noise-Resilient Quantum Metrology for Ultrasensitive Magnetic Field Detection Using Diamond Nitrogen-Vacancy Centers: A Computational Investigation of Sensitivity, Measurement Precision and Parameter Optimization",
+   "authors": [
+    "K. Maddileti",
+    "Yanala Srinivasa Reddy"
+   ],
+   "abstract": "The sensitivity of the magnetic field estimation by diamond nitrogen-vacancy (NV) centers is affected by the resonance linewidth, the optical contrast, the photon collection rate and the common mode frequency drift. This work presents a computational framework to evaluate the precision–robustness trade-off of sparse continuous-wave optically detected magnetic resonance (CW-ODMR) sensing with a given active acquisition time budget. An axial spin-1 Hamiltonian, asymmetric double-Lorentzian fluorescence response and Poisson photon-counting model are combined with classical Fisher information to formulate a finite-grid minimax measurement design. An optimised protocol with 11 frequencies simultaneously solves for the magnetic field and six nuisance parameters describing the calibration. Overall 623,000 simulation runs of estimation are performed for conventional, locally optimised, minimax, reference-corrected and multipoint measurement strategies. The proposed design decreases the worst-case theoretical bound on sensitivity by factor of 26.04% (636.57nT/√Hz) compared to equal-time 11-point sampling (860.67nT/√Hz). It has a mean condition-level root mean square error (RMSE) of 570.94 nT, a maximum observed condition-level RMSE of 672.29 nT, a 94.82% empirical coverage of the nominal 95% intervals and no numerical convergence issues. The mean RMSE of the five-point reference corrected comparator is 524.78 nT with a maximum observed RMSE of 1,084.47 nT. The RMSE decreases to 559.8 nT for the selected dynamic-drift scenario after performing the forward–reverse repeated acquisition. Benchmarking with published data on replications provides a reproduction of 321,201 theoretical sensitivity data, and gives an out-of-sample coefficient of determination of 0.9905 for the empirical resonance broadening. The outcomes demonstrate the computation usefulness of jointly considering the calibration uncertainty and the measurement design, and reveal a precision cost under well calibrated situations. Experimental benchmarking is related to physics of the sensor itself, not to actual implementation of the proposed protocol.",
+   "venue": "Adolescência e Saúde",
+   "created": "2026-12-28T09:50:26Z",
+   "published": "2026-12-19",
+   "doi": "10.67440/ahj.vi.4948",
+   "_key": "10.67440/ahj.vi.4948",
+   "score": 1
   }
  ]
 }
