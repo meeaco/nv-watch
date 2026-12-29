@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-29T08:24:12+00:00",
+ "generated_utc": "2026-12-29T10:06:04+00:00",
  "date": "2026-12-29",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52481159258",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52497356488",
  "arxiv_announcement": "2026-12-29",
  "abstract_backfill": {
   "missing": 0,
@@ -9,35 +9,35 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-24T08:24+00:00",
-  "2026-12-29T08:24+00:00"
+  "2026-12-24T10:06+00:00",
+  "2026-12-29T10:06+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
    "hits": 0,
-   "secs": 14,
+   "secs": 13,
    "scanned": 0
   },
   "arXiv-OAI": {
    "ok": true,
    "hits": 7,
-   "secs": 23
+   "secs": 17
   },
   "arXiv-API": {
    "ok": true,
    "hits": 5,
-   "secs": 17
+   "secs": 11
   },
   "Crossref": {
    "ok": true,
-   "hits": 33,
-   "secs": 86
+   "hits": 34,
+   "secs": 47
   },
   "OpenAlex": {
    "ok": true,
    "hits": 40,
-   "secs": 6
+   "secs": 2
   },
   "arXiv": {
    "ok": true,
@@ -218,6 +218,23 @@
    "published": "2025",
    "doi": "10.83906/tp.2025.03.60849.286-24",
    "_key": "10.83906/tp.2025.03.60849.286-24",
+   "score": 6
+  },
+  {
+   "source": "Crossref",
+   "id": "10.36652/1813-1336-2026-22-11-521-527",
+   "url": "https://doi.org/10.36652/1813-1336-2026-22-11-521-527",
+   "title": "Effect of preheating temperature on mechanical and tribological properties of Al—nanodiamond composites obtained by pulsed pressing",
+   "authors": [
+    "E.E. Rusin",
+    "E.N. Razov"
+   ],
+   "abstract": "This paper presents the results of a study on the structural, mechanical, and tribological properties of compacts produced from fine aluminum powder (average particle size 3...5 μm) with the addition of 1.2 wt.% synthetic nanodiamond powder (10...15 nm). Dynamic compaction was performed using a modified Split Hopkinson Pressure Bar (SHPB) technique at room (20 °C) and preheated (100 °C) temperatures, yielding compacts with a relative density of over 90 %. X-ray micro-analysis (INCA Energy 250 energy-dispersive spectrometer) in linear scanning mode indicated no macroscopic segregation of Al, O, and C elements throughout the sample volume within the studied temperature range. Dynamic compression tests were carried out on a specialized setup using split Hopkinson pressure bars. It was found that increasing the preheating temperature enhances the strength characteristics, microhardness, and wear resistance of the compacts, while simultaneously reducing their ductility. Tribological tests under dry friction conditions (\"rotating disk — stationary sample\" scheme) yielded wear rate dependencies over time. It was experimentally established that the maximum wear resistance is achieved in nanodiamond-containing compacts produced at a preheating temperature of 100 °C.",
+   "venue": "Strengthening Technologies and Coatings",
+   "created": "2026-12-29T08:18:44Z",
+   "published": "2026-11-19",
+   "doi": "10.36652/1813-1336-2026-22-11-521-527",
+   "_key": "10.36652/1813-1336-2026-22-11-521-527",
    "score": 6
   },
   {
