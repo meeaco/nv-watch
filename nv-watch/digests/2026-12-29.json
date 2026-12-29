@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-29T10:06:04+00:00",
+ "generated_utc": "2026-12-29T12:41:18+00:00",
  "date": "2026-12-29",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52497356488",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52522743128",
  "arxiv_announcement": "2026-12-29",
  "abstract_backfill": {
   "missing": 0,
@@ -9,20 +9,20 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-24T10:06+00:00",
-  "2026-12-29T10:06+00:00"
+  "2026-12-24T12:41+00:00",
+  "2026-12-29T12:41+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
-   "hits": 0,
-   "secs": 13,
-   "scanned": 0
+   "hits": 5,
+   "secs": 14,
+   "scanned": 569
   },
   "arXiv-OAI": {
    "ok": true,
    "hits": 7,
-   "secs": 17
+   "secs": 16
   },
   "arXiv-API": {
    "ok": true,
@@ -31,13 +31,13 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 34,
-   "secs": 47
+   "hits": 35,
+   "secs": 45
   },
   "OpenAlex": {
    "ok": true,
    "hits": 40,
-   "secs": 2
+   "secs": 1
   },
   "arXiv": {
    "ok": true,
@@ -218,6 +218,30 @@
    "published": "2025",
    "doi": "10.83906/tp.2025.03.60849.286-24",
    "_key": "10.83906/tp.2025.03.60849.286-24",
+   "score": 6
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/surfaces0004716661",
+   "url": "https://doi.org/10.3390/surfaces0004716661",
+   "title": "A Simple Impregnation/Calcination Synthesis of the Lanthanide-Modified Graphene Oxide and Nanodiamond Composites, Their Structural Characterization and Cytotoxicity",
+   "authors": [
+    "Brian Monroy-Torres",
+    "Lina M. Bolivar-Pineda",
+    "María T. Ramírez-Apan",
+    "Víctor Meza-Laguna",
+    "Edgar Álvarez-Zauco",
+    "Dwight R. Acosta-Najarro",
+    "Lázaro Huerta",
+    "Vladimir A. Basiuk",
+    "Elena V. Basiuk"
+   ],
+   "abstract": "Graphene oxide (GO) and nanodiamond (ND) were impregnated with lanthanum or gadolinium acetate hydrates at different precursor ratios, followed by calcination at 300 °C. The resulting materials were characterized to determine the effects of lanthanide incorporation and thermal processing on their structure, morphology, thermal behavior, and cytotoxicity. Infrared and Raman spectroscopy revealed changes in oxygen-containing functional groups and structural disorder of GO after lanthanide impregnation and calcination. X-Ray photoelectron spectroscopy supported the presence of lanthanide-containing phases and interactions with oxygenated surface sites. Electron microscopy showed that calcination promoted smooth changes in the morphology of GO and the formation of localized lanthanide-containing domains, while nanodiamond retained its characteristic morphology. Thermogravimetry revealed distinct thermal decomposition profiles for GO and ND-based materials, highlighting differences in their behavior after lanthanide impregnation and calcination. In vitro cytotoxicity assays using COS-7 and HaCaT cells revealed distinct biological responses to GO, ND, and their composites. Calcination reduced growth inhibition by GO in COS-7 cells, whereas it increased the inhibitory effect of ND. Neither material showed a significant change in HaCaT cells after calcination. Lanthanide incorporation further modified these responses, with gadolinium-based composite producing a more consistent reduction in growth inhibition across both cell models.",
+   "venue": "Surfaces",
+   "created": "2026-12-29T08:01:36Z",
+   "published": "2026-12-26",
+   "doi": "10.3390/surfaces0004716661",
+   "_key": "10.3390/surfaces0004716661",
    "score": 6
   },
   {
