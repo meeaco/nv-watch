@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-28T13:16:14+00:00",
- "date": "2026-12-28",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52302846502",
- "arxiv_announcement": "2026-12-28",
+ "generated_utc": "2026-12-29T08:24:12+00:00",
+ "date": "2026-12-29",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52481159258",
+ "arxiv_announcement": "2026-12-29",
  "abstract_backfill": {
   "missing": 0,
   "filled": 0,
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-23T13:16+00:00",
-  "2026-12-28T13:16+00:00"
+  "2026-12-24T08:24+00:00",
+  "2026-12-29T08:24+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -21,172 +21,396 @@
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 3,
-   "secs": 18
+   "hits": 7,
+   "secs": 23
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 1,
-   "secs": 16
+   "hits": 5,
+   "secs": 17
   },
   "Crossref": {
    "ok": true,
-   "hits": 27,
-   "secs": 47
+   "hits": 33,
+   "secs": 86
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 38,
-   "secs": 1
+   "hits": 40,
+   "secs": 6
   },
   "arXiv": {
    "ok": true,
-   "hits": 3
+   "hits": 7
   }
  },
- "arxiv_new": [],
+ "arxiv_new": [
+  {
+   "source": "arXiv",
+   "id": "2612.42343",
+   "url": "https://arxiv.org/abs/2612.42343",
+   "title": "Quantum Noise Spectroscopy of Activated Dynamics",
+   "authors": [
+    "Jiajie Cheng",
+    "Zhongyuan Liu",
+    "Chunhao Bao",
+    "Chong Zu",
+    "Shubhayu Chatterjee"
+   ],
+   "abstract": "Thermally activated Arrhenius dynamics of metastable many-body states is ubiquitous in nature. However, a quantitative extraction of the associated activation energy barriers remains a significant challenge. We show that decoherence noise spectroscopy by defect spin-qubits can detect and characterize activated dynamics in a proximate material. Focusing on vortex dynamics in thin-film superconductors with disorder, we develop a theoretical framework to extract the barrier energy scale from the measured decoherence rate. We utilize this framework to extract typical vortex pinning potentials from decoherence data of nitrogen-vacancy (NV) centers near a high-$T_c$ cuprate and a conventional superconductor NbSe$_2$. Our results establish decoherence noise spectroscopy as a powerful probe of thermally activated dynamics and energy barriers in disordered quantum materials.",
+   "primary_category": "cond-mat.supr-con",
+   "categories": [
+    "cond-mat.mes-hall",
+    "cond-mat.str-el",
+    "cond-mat.supr-con"
+   ],
+   "published": "2026-12-25",
+   "updated": "2026-12-29",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 4
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.42453",
+   "url": "https://arxiv.org/abs/2612.42453",
+   "title": "Highly efficient optical structure embedded with a multilayered dielectric filter for noise reduction in NV center diamond",
+   "authors": [
+    "Subhankar Roy",
+    "Jianping Hu",
+    "Ummal Momeen M"
+   ],
+   "abstract": "In this work, we present a diamond-based optical structure integrated with a multilayer dielectric filter designed to suppress excitation light source background noise during fluorescence detection. This architecture is directly applicable to nitrogen-vacancy (NV) center diamond magnetometry, NV-based quantum information processing, and nanoscale thermometry. By integrating the multilayer dielectric filter into a diamond micro-waveguide, we substantially enhance the directional far-field fluorescence emission of the NV center at 637 nm while strongly attenuating 532 nm excitation light directed toward the collection optics. Numerical simulations demonstrate that the structure maintains a stable, directional radiation pattern that is robust against minor emitter displacements. Overall, incorporating this multilayered filter significantly reduces background noise, offering a compact and reliable approach to improve signal-to-noise ratios in diamond based quantum devices.",
+   "primary_category": "physics.optics",
+   "categories": [
+    "physics.optics"
+   ],
+   "published": "2026-12-26",
+   "updated": "2026-12-29",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 4
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.42780",
+   "url": "https://arxiv.org/abs/2612.42780",
+   "title": "From a $π$ jump to a metrologically useful finite-width transition in the lock-in phase of color centers",
+   "authors": [
+    "Ainitze Biteri-Uribarren",
+    "Pablo Acedo",
+    "Oliver T. Whaites",
+    "Jorge Casanova"
+   ],
+   "abstract": "Microwave-free, all-optical schemes of color centers offer a noninvasive and scalable route to quantum sensing, relying on photoluminescence (PL) features that appear at specific magnetic fields under continuous laser pumping. Here, we study the lock-in detection of these features, focusing on the phase of the first harmonic of the PL when color centers are driven by a slow control field. In the idealized limit of instantaneous spin relaxation, this phase jumps abruptly by $π$ when crossing the center of a PL dip. In real color centers, however, relaxation to the steady state takes a finite time, depends on the magnetic field, and proceeds through several decay channels. We show that these generic features turn the $π$ jump into a smooth transition that encodes the magnetic field, making the phase a useful observable for magnetometry that is robust to multiplicative noise. We develop an analytical description of this transition, predicting its center and width and identifying the mechanisms that set them. To support the calculations, we carry out simulations of phase detection near the excited-state level anticrossing of the NV center and find good agreement with the analytical predictions. We estimate a sensitivity of about 10~$μ$T/$\\sqrt{\\text{Hz}}$ for each NV center in an ensemble at a collection efficiency of 10%.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "quant-ph"
+   ],
+   "published": "2026-12-26",
+   "updated": "2026-12-29",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 4
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.42352",
+   "url": "https://arxiv.org/abs/2612.42352",
+   "title": "Excited-State Structural Relaxation of Point Defects from Analytic Particle-Particle Random Phase Approximation Gradients",
+   "authors": [
+    "Chaoqun Zhang",
+    "Sander Cohen-Janes",
+    "Jiachen Li",
+    "Tianyu Zhu"
+   ],
+   "abstract": "Excited-state structural relaxation shapes the optical spectra of solid-state point defects but is difficult to predict for strongly correlated states. Here, we present analytic nuclear gradients of the particle-particle random phase approximation (ppRPA) for $Γ$-point periodic systems with semilocal and hybrid density functional references. A GPU-accelerated active-space implementation enables large-scale geometry optimization of singlet and triplet states, including those with multireference character, without spin contamination. Diradical benchmarks reproduce equation-of-motion coupled-cluster bond lengths with mean absolute errors under 0.02 Å. For the negatively charged nitrogen vacancy (NV$^-$) and the neutral carbon vacancy in 215-atom diamond supercells, ppRPA with a hybrid functional reference reproduces all three experimental zero-phonon line energies within 0.2 eV. For these transitions, semilocal and hybrid references yield consistent relaxation energies. In NV$^-$, ppRPA predicts distinct Jahn-Teller distortions for the $^3E$ and $^1E$ states. This work offers a route to relaxation of multireference defect states beyond single-determinant descriptions.",
+   "primary_category": "physics.chem-ph",
+   "categories": [
+    "physics.chem-ph",
+    "physics.comp-ph"
+   ],
+   "published": "2026-12-25",
+   "updated": "2026-12-29",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 0
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.43495",
+   "url": "https://arxiv.org/abs/2612.43495",
+   "title": "Finite-time bounds on nonadiabatic transitions and stability of geometric resonance in driven two-level systems",
+   "authors": [
+    "S. Zhou"
+   ],
+   "abstract": "We establish finite-time bounds, saturation criteria, and quantitative stability estimates for transitions between instantaneous eigenstates of driven two-level Hamiltonians, while separating results that are geometric consequences from results that provide a new pathwise classification. A projector argument gives an upper bound determined by the length of the path traced by the instantaneous eigenspace. For a constant-magnitude rotating field, we obtain the exact probability and identify the geometric-resonance condition under which the path-length bound is attained. We prove strict nonsaturation away from resonance, derive a nonasymptotic quartic-in-time error bound, and calculate the sharp coefficient of the quadratic geometric-detuning law for a fixed observation interval. We then extend the analysis to regular, nonuniform paths on the Bloch sphere. In a frame constructed from the tangent and normal vectors of the path, exact saturation is equivalent to cancellation of the energy splitting by the signed geodesic rotation rate. For arbitrary time-dependent residual detuning we prove quadratic stability with the sharp uniform constant 1/4 in its integrated absolute magnitude. The second-order response functional is converted into a positive quadratic form, whose strict and degenerate regimes and complete endpoint null space are classified explicitly. Direct numerical integration of the Schrodinger equation for circular and shaped trajectories confirms these results. Amplitude- and slew-limited corollaries translate the integrated bound into hardware-level waveform specifications. A rotating-frame NV-center mapping and a bound-selection benchmark connect the theory to measurable calibration data. The theory gives analytic design rules for coherent population transfer, detuning calibration, and control-error assessment in effective two-level systems.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "math-ph",
+    "math.MP",
+    "quant-ph"
+   ],
+   "published": "2026-12-27",
+   "updated": "2026-12-29",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 0
+  }
+ ],
  "journal_new": [
   {
-   "source": "Crossref",
-   "id": "10.1063/5.0363010",
-   "url": "https://doi.org/10.1063/5.0363010",
-   "title": "Host-divacancy interplay in 4H-SiC: PL1 ensemble for robust room-temperature quantum magnetometry",
+   "source": "OpenAlex",
+   "id": "10.35830/cn.n98.2026-915",
+   "url": "https://doi.org/10.35830/cn.n98.2026-915",
+   "title": "Nanopartículas: generalidades, clasificación, métodos de obtención y aplicaciones",
    "authors": [
-    "Hui Qi",
-    "Yu Chen",
-    "Xinyue Zhang",
-    "Feifei Zhou",
-    "Ke Jing",
-    "Hangyu Liu",
-    "Bo Hong",
-    "Ying Dong",
-    "Xinqing Wang",
-    "Jiajun Li",
-    "Hongwei Chen"
+    "Adrián Alcántara Cobos",
+    "M. Martínez López",
+    "A. López Téllez",
+    "G. Martínez Barrera",
+    "S. Y. Pinedo Hernández"
    ],
-   "abstract": "Considering the impact of the host conditions on the performance of color centers, the host-divacancy interplay is essential for optimizing 4H-SiC based quantum sensing platforms. Here, this interplay has been experimentally elucidated by engineering PL1 ensembles via thermal annealing. Kinetic analysis reveals a preferential formation of PL1 ensembles during fabrication, which shows robust and exclusive room-temperature sensing performance. The annealing parameters affected both the PL1 concentration and the host conditions. The PL1 coherent properties are modulated by the local host conditions, in which the optically detected magnetic resonance (ODMR) linewidth is broadened by in-plane strain and the ODMR contrast is governed by the PL1-to-background fluorescence ratio. This effect is externally manifested as fluctuations of magnetic sensing sensitivity, which is particularly pronounced at low PL1 concentrations. This work establishes a comprehensive structure-property framework that provides practical guidelines for the 4H-SiC based quantum applications.",
-   "venue": "Applied Physics Letters",
-   "created": "2026-12-28T06:59:35Z",
-   "published": "2026-12-28",
-   "doi": "10.1063/5.0363010",
-   "_key": "10.1063/5.0363010",
-   "score": 7
+   "abstract": "Nanoparticles (structures ranging from 1 to 100 nm) have revolutionized materials science and various technologies because they exhibit quantum confinement effects and optoelectronic, optical, thermal, and catalytic properties that differ from those of their macroscopic counterparts. This review comprehensively analyzes the dimensional classification (0D to 3D), preparation methods (chemical, physical, and green synthesis), and the main applications and toxicity mechanisms of metallic nanoparticles (Ag, Au, Cu, Fe), metal oxide nanoparticles (ZnO, CuO), carbon nanoparticles (carbon black, graphene, fullerenes, nanotubes, nanoscrolls, quantum dots, and nanodiamonds), and polymeric nanoparticles (nanospheres and nanocapsules ranging from 10 to 1000 nm). Among the synthesis methods, chemical reduction and milling stand out for their efficiency, whereas green synthesis using plant extracts has emerged as a sustainable alternative that may help reduce the toxicity of metallic nanoparticles such as Au and Cu. In the field of semiconductors, ZnO and CuO show potential applications in optoelectronic devices and photocatalysis. Likewise, polymeric and metal oxide nanoparticles have prominent applications in medicine, including controlled drug delivery, cancer therapies, and imaging. However, the review demonstrates that cellular interactions with nanoparticles can induce the production of reactive oxygen species (ROS), oxidative stress, genotoxic damage, mitochondrial dysfunction, and systemic toxicity, with these effects being strongly influenced by dose, size, morphology, and surface charge. It is concluded that there is a need to implement a “safety-by-design” approach to balance the technological potential and environmental biosafety of these nanomaterials.",
+   "venue": "Ciencia Nicolaita",
+   "created": "2026-12-29T00:00:00",
+   "published": "2026-12-15",
+   "doi": "10.35830/cn.n98.2026-915",
+   "_key": "10.35830/cn.n98.2026-915",
+   "score": 9
   },
   {
    "source": "Crossref",
-   "id": "10.1088/1742-6596/3362/1/012001",
-   "url": "https://doi.org/10.1088/1742-6596/3362/1/012001",
-   "title": "Vertical Thermal Characterization of GaN HEMT Using NV Quantum Probe",
+   "id": "10.83906/tp.2025.03.60849.286-24",
+   "url": "https://doi.org/10.83906/tp.2025.03.60849.286-24",
+   "title": "Study of stability of heavily boron doped nanodiamond dispersions",
    "authors": [
-    "Jiong Tang",
-    "Quan Huang",
-    "Yiqiang Chen",
-    "Jian Qiu",
-    "Weiheng Shao",
-    "Hongyue Wang"
+    "Kondrina K. M.",
+    "Urodkova E. K.",
+    "Senchikhin I. N.",
+    "Lyapin S. G.",
+    "Grigoriev Y. V.",
+    "Ekimov E. A."
    ],
-   "abstract": "Abstract Accurate thermal characterization is critical for evaluating the performance and reliability of GaN high-electron-mobility transistor (HEMT). In this work, vertical thermal profiling of a GaN HEMT is demonstrated using a scanning nitrogen-vacancy microscope (SNVM). Temperature is extracted from optically detected magnetic resonance (ODMR) spectra of nitrogen-vacancy (NV) centres in diamond. By controlling the probe-to-device distance, temperature measurements are performed at different heights above the device surface. The measured temperature increases from 102.4 °C to 129.1 °C as the distance decreases from 60 μm to 1 μm, revealing a pronounced vertical temperature gradient. The results demonstrate the feasibility of scanning NV thermometry for vertical thermal characterization of GaN HEMT and provide a potential approach for three-dimensional thermal mapping of semiconductor devices.",
-   "venue": "Journal of Physics: Conference Series",
-   "created": "2026-12-28T10:55:49Z",
-   "published": "2026-12-1",
-   "doi": "10.1088/1742-6596/3362/1/012001",
-   "_key": "10.1088/1742-6596/3362/1/012001",
+   "abstract": "Comparative study of water dispersions of boron-doped and detonation nanodiamonds uniformly purified from non-diamond phases in acids reveals high resistance of boron-doped particles to agglomeration and precipitation and its absence in case of detonation nanodiamonds. Boron doped nanodiamonds were obtained by pyrolysis of 9-borabicyclo[3.3.1]nonane dimer C 16 H 30 B 2 at pressure 8-9 GPa and temperature 1250 o C-1300 o C. The concentration of boron in the synthesized nanodiamonds was estimated using Raman spectroscopy to be at a level of 10 21 cm -3 which corresponds to a heavily doped state. FTIR absorption analysis exposes additional lines in doped diamond spectra characteristic to B-O-groups. The presence of boron on the nanoparticle surface is thought to be responsible for the high stability of the suspension after the acid purification process without the need for additional functionalization. Improved stability of boron-doped nanodiamond in aqueous solutions with a pH of 2.5-82.5 8 can be a crucial factor for its effective application in electrochemical and biomedical technologies, for seeding of crystallization centers to obtain conducting CVD diamond films without disturbing electrical contact with substrate, and for inkjet printing of patterned boron-doped diamond electrodes. Keywords: Detonation nanodiamond, High pressures, Oxygen, FTIR, DLS, Electrokinetic potential.",
+   "venue": "Журнал технической физики",
+   "created": "2026-12-28T12:57:53Z",
+   "published": "2025",
+   "doi": "10.83906/tp.2025.03.60849.286-24",
+   "_key": "10.83906/tp.2025.03.60849.286-24",
    "score": 6
   },
   {
-   "source": "OpenAlex",
-   "id": "10.66279/wbvd4b70",
-   "url": "https://doi.org/10.66279/wbvd4b70",
-   "title": "Validating Synthetic Data for Quantum Biosensing Using Evidence From Adjacent Modalities",
+   "source": "Crossref",
+   "id": "10.1021/acsaom.6c00600",
+   "url": "https://doi.org/10.1021/acsaom.6c00600",
+   "title": "Al2⁢O3 Interface Engineering by Atomic Layer Deposition Enhances Photoluminescence and Heat Dissipation in NV Nanodiamonds",
    "authors": [
-    "K Talpara Pratik",
-    "Ranjit Khanal"
+    "Yifan Song",
+    "Derrick Lin",
+    "Ehsan Shamsi",
+    "Leah Webb",
+    "Rifat Shahriar",
+    "Sina Ilkhani",
+    "Ruoxi Li",
+    "Yueyun Chen",
+    "Matthew Mecklenburg",
+    "Stephen B. Cronin",
+    "Susumu Takahashi"
    ],
-   "abstract": "Quantum biosensors, such as nitrogen-vacancy (NV) centers in diamond and optically pumped magnetometers (OPMs), could transform noninvasive diagnostics, but labeled clinical data are limited. This narrative review and perspective examines synthetic data generation and physics-informed learning as responses to this problem, organized into four strategies: physics-driven simulation, adversarial time-series synthesis, image-to-image translation, and diffusion-based generation. Among illustrative primary studies, direct evidence on quantum sensor data concerns only nongenerative physics-informed or simulation-trained networks. A low-sensitivity search did not find direct generative studies and cannot establish their absence. Nearly all quantitative evidence comes from electroencephalography (EEG), electrocardiography (ECG), and imaging. One EEG workshop study tested substitution of training data, not augmentation of a real-only baseline: synthetic seizures used in place of real seizures from other patients raised the geometric mean of sensitivity and specificity from 74.6% to 75.8% in 29 patients. The gain fell to 0.7 points in a recomputation that included an excluded patient. ECG denoising by diffusion is a related task that does not establish the value of synthetic data. A validation framework with four gates covering physics, fidelity, privacy, and utility is proposed; it has not been demonstrated on any dataset and cannot certify release for very small cohorts. Subject-level studies on real OPM and NV recordings are required before clinical translation.",
-   "venue": "Engineering Systems and Intelligent Technologies (ESIT)",
-   "created": "2026-12-28T00:00:00",
-   "published": "2026-12-27",
-   "doi": "10.66279/wbvd4b70",
-   "_key": "10.66279/wbvd4b70",
+   "abstract": "Abstract Nitrogen-vacancy (NV) centers in nanodiamonds are promising quantum probes, but limited fluorescence brightness and laser-induced heating can constrain their sensing performance. Here, we investigate conformal Al2O3 coatings deposited on NV-containing nanodiamonds by atomic layer deposition. The coated nanodiamonds exhibit up to a fivefold enhancement in photoluminescence intensity and substantially reduced laser-induced shifts of the optically detected magnetic resonance. Spectral decomposition reveals a pronounced redistribution of the emission toward NV0, whereas time-resolved measurements show no systematic change in the excited-state lifetimes of either charge state. Raman spectroscopy and electron paramagnetic resonance further indicate modification of the near-surface carbon and paramagnetic-defect environments. Electromagnetic simulations predict an excitation enhancement below 30%, showing that optical-field modulation alone cannot account for the observed photoluminescence increase. Importantly, the longitudinal spin-relaxation and spin-coherence times remain unchanged within experimental uncertainty. These findings demonstrate that atomic-layer-deposited dielectric coatings can enhance the optical and thermal stability of nanodiamond quantum emitters without compromising their spin properties.",
+   "venue": "ACS Applied Optical Materials",
+   "created": "2026-12-28T13:29:06Z",
+   "published": "2026-12-28",
+   "doi": "10.1021/acsaom.6c00600",
+   "_key": "10.1021/acsaom.6c00600",
    "score": 5
   },
   {
    "source": "Crossref",
-   "id": "10.83906/eos.2023.12.58177.5776-23",
-   "url": "https://doi.org/10.83906/eos.2023.12.58177.5776-23",
-   "title": "Fluorescent diamond microcrystals with NV-=SUP=---=/SUP=- centers for applications in photonics and sensors: identification and photophysical signatures",
+   "id": "10.83906/tp.2025.03.60853.297-24",
+   "url": "https://doi.org/10.83906/tp.2025.03.60853.297-24",
+   "title": "Electroluminescence of diamond NV-centers at temperatures 450 -=SUP=-o-=/SUP=-C-680-=SUP=- o-=/SUP=-C",
    "authors": [
-    "Osipov V. Yu.",
-    "Shakhov F. M.",
-    "Bogdanov K. V.",
-    "Takai K.",
-    "Baranov A. V."
+    "S.G. Buga",
+    "N.V. Kornilov",
+    "M.S. Kuznetsov",
+    "N.V. Luparev",
+    "D.D. Prikhodko",
+    "S.A. Tarelkin",
+    "T.E. Drozdova",
+    "S.I. Zholudev",
+    "S.A. Nosukhin",
+    "V.D. Blank"
    ],
-   "abstract": "Synthetic microcrystalline Ib HPHT diamonds synthesized using a nickel-containing catalyst and containing fluorescent negatively charged nitrogen-vacancy (NV - ) centers, specially introduced by irradiation with high-energy electrons, were studied. A set of identification signatures corresponding to diamond microcrystals with high optical brightness and a concentration of NV - centers of about 4.5 ppm is shown. Electron paramagnetic resonance signals for nitrogen impurity atoms in the neutral state and nickel in the -1 charge state depend on temperature according to Curie's law, while the signal g=4.295 (W15), associated with Δ m s =2 transitions in the NV - center, demonstrates a different type temperature behavior. Illumination of microcrystals with light in the spectral range of 1.38-2.95 eV at T=100 K entails optical spin polarization for the m s =0 level of the ground unexcited state of 3 A 2 NV - centers. Synthesized diamond microcrystals can be used in photonics devices. Keywords: Diamond microcrystals, nitrogen-vacancy centers, paramagnetic centers, luminescence, electron paramagnetic resonance.",
-   "venue": "Оптика и спектроскопия",
-   "created": "2026-12-28T12:18:59Z",
-   "published": "2023",
-   "doi": "10.83906/eos.2023.12.58177.5776-23",
-   "_key": "10.83906/eos.2023.12.58177.5776-23",
+   "abstract": "Electroluminescence spectra of a diamond light-emitting p-i-n-diode based on a nitrogen-doped synthetic single crystal of diamond (n-type of conductance), grown by high pressure and temperature growth method, and thin, grown by method of homoepitaxial growth from a gas phase, i-layer of diamond with nitrogen concentration 10 14 -10 15 cm -3 with nitrogen-vacancy and silicon-vacancy optically active centers, and a layer heavily doped with boron (p-type of conductance), were studied. To increase the concentration of luminescence centers, the diode was irradiated with an electron beam with energy of 3 MeV at dose 5·10 17 cm -2 with subsequent annealing at T=800 o C in vacuum for 2 h. Electroluminescence spectra were measured at temperatures in the range of 450 o C--680 o C both before and after irradiation with electrons. Before irradiation with electrons, the maximum of the electroluminescence band was observed in the area of wavelengths 610-680 nm, depending on temperature, voltage and current of diode, and after irradiation with electrons and annealing --- at wavelength of 680 nm at T=575 o C-600 o C. Maximum integral brightness of emission of nitrogen-vacancy centers ~10 12 photon/s was observed at T=575 o C after irradiation with electrons and annealing. Keywords: nitrogen-doped diamond, NV-centers, diamond p-i-n-diode, electroluminescence, high temperatures.",
+   "venue": "Журнал технической физики",
+   "created": "2026-12-28T12:57:53Z",
+   "published": "2025",
+   "doi": "10.83906/tp.2025.03.60853.297-24",
+   "_key": "10.83906/tp.2025.03.60853.297-24",
    "score": 3
   },
   {
    "source": "Crossref",
-   "id": "10.67440/ahj.vi.4948",
-   "url": "https://doi.org/10.67440/ahj.vi.4948",
-   "title": "Noise-Resilient Quantum Metrology for Ultrasensitive Magnetic Field Detection Using Diamond Nitrogen-Vacancy Centers: A Computational Investigation of Sensitivity, Measurement Precision and Parameter Optimization",
+   "id": "10.83906/tp.2025.03.60851.366-24",
+   "url": "https://doi.org/10.83906/tp.2025.03.60851.366-24",
+   "title": "Spectroscopy of diamond plates modified by electron beams",
    "authors": [
-    "K. Maddileti",
-    "Yanala Srinivasa Reddy"
+    "Kostin A. A.",
+    "Podoilov I.O.",
+    "Kharlamova A.A.",
+    "Ladvishchenko A.A.",
+    "M. K. Eseev",
+    "Makarov D. N.",
+    "Makarova K.A."
    ],
-   "abstract": "The sensitivity of the magnetic field estimation by diamond nitrogen-vacancy (NV) centers is affected by the resonance linewidth, the optical contrast, the photon collection rate and the common mode frequency drift. This work presents a computational framework to evaluate the precision–robustness trade-off of sparse continuous-wave optically detected magnetic resonance (CW-ODMR) sensing with a given active acquisition time budget. An axial spin-1 Hamiltonian, asymmetric double-Lorentzian fluorescence response and Poisson photon-counting model are combined with classical Fisher information to formulate a finite-grid minimax measurement design. An optimised protocol with 11 frequencies simultaneously solves for the magnetic field and six nuisance parameters describing the calibration. Overall 623,000 simulation runs of estimation are performed for conventional, locally optimised, minimax, reference-corrected and multipoint measurement strategies. The proposed design decreases the worst-case theoretical bound on sensitivity by factor of 26.04% (636.57nT/√Hz) compared to equal-time 11-point sampling (860.67nT/√Hz). It has a mean condition-level root mean square error (RMSE) of 570.94 nT, a maximum observed condition-level RMSE of 672.29 nT, a 94.82% empirical coverage of the nominal 95% intervals and no numerical convergence issues. The mean RMSE of the five-point reference corrected comparator is 524.78 nT with a maximum observed RMSE of 1,084.47 nT. The RMSE decreases to 559.8 nT for the selected dynamic-drift scenario after performing the forward–reverse repeated acquisition. Benchmarking with published data on replications provides a reproduction of 321,201 theoretical sensitivity data, and gives an out-of-sample coefficient of determination of 0.9905 for the empirical resonance broadening. The outcomes demonstrate the computation usefulness of jointly considering the calibration uncertainty and the measurement design, and reveal a precision cost under well calibrated situations. Experimental benchmarking is related to physics of the sensor itself, not to actual implementation of the proposed protocol.",
-   "venue": "Adolescência e Saúde",
-   "created": "2026-12-28T09:50:26Z",
-   "published": "2026-12-19",
-   "doi": "10.67440/ahj.vi.4948",
-   "_key": "10.67440/ahj.vi.4948",
+   "abstract": "Five monocrystalline type Ib plates with nitrogen nitrogen from 9 to 106 ppm, were irradiated with a dose of 10 18 e/cm 2 electrons with an energy of 3 MeV and were annealed in vacuum at a temperature of 1200 o C during 24 hours. The dependence of the resonance signal magnitude on changes in the concentration of substitutive nitrogen as a result of electron irradiation and subsequent annealing was found by infrared spectroscopy and optically detectable magnetic resonance. Keywords: diamond, defects, nitrogen vacancies, optically detectable magnetic resonance, infrared spectroscopy.",
+   "venue": "Журнал технической физики",
+   "created": "2026-12-28T12:57:53Z",
+   "published": "2025",
+   "doi": "10.83906/tp.2025.03.60851.366-24",
+   "_key": "10.83906/tp.2025.03.60851.366-24",
+   "score": 3
+  },
+  {
+   "source": "Crossref",
+   "id": "10.83906/tpl.2026.04.63198.20522",
+   "url": "https://doi.org/10.83906/tpl.2026.04.63198.20522",
+   "title": "The influence of methane concentration during chemical vapor deposition of diamond on the formation of needle-like crystallites with nitrogen vacancy centers",
+   "authors": [
+    "Kuvatov M. M.",
+    "Ismagilov R. R.",
+    "Loginov A. B.",
+    "Kleshch V. I.",
+    "Obraztsova E. D.",
+    "Chulkov A. N."
+   ],
+   "abstract": "A comparative study of the photoluminescent and cathodoluminescent characteristics of color centers in diamond needle-like crystallites was conducted. The diamond needles were extracted from polycrystalline films deposited from a direct current discharge-activated gas mixture of methane and hydrogen. During the growth of the diamond films, the methane concentration in the gas mixture was varied from 0.5 % to 3.5 %. The study revealed a significant influence of the methane concentration on the concentration and charge state of nitrogen-vacancy (NV) centers formed within the diamond needles. It was found that while the total concentration of NV centers decreases with increasing methane content, the relative fractions of the negatively charged (NV - ) and neutral (NV 0 ) centers exhibit a non-monotonic dependence. A local maximum in the concentration of NV - centers and the minimum for NV 0 centers were observed at a methane concentration of 1.5 %. The results obtained can be used to optimize the luminescent characteristics of diamond needles for practical use in quantum optical devices. Keywords: diamond needles, microscopy, luminescence, NV centers, chemical vapor deposition.",
+   "venue": "Письма в журнал технической физики",
+   "created": "2026-12-28T13:02:42Z",
+   "published": "2026",
+   "doi": "10.83906/tpl.2026.04.63198.20522",
+   "_key": "10.83906/tpl.2026.04.63198.20522",
+   "score": 3
+  },
+  {
+   "source": "Crossref",
+   "id": "10.83906/tpl.2024.03.58003.19778",
+   "url": "https://doi.org/10.83906/tpl.2024.03.58003.19778",
+   "title": "High temperature light emitting diamond pin diode based on nitrogen-vacancy luminescence centers",
+   "authors": [
+    "Buga S.G",
+    "Kornilov N. V.",
+    "Kuznetsov M. S.",
+    "Luparev N. V.",
+    "Prikhodko D. D.",
+    "Tarelkin S. A.",
+    "Drozdova T. E.",
+    "Blank V. D."
+   ],
+   "abstract": "A diamond light-emitting p-i-n-diode has been fabricated from a nitrogen-doped synthetic single crystal diamond (n-type conductivity) grown at high pressure and temperature, and thin layers grown by homoepitaxial growth from the gas phase: i-layer of low-doped diamond with nitrogen-vacancy optically active centers and a highly boron-doped layer (p-type conductivity). Volt-ampere characteristics and electroluminescence spectra were studied for the first time at temperatures in the range 300-680 o C. The emission spectrum at T=450 o C has a maximum in the region of 590-610 nm and is similar to the electroluminescence spectra of nitrogen-vacancy centers previously observed at room temperature in diamond p-i-n-diodes with n-layers doped with phosphorus. The intensity of the emission increases in proportion to the electrical power of the diode current. Keywords: nitrogen-doped diamond, diamond pin diode, volt-ampere characteristics, electroluminescence, high temperatures.",
+   "venue": "Письма в журнал технической физики",
+   "created": "2026-12-28T13:29:28Z",
+   "published": "2024",
+   "doi": "10.83906/tpl.2024.03.58003.19778",
+   "_key": "10.83906/tpl.2024.03.58003.19778",
+   "score": 3
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1111/jocd.71402",
+   "url": "https://doi.org/10.1111/jocd.71402",
+   "title": "From 5‐Fluorouracil to Ablative Laser: Cutaneous Recovery With a Multicomponent Nanodiamond Zinc Oxide Formulation: A Case Series",
+   "authors": [
+    "Claudia Teng",
+    "Angela Bowers",
+    "Stephen Tyring",
+    "Michael H. Gold",
+    "Jenny Burnley Seestadt",
+    "Ashley Cormier",
+    "Patricia Heredia",
+    "Areeba Romero",
+    "Harrison Peyrovi",
+    "Xuefei Bai",
+    "Xinge Diana Zhang"
+   ],
+   "abstract": "ABSTRACT Introduction Dermatologic treatments can produce skin injury through very different mechanisms, yet recovery depends on shared processes including inflammation control, reepithelialization, barrier restoration, and extracellular matrix (ECM) remodeling. A topical treatment that supports these common repair processes may have value across multiple dermatologic procedures. Extracellular Matrix Restore (ECM Restore) is a topical formulation containing nanodiamond zinc oxide (ND‐ZnO), recombinant collagen III, growth factors, peptides, and barrier‐supporting ingredients. Case Presentation We describe five cases involving different forms of cutaneous injury, including topical 5‐fluorouracil (5‐FU) treatment, acute trauma, microneedling, radiofrequency microneedling, and intensive ablative laser resurfacing. In the post‐5‐FU case, ECM Restore and a commercial moisturizer were applied to opposite sides of the face following the same treatment episode. On Days 2 and 4, erythema and surface disruption appeared less pronounced on the side treated with ECM Restore than on the moisturizer‐treated side. In the remaining cases, use of ECM Restore was associated with rapid reduction in visible inflammation and progressive restoration of the skin surface following mechanical and energy‐based injuries. The formulation was well tolerated across the cases. Conclusion Similar recovery patterns were observed with ECM Restore across chemical, mechanical, and thermal skin injuries. These observations suggest that a single topical formulation may have potential as an adjunct to recovery across different dermatologic treatments. This approach may be particularly relevant for procedures that rely on controlled injury, where the healing response is part of the treatment mechanism and better‐directed healing may contribute to the final outcome as well as the recovery experience.",
+   "venue": "Journal of Cosmetic Dermatology",
+   "created": "2026-12-29T02:04:08Z",
+   "published": "2026-12-28",
+   "doi": "10.1111/jocd.71402",
+   "_key": "10.1111/jocd.71402",
+   "score": 3
+  },
+  {
+   "source": "Crossref",
+   "id": "10.83906/tpl.2025.07.61420.20258",
+   "url": "https://doi.org/10.83906/tpl.2025.07.61420.20258",
+   "title": "Nanosensor for Weak Magnetic Fields Based on a Kramers-Degenerate Spin System -=SUP=-14-=/SUP=-NV--=SUP=-13-=/SUP=-C",
+   "authors": [
+    "Salkazanov A. T.",
+    "Gusev A. S.",
+    "Kaloshin M. M.",
+    "Kosogorova T. A.",
+    "Kukin N. S.",
+    "Nizovtsev A. P.",
+    "Kilin S. Ya.",
+    "Kargin N. I."
+   ],
+   "abstract": "A nanosensor for weak magnetic fields based on an individual 14 NV- 13 C complex in diamond has been implemented, where the 13 C carbon atom is located in the third coordination shell of the 14 NV-center. Using this sensor, the background magnetic field in the laboratory was measured: the projection onto the quantization axis of the complex B z was approximately 40 μT, which is close to the Earth&amp;#039;s magnetic field strength. Comparative modeling of the optically detected magnetic resonance (ODMR) spectra of the 14 NV and 14 NV- 13 C systems under various magnetic and electric fields was performed using their respective spin Hamiltonians. It was shown that employing the 14 NV- 13 C complex mitigates the influence of internal crystal fields on the nanomagnetometer. Keywords: Nitrogen--vacancy center, 13 C nuclear spin, magnetometry, Kramers degeneracy.",
+   "venue": "Письма в журнал технической физики",
+   "created": "2026-12-28T13:14:41Z",
+   "published": "2025",
+   "doi": "10.83906/tpl.2025.07.61420.20258",
+   "_key": "10.83906/tpl.2025.07.61420.20258",
    "score": 1
   },
   {
    "source": "Crossref",
-   "id": "10.1088/1742-6596/3362/1/012006",
-   "url": "https://doi.org/10.1088/1742-6596/3362/1/012006",
-   "title": "Metasurface-Enabled Far-Field Microwave Magnetic Field Metrology with NV Centers",
+   "id": "10.83906/tpl.2025.05.61055.20202",
+   "url": "https://doi.org/10.83906/tpl.2025.05.61055.20202",
+   "title": "Study of photo- and electroluminescence of nitrogen-related color centers in a diamond p-i-n diode",
    "authors": [
-    "Yinjun Wang",
-    "Wentao Lu",
-    "Na Li",
-    "Jinxu Wang",
-    "Yang Wang",
-    "Tieying Feng",
-    "Haoran Wang",
-    "Xiaoyu Xing",
-    "Chenlu Bu",
-    "Guanxiang Du"
+    "Lobaev M. A.",
+    "Radishev D. B.",
+    "Vikharev A. L.",
+    "Gorbachev A. M.",
+    "Bogdanov S. A.",
+    "Isaev V. A.",
+    "Kukushkin S. A.",
+    "Kraev S. A.",
+    "Okhapkin A. I.",
+    "Arkhipova E. A.",
+    "Demidov E. V.",
+    "Drozdov M. N."
    ],
-   "abstract": "Abstract Far-field microwave magnetic-field metrology using nitrogen-vacancy (NV) centers requires both a stable high-field bias and a uniform microwave driving field. However, the metallic bias magnet required for Ku-band NV operation can introduce parasitic reflections and distort the local microwave H-field distribution. Here, we design an ultra-thin metasurface absorber with a total thickness of 0.57 mm to suppress magnet-induced microwave scattering. The tri-layer absorber achieves near-unity absorption exceeding 98% over 15.90–17.10 GHz through impedance matching and magnetic-resonance-assisted dissipation. Free-space S-parameter measurements validate the absorption response, and full-wave simulations indicate that metasurface coverage reduces magnet-induced H-field perturbation and improves field homogeneity near the intended NV sensing plane. This work provides a compact passive strategy for improving far-field microwave magnetic-field measurement environments in integrated NV-center sensing systems.",
-   "venue": "Journal of Physics: Conference Series",
-   "created": "2026-12-28T10:59:26Z",
-   "published": "2026-12-1",
-   "doi": "10.1088/1742-6596/3362/1/012006",
-   "_key": "10.1088/1742-6596/3362/1/012006",
-   "score": 0
-  },
-  {
-   "source": "Crossref",
-   "id": "10.83906/eos.2024.06.59531.6136-24",
-   "url": "https://doi.org/10.83906/eos.2024.06.59531.6136-24",
-   "title": "Way to increase the used part of radiation of color centers in diamond",
-   "authors": [
-    "Kukushkin V. A.",
-    "Kukushkin Yu. V."
-   ],
-   "abstract": "A way to increase the extracted and collected part of the radiation of color centers in diamond is suggested. It is based on the concentration of this radiation in modes, formed in a plane waveguide consisting of the upper surface of a diamond sample (from which they are reflected due to the total internal reflection effect) and a periodic sequence of low and highly boron doped layers with slightly different refraction indices (from which they are reflected due to the Bragg effect) lying below. The radiation contained in these modes are partly extracted through the upper surface of a diamond sample by means of the frustrated total internal reflection method. For a particular example of NV-centers by numerical modelling it is shown that the suggested way allows to increase the part of their radiation extracted from diamond by more than 2 times. In the same time it does not lead to the deterioration of the NV-center parameters important for applications and remains efficient for any coordinates of these centers in the diamond sample plane and for their high concentrations. Keywords: Bragg effect, diamond, NV-center.",
-   "venue": "Оптика и спектроскопия",
-   "created": "2026-12-28T12:14:46Z",
-   "published": "2024",
-   "doi": "10.83906/eos.2024.06.59531.6136-24",
-   "_key": "10.83906/eos.2024.06.59531.6136-24",
+   "abstract": "The luminescence line with a wavelength of 533 nm associated with nitrogen in diamond has been examined for the first time with combined photoexcitation and electrical excitation in a diamond-based p-i-n diode. The variation of intensity of this line was compared with the change in intensities of zero-phonon lines of a nitrogen-vacancy color center in neutral and negative charge states under varying levels of current through the diode and power of the excitation laser. Keywords: CVD diamond, p-i-n diode, color centers, electroluminescence.",
+   "venue": "Письма в журнал технической физики",
+   "created": "2026-12-28T13:16:35Z",
+   "published": "2025",
+   "doi": "10.83906/tpl.2025.05.61055.20202",
+   "_key": "10.83906/tpl.2025.05.61055.20202",
    "score": 0
   }
  ]
