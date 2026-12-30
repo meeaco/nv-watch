@@ -1,0 +1,116 @@
+{
+ "generated_utc": "2026-12-30T07:59:30+00:00",
+ "date": "2026-12-30",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52707556281",
+ "arxiv_announcement": "2026-12-30",
+ "abstract_backfill": {
+  "missing": 0,
+  "filled": 0,
+  "errors": []
+ },
+ "search_window_utc": [
+  "2026-12-25T07:59+00:00",
+  "2026-12-30T07:59+00:00"
+ ],
+ "sources": {
+  "arXiv-RSS": {
+   "ok": true,
+   "hits": 1,
+   "secs": 14,
+   "scanned": 288
+  },
+  "arXiv-OAI": {
+   "ok": true,
+   "hits": 6,
+   "secs": 16
+  },
+  "arXiv-API": {
+   "ok": true,
+   "hits": 6,
+   "secs": 16
+  },
+  "Crossref": {
+   "ok": true,
+   "hits": 36,
+   "secs": 52
+  },
+  "OpenAlex": {
+   "ok": true,
+   "hits": 40,
+   "secs": 2
+  },
+  "arXiv": {
+   "ok": true,
+   "hits": 6
+  }
+ },
+ "arxiv_new": [
+  {
+   "source": "arXiv",
+   "id": "2612.45784",
+   "url": "https://arxiv.org/abs/2612.45784",
+   "title": "Hyperfine-gated dipolar relaxation of boron-vacancy ensembles in hBN",
+   "authors": [
+    "Juan M. Florez",
+    "J. Restrepo",
+    "Eric Su\\'arez Morell"
+   ],
+   "abstract": "Broadband relaxometry of negatively charged boron vacancies ($V_B^-$) in hexagonal boron nitride has resolved a sharp rise of the relaxation rate below $\\sim$10 mT and a stretched-exponential recovery that single-center phonon theory does not produce. We show that the $V_B^-$ ensemble is in a regime opposite to that of nitrogen-vacancy ensembles in diamond: the nitrogen hyperfine coupling exceeds the inter-defect dipolar coupling by more than an order of magnitude, all centers share the $c$ axis, and the layers are quasi-two-dimensional. Low-field cross-relaxation is then gated by the nuclear configuration of each pair and dominated by double-quantum ($S^+S^+$) dipolar terms, resonant in the secular limit when $2\\gamma_e B = -A(M_i+M_j)$, with a parameter-free zero-field enhancement of the pair rate over its plateau of 7 (3D) or 10 (2D) in that limit. Exact electron-nuclear calculations establish the pair spectrum; an ensemble kinetics built on electron-only rates with secular hyperfine shifts and annealed nuclear sampling, benchmarked against exact open-system dynamics of pairs and small clusters, accounts for the measured rates and the low-field fall at 15-100 K with one fixed fraction of fast-relaxing centers and the background fitted at the plateau, while underestimating the width of the feature by 1-1.5 mT. The feature disappears without the $S^+S^+$ term. At the 150 ppm density prior the stretched recovery is not reproduced, since the tested microscopic disorder is averaged over an estimated mixing length of 20-50 nm, which suggests inhomogeneity on larger scales; at 68 ppm the refitted model reaches the measured exponent at the cost of the rates. We predict a narrower feature in h$^{10}$B$^{15}$N, a depth maximal near 150 ppm, its suppression in few-layer flakes, and an approximately $1/\\cos\\theta$ broadening when the field is tilted by $\\theta$ from the $c$ axis.",
+   "primary_category": "cond-mat.mes-hall",
+   "categories": [
+    "cond-mat.mes-hall",
+    "quant-ph"
+   ],
+   "published": "2026-12-29",
+   "updated": "2026-12-30",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 7
+  }
+ ],
+ "journal_new": [
+  {
+   "source": "Crossref",
+   "id": "10.32014/2026.2518-1483.493",
+   "url": "https://doi.org/10.32014/2026.2518-1483.493",
+   "title": "INTERPHASE INTERACTION IN EPOXY NANOCOMPOSITES WITH NANODIAMOND AND ALUMINUM NITRIDE: RELAXATION DYNAMICS AND THERMAL STABILITY",
+   "authors": [
+    "M. Akhmetova",
+    "A. Bekeshev",
+    "A. Mostovoy"
+   ],
+   "abstract": "Five epoxy systems were studied by multi-frequency dynamic mechanical analysis (DMA, 0.5–10 Hz) and thermogravimetric analysis (TGA) at four heating rates (5, 10, 20 and 40 K/min): an unfilled ED-20 matrix plasticized with the flame-retardant plasticizer trichlorpropyl phosphate (TCPP), and nanocomposites filled with nanodiamond (ND) and aluminum nitride (AlN), both pristine and functionalized with aminoacetic acid (AAA). It is shown that the glass transition temperature Tg and its shift are governed by the surface chemistry of the filler: unmodified nanodiamond does not affect segmental mobility (Tg = 82.2 °C vs. 82.8 °C for the matrix), whereas its functionalization forms a polymer–filler interfacial bond and raises Tg by +2.2 °C; the polar surface of aluminum nitride binds to the epoxy network even without modification (ΔTg = +3.6 °C). All systems exhibit a single α-relaxation transition without a separate interphase peak and a constant width of the tan δ peak (FWHM ≈ 37–38 °C), which indicates a thin interphase of small volume fraction that shifts but does not broaden the relaxation spectrum. The activation energy of the main thermal degradation stage was determined by the isoconversional Flynn–Wall–Ozawa method (Ea = 164–201 kJ/mol); functionalization lowers it by 12–15 kJ/mol, i.e. within the error margin, which independently confirms the DMA conclusion about the small fraction of the interphase. The two methods provide a consistent physical picture of the interphase interaction in epoxy nanocomposites.",
+   "venue": "REPORTS",
+   "created": "2026-12-30T07:13:04Z",
+   "published": "2026-12-30",
+   "doi": "10.32014/2026.2518-1483.493",
+   "_key": "10.32014/2026.2518-1483.493",
+   "score": 6
+  },
+  {
+   "source": "Crossref",
+   "id": "10.3390/magnetism0004696619",
+   "url": "https://doi.org/10.3390/magnetism0004696619",
+   "title": "An Engineering Perspective on Control and Readout Electronics for ODMR-Based NV Magnetometers",
+   "authors": [
+    "Xiwei Wang",
+    "André Bülau",
+    "Daniela Walter",
+    "Karl-Peter Fritz",
+    "André Zimmermann"
+   ],
+   "abstract": "Compared to other magnetic sensing technologies with high sensitivity and high spatial resolution, nitrogen-vacancy-based magnetometers work without the requirement for cryogenics or vacuum systems. To operate such a quantum sensor, two sets of components are necessary: one for the excitation and detection of the physical phenomenon; the other for the control and readout of the measurement. However, most sensor setups require specialized laboratory instruments, which leads to a high entry barrier for the broad public. For this purpose, IC-based solutions have been developed to simplify the setup, significantly improving the accessibility of the quantum technology. This review paper starts with the most important knowledge about the NV center needed for engineers to understand its operation and introduces optically detected magnetic resonance. In the main part, it reviews and discusses reported solutions for the implementation of control and readout electronics including microwave sources, photocurrent digitizers, power supplies, and pulse controllers, with a specific focus on improvements enabled by the use of commercial ICs. The aim of this paper is to present a practical guidance so that readers can effectively identify the most suitable solutions for their own design.",
+   "venue": "Magnetism",
+   "created": "2026-12-29T15:23:47Z",
+   "published": "2026-12-29",
+   "doi": "10.3390/magnetism0004696619",
+   "_key": "10.3390/magnetism0004696619",
+   "score": 2
+  }
+ ]
+}
