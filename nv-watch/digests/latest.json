@@ -1,16 +1,18 @@
 {
- "generated_utc": "2026-12-30T09:57:09+00:00",
+ "generated_utc": "2026-12-30T11:56:44+00:00",
  "date": "2026-12-30",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52725869007",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52744918393",
  "arxiv_announcement": "2026-12-30",
  "abstract_backfill": {
-  "missing": 0,
+  "missing": 1,
   "filled": 0,
-  "errors": []
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
  },
  "search_window_utc": [
-  "2026-12-25T09:57+00:00",
-  "2026-12-30T09:57+00:00"
+  "2026-12-25T11:56+00:00",
+  "2026-12-30T11:56+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -22,17 +24,17 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 6,
-   "secs": 15
+   "secs": 19
   },
   "arXiv-API": {
    "ok": true,
    "hits": 6,
-   "secs": 11
+   "secs": 122
   },
   "Crossref": {
    "ok": true,
-   "hits": 36,
-   "secs": 42
+   "hits": 37,
+   "secs": 43
   },
   "OpenAlex": {
    "ok": true,
@@ -130,6 +132,26 @@
    "published": "2026-12-29",
    "doi": "10.1080/26941112.2026.2776299",
    "_key": "10.1080/26941112.2026.2776299",
+   "score": 3
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.diamond.2026.114577",
+   "url": "https://doi.org/10.1016/j.diamond.2026.114577",
+   "title": "Tumor microenvironment-activated nanodiamond prodrug platform for selective cancer imaging and therapy",
+   "authors": [
+    "Tianle Yang",
+    "Hui Qiao",
+    "Xiaoxia Zhang",
+    "Xine Duan",
+    "Yingqi Li"
+   ],
+   "abstract": "",
+   "venue": "Diamond and Related Materials",
+   "created": "2026-12-30T09:57:50Z",
+   "published": "2027-3",
+   "doi": "10.1016/j.diamond.2026.114577",
+   "_key": "10.1016/j.diamond.2026.114577",
    "score": 3
   },
   {

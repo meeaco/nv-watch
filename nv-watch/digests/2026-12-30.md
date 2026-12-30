@@ -1,11 +1,11 @@
 # NV watch digest 2026-12-30
 
-Generated 2026-12-30T09:57:09+00:00 UTC. Search window 2026-12-25T09:57+00:00 → 2026-12-30T09:57+00:00 (items already reported in earlier digests are excluded).
+Generated 2026-12-30T11:56:44+00:00 UTC. Search window 2026-12-25T11:56+00:00 → 2026-12-30T11:56+00:00 (items already reported in earlier digests are excluded).
 
-Sources: arXiv-RSS: ok, 1 hits of 288 scanned; arXiv-OAI: ok, 6 hits; arXiv-API: ok, 6 hits; Crossref: ok, 36 hits; OpenAlex: ok, 45 hits; arXiv: ok, 6 hits
+Sources: arXiv-RSS: ok, 1 hits of 288 scanned; arXiv-OAI: ok, 6 hits; arXiv-API: ok, 6 hits; Crossref: ok, 37 hits; OpenAlex: ok, 45 hits; arXiv: ok, 6 hits
 
-arXiv announcement covered by RSS: 2026-12-30. Journal abstracts back-filled: 0/0.
-Run: https://github.com/meeaco/nv-watch/actions/runs/52725869007
+arXiv announcement covered by RSS: 2026-12-30. Journal abstracts back-filled: 0/1 (Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque).
+Run: https://github.com/meeaco/nv-watch/actions/runs/52744918393
 
 ## arXiv (1 new)
 
@@ -13,7 +13,7 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/52725869007
 - Juan M. Florez, J. Restrepo, Eric Su\'arez Morell · arXiv:2612.45784 · cond-mat.mes-hall (cats: cond-mat.mes-hall, quant-ph) · submitted 2026-12-29 · relevance score 7 · found by arXiv-RSS+arXiv-OAI+arXiv-API
 - Abstract: Broadband relaxometry of negatively charged boron vacancies ($V_B^-$) in hexagonal boron nitride has resolved a sharp rise of the relaxation rate below $\sim$10 mT and a stretched-exponential recovery that single-center phonon theory does not produce. We show that the $V_B^-$ ensemble is in a regime opposite to that of nitrogen-vacancy ensembles in diamond: the nitrogen hyperfine coupling exceeds the inter-defect dipolar coupling by more than an order of magnitude, all centers share the $c$ axis, and the layers are quasi-two-dimensional. Low-field cross-relaxation is then gated by the nuclear configuration of each pair and dominated by double-quantum ($S^+S^+$) dipolar terms, resonant in the secular limit when $2\gamma_e B = -A(M_i+M_j)$, with a parameter-free zero-field enhancement of the pair rate over its plateau of 7 (3D) or 10 (2D) in that limit. Exact electron-nuclear calculations establish the pair spectrum; an ensemble kinetics built on electron-only rates with secular hyperfine shifts and annealed nuclear sampling, benchmarked against exact open-system dynamics of pairs and small clusters, accounts for the measured rates and the low-field fall at 15-100 K with one fixed fraction of fast-relaxing centers and the background fitted at the plateau, while underestimating the width of the feature by 1-1.5 mT. The feature disappears without the $S^+S^+$ term. At the 150 ppm density prior the stretched recovery is not reproduced, since the tested microscopic disorder is averaged over an estimated mixing length of 20-50 nm, which suggests inhomogeneity on larger scales; at 68 ppm the refitted model reaches the measured exponent at the cost of the rates. We predict a narrower feature in h$^{10}$B$^{15}$N, a depth maximal near 150 ppm, its suppression in few-layer flakes, and an approximately $1/\cos\theta$ broadening when the field is tilted by $\theta$ from the $c$ axis.
 
-## Journals (4 new)
+## Journals (5 new)
 
 ### [Thermal modification of diamond nanoparticles obtained by grinding natural raw materials and detonation synthesis. Part 2. Chemical state of nanodiamonds](https://doi.org/10.17073/1997-308x.2026.580p.1155)
 - M. P. Akimova, Петр Петрович Шарин, Sofia P. Yakovleva, Anastasia V. Sivtseva · Powder Metallurgy аnd Functional Coatings · created 2026-12-20 · published 2026-12-18 · via OpenAlex · relevance score 6
@@ -26,6 +26,10 @@ Run: https://github.com/meeaco/nv-watch/actions/runs/52725869007
 ### [Synergistic control of structure and quality in MPCVD diamond films on silicon through seeding pretreatment and bias-enhanced growth](https://doi.org/10.1080/26941112.2026.2776299)
 - Zhiwen Gan et al. (6 authors) · Functional Diamond · created 2026-12-30 · published 2026-12-29 · via OpenAlex · relevance score 3
 - Abstract: Insufficient nucleation density at low bias and structural degradation under excessive bias remain important challenges for the microwave plasma chemical vapor deposition growth of diamond films on silicon substrates. In this work, diamond films were prepared with and without nanodiamond seeding pretreatment to investigate how bias voltage, temperature-associated growth conditions, and methane concentration influence surface morphology, grain evolution, crystallographic orientation, and crystal characteristics. For unseeded substrates, film formation strongly depended on bias-assisted nucleation, and low bias resulted in sparse diamond particles. In contrast, seeded substrates achieved nearly continuous diamond coverage over the investigated bias range, indicating that seeding provides sufficient initial nucleation sites and reduces the dependence of film formation on strong negative bias. For seeded samples, the average grain size increased from 312 to 493 nm as the bias voltage increased from −150 to −225 V, but decreased to 232 nm at −275 V. This behavior suggests that moderate bias promotes competitive grain growth, whereas excessive bias may introduce stronger ion-bombardment-related effects that contribute to grain refinement and structural degradation. XRD and Raman analyses further demonstrate that bias voltage, temperature-associated growth conditions, and methane concentration influence crystallographic orientation and Raman characteristics of the films. The Raman intensity ratio I(Diamond)/I(G) is used as a relative spectral indicator rather than a quantitative measure of carbon phase fraction. These results demonstrate that nanodiamond seeding partially decouples the initial nucleation requirement from subsequent structural regulation, thereby expanding the accessible process window for early-stage continuous MPCVD diamond film formation on silicon substrates.
+
+### [Tumor microenvironment-activated nanodiamond prodrug platform for selective cancer imaging and therapy](https://doi.org/10.1016/j.diamond.2026.114577)
+- Tianle Yang et al. (5 authors) · Diamond and Related Materials · created 2026-12-30 · published 2027-3 · via Crossref · relevance score 3
+- Abstract: (not provided by any index)
 
 ### [An Engineering Perspective on Control and Readout Electronics for ODMR-Based NV Magnetometers](https://doi.org/10.3390/magnetism0004696619)
 - Xiwei Wang et al. (5 authors) · Magnetism · created 2026-12-29 · published 2026-12-29 · via Crossref · relevance score 2
