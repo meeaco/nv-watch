@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-30T07:59:30+00:00",
+ "generated_utc": "2026-12-30T09:57:09+00:00",
  "date": "2026-12-30",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52707556281",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52725869007",
  "arxiv_announcement": "2026-12-30",
  "abstract_backfill": {
   "missing": 0,
@@ -9,8 +9,8 @@
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-25T07:59+00:00",
-  "2026-12-30T07:59+00:00"
+  "2026-12-25T09:57+00:00",
+  "2026-12-30T09:57+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -22,21 +22,21 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 6,
-   "secs": 16
+   "secs": 15
   },
   "arXiv-API": {
    "ok": true,
    "hits": 6,
-   "secs": 16
+   "secs": 11
   },
   "Crossref": {
    "ok": true,
    "hits": 36,
-   "secs": 52
+   "secs": 42
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 40,
+   "hits": 45,
    "secs": 2
   },
   "arXiv": {
@@ -75,6 +75,25 @@
  ],
  "journal_new": [
   {
+   "source": "OpenAlex",
+   "id": "10.17073/1997-308x.2026.580p.1155",
+   "url": "https://doi.org/10.17073/1997-308x.2026.580p.1155",
+   "title": "Thermal modification of diamond nanoparticles obtained by grinding natural raw materials and detonation synthesis. Part 2. Chemical state of nanodiamonds",
+   "authors": [
+    "M. P. Akimova",
+    "Петр Петрович Шарин",
+    "Sofia P. Yakovleva",
+    "Anastasia V. Sivtseva"
+   ],
+   "abstract": "The work is presented in two parts. The first part reported the morphology and crystal structure of nanodiamonds produced by two fundamentally different methods – mechanical grinding of natural diamond (natural nanodiamond, NND) and detonation synthesis (detonation nanodiamond, DND) – before and after thermal modification in air. The second part examines the effect of thermal modification on the chemical state of NND and DND particles. Complementary analytical methods showed that thermal modification at temperatures up to 550 °C does not cause degradation or graphitization of the diamond core in either NND or DND samples, indicating high thermal stability of the diamond phase under these processing conditions. Annealing significantly alters the surface shell of the nanoparticles and effectively removes non-diamond sp ² carbon, particularly from DND. This conclusion is supported by Raman spectroscopy, X -ray photoelectron spectroscopy (XPS), and X -ray diffraction, as well as by the improved dispersibility and reduced tendency to agglomerate in suspension. Natural nanodiamond has a more stable surface composition and is less susceptible to thermal oxidation than detonation nanodiamond, which contains nitrogen and has a more pronounced, defect-rich surface shell. These differences are attributed to the nature of the starting materials and the different mechanisms of particle formation. These findings provide the first comprehensive comparison of the structure and properties of NND and DND under identical experimental conditions. They demonstrate that mechanical grinding of natural diamond followed by controlled thermal modification offers a promising approach for obtaining nanodiamonds with a more ordered crystal structure and predictable surface characteristics. The observed trends suggest that particle size, shape, and surface chemistry can be tailored, broadening the potential applications of nanodiamonds in precision engineering, electronics, catalysis, biomedicine, and other high-tech fields.",
+   "venue": "Powder Metallurgy аnd Functional Coatings",
+   "created": "2026-12-20T00:00:00",
+   "published": "2026-12-18",
+   "doi": "10.17073/1997-308x.2026.580p.1155",
+   "_key": "10.17073/1997-308x.2026.580p.1155",
+   "score": 6
+  },
+  {
    "source": "Crossref",
    "id": "10.32014/2026.2518-1483.493",
    "url": "https://doi.org/10.32014/2026.2518-1483.493",
@@ -91,6 +110,27 @@
    "doi": "10.32014/2026.2518-1483.493",
    "_key": "10.32014/2026.2518-1483.493",
    "score": 6
+  },
+  {
+   "source": "OpenAlex",
+   "id": "10.1080/26941112.2026.2776299",
+   "url": "https://doi.org/10.1080/26941112.2026.2776299",
+   "title": "Synergistic control of structure and quality in MPCVD diamond films on silicon through seeding pretreatment and bias-enhanced growth",
+   "authors": [
+    "Zhiwen Gan",
+    "Wang Liu",
+    "Yinghao Wang",
+    "Zhang Dongliang",
+    "Zhiyin Gan",
+    "Sheng Liu"
+   ],
+   "abstract": "Insufficient nucleation density at low bias and structural degradation under excessive bias remain important challenges for the microwave plasma chemical vapor deposition growth of diamond films on silicon substrates. In this work, diamond films were prepared with and without nanodiamond seeding pretreatment to investigate how bias voltage, temperature-associated growth conditions, and methane concentration influence surface morphology, grain evolution, crystallographic orientation, and crystal characteristics. For unseeded substrates, film formation strongly depended on bias-assisted nucleation, and low bias resulted in sparse diamond particles. In contrast, seeded substrates achieved nearly continuous diamond coverage over the investigated bias range, indicating that seeding provides sufficient initial nucleation sites and reduces the dependence of film formation on strong negative bias. For seeded samples, the average grain size increased from 312 to 493 nm as the bias voltage increased from −150 to −225 V, but decreased to 232 nm at −275 V. This behavior suggests that moderate bias promotes competitive grain growth, whereas excessive bias may introduce stronger ion-bombardment-related effects that contribute to grain refinement and structural degradation. XRD and Raman analyses further demonstrate that bias voltage, temperature-associated growth conditions, and methane concentration influence crystallographic orientation and Raman characteristics of the films. The Raman intensity ratio I(Diamond)/I(G) is used as a relative spectral indicator rather than a quantitative measure of carbon phase fraction. These results demonstrate that nanodiamond seeding partially decouples the initial nucleation requirement from subsequent structural regulation, thereby expanding the accessible process window for early-stage continuous MPCVD diamond film formation on silicon substrates.",
+   "venue": "Functional Diamond",
+   "created": "2026-12-30T00:00:00",
+   "published": "2026-12-29",
+   "doi": "10.1080/26941112.2026.2776299",
+   "_key": "10.1080/26941112.2026.2776299",
+   "score": 3
   },
   {
    "source": "Crossref",
