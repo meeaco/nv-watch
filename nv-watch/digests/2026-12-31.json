@@ -1,18 +1,16 @@
 {
- "generated_utc": "2026-12-31T07:59:28+00:00",
+ "generated_utc": "2026-12-31T09:53:31+00:00",
  "date": "2026-12-31",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52927550213",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52943219038",
  "arxiv_announcement": "2026-12-31",
  "abstract_backfill": {
-  "missing": 1,
+  "missing": 0,
   "filled": 0,
-  "errors": [
-   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 429  | {\"mess"
-  ]
+  "errors": []
  },
  "search_window_utc": [
-  "2026-12-26T07:59+00:00",
-  "2026-12-31T07:59+00:00"
+  "2026-12-26T09:53+00:00",
+  "2026-12-31T09:53+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
@@ -24,22 +22,22 @@
   "arXiv-OAI": {
    "ok": true,
    "hits": 8,
-   "secs": 17
+   "secs": 13
   },
   "arXiv-API": {
    "ok": true,
    "hits": 5,
-   "secs": 21
+   "secs": 11
   },
   "Crossref": {
    "ok": true,
    "hits": 21,
-   "secs": 35
+   "secs": 33
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 45,
-   "secs": 2
+   "hits": 39,
+   "secs": 1
   },
   "arXiv": {
    "ok": true,
@@ -107,6 +105,31 @@
   }
  ],
  "journal_new": [
+  {
+   "source": "OpenAlex",
+   "id": "10.1038/s41534-026-01368-y",
+   "url": "https://doi.org/10.1038/s41534-026-01368-y",
+   "title": "Ten-second electron-spin coherence in isotopically engineered diamond",
+   "authors": [
+    "Takashi Yamamoto",
+    "Hendrik Benjamin van Ommen",
+    "Kai-Niklas Schymik",
+    "Beer de Zoeten",
+    "Shinobu Onoda",
+    "Seiichi Saiki",
+    "Takeshi Ohshima",
+    "Hadi Arjmandi‐Tash",
+    "René Vollmer",
+    "Tim Hugo Taminiau"
+   ],
+   "abstract": "Solid-state spin defects are a promising platform for quantum networks. A key requirement is to combine long ground-state spin-coherence times with a coherent optical transition for spin-photon entanglement. Here, we investigate the spin and optical coherence of single nitrogen-vacancy (NV) centres in (111)-grown isotopically engineered diamond. Our diamond-growth process yields a precisely controlled 13 C concentration and low-ppb nitrogen concentrations. Combined with the mitigation of 50 Hz noise using a real-time feedforward scheme and tailored decoupling sequences, this enables record defect-electron-spin coherence times of T 2 = 6.8(1) ms for a Hahn echo and of $${T}_{2}^{DD}=11.2(8)$$ T 2 D D = 11.2 (8) s under dynamical decoupling. In addition, we observe coherent optical transitions with a near-lifetime-limited homogeneous linewidth of 16.9(4) MHz (222(3) MHz inhomogeneous broadening under 515nm illumination) and characterize the spectral diffusion dynamics. These results provide new avenues to investigate the incorporation of impurities in diamond and new opportunities for improved spin-qubit control for quantum networks and other quantum technologies.",
+   "venue": "npj Quantum Information",
+   "created": "2026-04-11T00:00:00",
+   "published": "2026-12-30",
+   "doi": "10.1038/s41534-026-01368-y",
+   "_key": "10.1038/s41534-026-01368-y",
+   "score": 2
+  },
   {
    "source": "Crossref",
    "id": "10.1016/j.jmr.2026.108236",
