@@ -1,0 +1,130 @@
+{
+ "generated_utc": "2026-12-31T07:59:28+00:00",
+ "date": "2026-12-31",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52927550213",
+ "arxiv_announcement": "2026-12-31",
+ "abstract_backfill": {
+  "missing": 1,
+  "filled": 0,
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 429  | {\"mess"
+  ]
+ },
+ "search_window_utc": [
+  "2026-12-26T07:59+00:00",
+  "2026-12-31T07:59+00:00"
+ ],
+ "sources": {
+  "arXiv-RSS": {
+   "ok": true,
+   "hits": 2,
+   "secs": 13,
+   "scanned": 352
+  },
+  "arXiv-OAI": {
+   "ok": true,
+   "hits": 8,
+   "secs": 17
+  },
+  "arXiv-API": {
+   "ok": true,
+   "hits": 5,
+   "secs": 21
+  },
+  "Crossref": {
+   "ok": true,
+   "hits": 21,
+   "secs": 35
+  },
+  "OpenAlex": {
+   "ok": true,
+   "hits": 45,
+   "secs": 2
+  },
+  "arXiv": {
+   "ok": true,
+   "hits": 8
+  }
+ },
+ "arxiv_new": [
+  {
+   "source": "arXiv",
+   "id": "2612.47521",
+   "url": "https://arxiv.org/abs/2612.47521",
+   "title": "Nanoscale gradient imaging of a magnetic tip with a single spin in diamond",
+   "authors": [
+    "Raul Gonzalez Brouwer",
+    "Ainitze Biteri Uribarren",
+    "Berndt Koslowski",
+    "Jorge Casanova",
+    "Fedor Jelezko"
+   ],
+   "abstract": "Magnetic force microscopy (MFM) is widely used to image nanoscale magnetic structures such as skyrmions, domain walls, and two-dimensional magnetic textures. The magnetization of the samples is mapped indirectly through the force on a tip whose field is rarely known. Here, we use a shallow single nitrogen-vacancy (NV) center in diamond to map the stray field and field gradient of an MFM tip by using pulsed optically detected magnetic resonance at different microwave frequencies; each scan traces a single field contour whose value is set by the microwave frequency and the NV spin constants. The spacing between neighboring contours yields the field gradient. With 1 nm pixels, we map fields up to 16 mT and measure gradients up to 0.2 mT/nm, comparable to those of custom-made tips for nanoscale magnetic resonance imaging (MRI). A model of a cobalt alloy coating reproduces all measured contours with a root-mean-square field deviation of 0.34 mT and indicates that the magnetization is confined to approximately the first micrometer from the tip apex. Such a calibrated MFM tip could supply the bias field and the spatial encoding gradient for nanoscale MRI and, more broadly, precisely positioned gradients could support a range of experiments in nanoscale spectroscopy, quantum sensing, and spin control.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "cond-mat.mes-hall",
+    "physics.app-ph",
+    "quant-ph"
+   ],
+   "published": "2026-12-30",
+   "updated": "2026-12-31",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 3
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.47915",
+   "url": "https://arxiv.org/abs/2612.47915",
+   "title": "Phase-Coherent Multitone Microwave Generation for Quantum Control",
+   "authors": [
+    "Shihao Ru",
+    "Haifei Wang",
+    "Jiakai Chen",
+    "Weibo Gao"
+   ],
+   "abstract": "Coherent excitation of multiple spin transitions depends on the amplitudes and relative phases of overlapping microwave fields. We present a microwave source that combines independently shaped tones on one output and controls their phase relative to a common time reference. After pilot correction, single-tone calibrations predicted the complex envelopes of five overlapping pulses and the second phase differences of equally spaced carrier triplets with root mean square errors of $0.682\\%$ and $0.342^\\circ$, respectively. These phase combinations reject a common oscillator reset delay that shifts each carrier relative to the sequencer gate. From the sequencer and generator clock frequencies, we predict how the gate-referenced phases cluster after program reloads and suppress this variation by aligning the sequence start to the generator clock. Two distinct controllers sharing a frequency reference and trigger maintained a stable phase difference at 100 MHz and a subnanosecond mean timing offset across a single delay-compensated pulse train. In a Ramsey experiment on nitrogen-vacancy centers in diamond, the final pulse phase programmed by a single controller selected the spin quadrature read out via spin-dependent fluorescence.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "physics.ins-det",
+    "quant-ph"
+   ],
+   "published": "2026-12-30",
+   "updated": "2026-12-31",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI",
+    "arXiv-API"
+   ],
+   "score": 0
+  }
+ ],
+ "journal_new": [
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.jmr.2026.108236",
+   "url": "https://doi.org/10.1016/j.jmr.2026.108236",
+   "title": "Low-field J-coupling spectroscopy measured with a diamond nitrogen vacancy spectrometer",
+   "authors": [
+    "Stephen J. DeVience",
+    "John W. Blanchard",
+    "Camille G. McDonnell",
+    "Ronald L. Walsworth"
+   ],
+   "abstract": "",
+   "venue": "Journal of Magnetic Resonance",
+   "created": "2026-12-31T00:01:31Z",
+   "published": "2026-12",
+   "doi": "10.1016/j.jmr.2026.108236",
+   "_key": "10.1016/j.jmr.2026.108236",
+   "score": 0
+  }
+ ]
+}
