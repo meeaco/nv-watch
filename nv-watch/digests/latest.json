@@ -1,71 +1,68 @@
 {
- "generated_utc": "2026-12-31T12:24:59+00:00",
- "date": "2026-12-31",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/52964156720",
- "arxiv_announcement": "2026-12-31",
+ "generated_utc": "2027-01-01T08:29:25+00:00",
+ "date": "2027-01-01",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/53113255118",
+ "arxiv_announcement": "2027-01-01",
  "abstract_backfill": {
   "missing": 0,
   "filled": 0,
   "errors": []
  },
  "search_window_utc": [
-  "2026-12-26T12:24+00:00",
-  "2026-12-31T12:24+00:00"
+  "2026-12-27T08:29+00:00",
+  "2027-01-01T08:29+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
-   "hits": 2,
+   "hits": 3,
    "secs": 14,
-   "scanned": 352
+   "scanned": 334
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 8,
-   "secs": 16
+   "hits": 9,
+   "secs": 24
   },
   "arXiv-API": {
    "ok": true,
-   "hits": 5,
+   "hits": 6,
    "secs": 11
   },
   "Crossref": {
    "ok": true,
-   "hits": 21,
-   "secs": 25
+   "hits": 22,
+   "secs": 16
   },
   "OpenAlex": {
    "ok": true,
-   "hits": 39,
+   "hits": 36,
    "secs": 1
   },
   "arXiv": {
    "ok": true,
-   "hits": 8
+   "hits": 9
   }
  },
  "arxiv_new": [
   {
    "source": "arXiv",
-   "id": "2612.47521",
-   "url": "https://arxiv.org/abs/2612.47521",
-   "title": "Nanoscale gradient imaging of a magnetic tip with a single spin in diamond",
+   "id": "2612.50374",
+   "url": "https://arxiv.org/abs/2612.50374",
+   "title": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
    "authors": [
-    "Raul Gonzalez Brouwer",
-    "Ainitze Biteri Uribarren",
-    "Berndt Koslowski",
-    "Jorge Casanova",
-    "Fedor Jelezko"
+    "Vishvendra S. Poonia"
    ],
-   "abstract": "Magnetic force microscopy (MFM) is widely used to image nanoscale magnetic structures such as skyrmions, domain walls, and two-dimensional magnetic textures. The magnetization of the samples is mapped indirectly through the force on a tip whose field is rarely known. Here, we use a shallow single nitrogen-vacancy (NV) center in diamond to map the stray field and field gradient of an MFM tip by using pulsed optically detected magnetic resonance at different microwave frequencies; each scan traces a single field contour whose value is set by the microwave frequency and the NV spin constants. The spacing between neighboring contours yields the field gradient. With 1 nm pixels, we map fields up to 16 mT and measure gradients up to 0.2 mT/nm, comparable to those of custom-made tips for nanoscale magnetic resonance imaging (MRI). A model of a cobalt alloy coating reproduces all measured contours with a root-mean-square field deviation of 0.34 mT and indicates that the magnetization is confined to approximately the first micrometer from the tip apex. Such a calibrated MFM tip could supply the bias field and the spatial encoding gradient for nanoscale MRI and, more broadly, precisely positioned gradients could support a range of experiments in nanoscale spectroscopy, quantum sensing, and spin control.",
-   "primary_category": "quant-ph",
+   "abstract": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular position without perturbing the cell. Optical indicators report voltage as a brightness, which also depends on expression, illumination, and bleaching. We propose a genetically encoded quantum voltage sensor that reports the membrane potential as a spin resonance frequency instead. The sensing element is the photoexcited triplet of a fluorescent protein, recently shown to work as an optically addressable spin qubit (Feder et al., Nature 645, 73, 2025). The transmembrane field shifts the zero-field splitting of this triplet through the Stark effect, and optically detected magnetic resonance reads the shift out. Exact diagonalization shows that the first-order response is odd under inversion of the molecular frame, so it vanishes for any ensemble without polar order, however well aligned. A sum-over-states estimate places the Stark coefficient between 0.03 and 0.5 MHz per V/um, consistent with a bound from the measured linewidth. A Poisson-Boltzmann calculation shows that a docked barrel admits several times more field than one-dimensional screening predicts, yet the chromophore still sees only 1e-3 to 1e-1 of the core field. The optical cycling manifold can supply up to about 333 photons per cycle (more than an NV center), so photostability poses the limit. At the central coefficient, for an oriented and embedded construct, one action potential is resolved in one snapshot from a 0.55 um pixel, and a 1 mV reading of the resting potential needs a pixel about 18 um across. The proposed sensor establishes a route to calibrated voltage imaging from a genetically targeted position.",
+   "primary_category": "cond-mat.mes-hall",
    "categories": [
     "cond-mat.mes-hall",
-    "physics.app-ph",
+    "physics.bio-ph",
+    "q-bio.QM",
     "quant-ph"
    ],
-   "published": "2026-12-30",
-   "updated": "2026-12-31",
+   "published": "2026-12-31",
+   "updated": "2027-01-01",
    "doi": "",
    "journal_ref": "",
    "found_by": [
@@ -73,80 +70,82 @@
     "arXiv-OAI",
     "arXiv-API"
    ],
-   "score": 3
+   "score": 13
   },
   {
    "source": "arXiv",
-   "id": "2612.47915",
-   "url": "https://arxiv.org/abs/2612.47915",
-   "title": "Phase-Coherent Multitone Microwave Generation for Quantum Control",
+   "id": "2612.49753",
+   "url": "https://arxiv.org/abs/2612.49753",
+   "title": "Nuclear spin concentration inference with NV centers using deep learning",
    "authors": [
-    "Shihao Ru",
-    "Haifei Wang",
-    "Jiakai Chen",
-    "Weibo Gao"
+    "Ariel Smooha",
+    "Jitender Kumar",
+    "Amit Finkler"
    ],
-   "abstract": "Coherent excitation of multiple spin transitions depends on the amplitudes and relative phases of overlapping microwave fields. We present a microwave source that combines independently shaped tones on one output and controls their phase relative to a common time reference. After pilot correction, single-tone calibrations predicted the complex envelopes of five overlapping pulses and the second phase differences of equally spaced carrier triplets with root mean square errors of $0.682\\%$ and $0.342^\\circ$, respectively. These phase combinations reject a common oscillator reset delay that shifts each carrier relative to the sequencer gate. From the sequencer and generator clock frequencies, we predict how the gate-referenced phases cluster after program reloads and suppress this variation by aligning the sequence start to the generator clock. Two distinct controllers sharing a frequency reference and trigger maintained a stable phase difference at 100 MHz and a subnanosecond mean timing offset across a single delay-compensated pulse train. In a Ramsey experiment on nitrogen-vacancy centers in diamond, the final pulse phase programmed by a single controller selected the spin quadrature read out via spin-dependent fluorescence.",
+   "abstract": "Characterizing nuclear spin environments in solid-state systems is challenging because of the random positions of isotopes and impurities, crystal disorder, and many-body interactions in the spin bath. Near the nitrogen-vacancy (NV) center in diamond, interacting spin baths give rise to complex dynamics that are difficult to capture analytically. Here, we develop a deep-learning approach to infer the $^{13}$C concentration in diamond from single NV Hahn-echo signals, simulated with a disjoint-cluster approach including NV--$^{13}$C hyperfine and $^{13}$C-$^{13}$C dipolar interactions. With added measurement noise, a neural network achieves 79.3\\% accuracy for five concentrations between 1.1\\% and 5.0\\%, compared with 63.9\\% for envelope fitting with a power-law calibration and 70.4\\% for an optimal maximum-likelihood classifier based on the coherence time $T_2$. With a tighter concentration spacing, between 0.5\\% and 5.0\\%, the corresponding accuracies are 57.2\\%, 41.9\\%, and 46.9\\%. Overall, the network outperforms these approaches by 15--22 and 9--17 percentage points, respectively, with and without this noise. These results demonstrate the potential of deep learning to extract information from complex spin bath dynamics beyond what $T_2$-based approaches can achieve.",
    "primary_category": "quant-ph",
    "categories": [
-    "physics.ins-det",
+    "cond-mat.mes-hall",
+    "physics.atom-ph",
     "quant-ph"
    ],
-   "published": "2026-12-30",
-   "updated": "2026-12-31",
+   "published": "2026-12-31",
+   "updated": "2027-01-01",
    "doi": "",
    "journal_ref": "",
    "found_by": [
     "arXiv-RSS",
     "arXiv-OAI",
     "arXiv-API"
+   ],
+   "score": 2
+  },
+  {
+   "source": "arXiv",
+   "id": "2612.50502",
+   "url": "https://arxiv.org/abs/2612.50502",
+   "title": "Vertical Excitation Energies of Point Defects by Spin-Adapted Time-Dependent Density Functional Theory",
+   "authors": [
+    "Longfei Chang",
+    "Wei-Hai Fang",
+    "Zhendong Li"
+   ],
+   "abstract": "Optically addressable point defects in wide-band-gap solids are promising spin qubits whose optical cycles involve low-lying excited states of well-defined spin and symmetry. Spin-adapted open-shell time-dependent density functional theory (X-TDDFT) delivers such states for atoms and molecules, but it has not been extended to localized excitations in periodic solids. We extend the spin-adapted Tamm-Dancoff approximation, X(SF)-TDA, to $\\Gamma$-point periodic supercells, with the spin-adaptation corrections implemented under periodic boundary conditions together with the multicollinear exchange-correlation kernel in the spin-flip sector. The correction enforces the target total-spin symmetry while retaining the Tamm-Dancoff structure, requires no additional treatment of the Coulomb divergence, and avoids embedded active spaces and cluster termination. We compute vertical excitation energies for $\\mathrm{NV}^{-}$ and $\\mathrm{SiV}^{0}$ in diamond, the neutral $kk$ divacancy and $\\mathrm{Cr}^{4+}$ in 4H-SiC, and $\\mathrm{Fe}_{\\mathrm{Al}}$ in AlN, extrapolating to the dilute limit where needed. Spin adaptation lowers the lowest singlet excitation energies of several defects and improves agreement with experiment or many-body references in selected cases, while leaving the triplet and higher-spin energies nearly unchanged; the effect depends on the functional, the defect, and the state and can also worsen agreement. By providing spin-adapted excited states in periodic supercells, the method offers a starting point for studies of excited-state relaxation, spin-orbit coupling, intersystem crossing, and nonadiabatic dynamics relevant to defect-based quantum technologies.",
+   "primary_category": "quant-ph",
+   "categories": [
+    "quant-ph"
+   ],
+   "published": "2026-12-31",
+   "updated": "2027-01-01",
+   "doi": "",
+   "journal_ref": "",
+   "found_by": [
+    "arXiv-RSS",
+    "arXiv-OAI"
    ],
    "score": 0
   }
  ],
  "journal_new": [
   {
-   "source": "OpenAlex",
-   "id": "10.1038/s41534-026-01368-y",
-   "url": "https://doi.org/10.1038/s41534-026-01368-y",
-   "title": "Ten-second electron-spin coherence in isotopically engineered diamond",
-   "authors": [
-    "Takashi Yamamoto",
-    "Hendrik Benjamin van Ommen",
-    "Kai-Niklas Schymik",
-    "Beer de Zoeten",
-    "Shinobu Onoda",
-    "Seiichi Saiki",
-    "Takeshi Ohshima",
-    "Hadi Arjmandi‐Tash",
-    "René Vollmer",
-    "Tim Hugo Taminiau"
-   ],
-   "abstract": "Solid-state spin defects are a promising platform for quantum networks. A key requirement is to combine long ground-state spin-coherence times with a coherent optical transition for spin-photon entanglement. Here, we investigate the spin and optical coherence of single nitrogen-vacancy (NV) centres in (111)-grown isotopically engineered diamond. Our diamond-growth process yields a precisely controlled 13 C concentration and low-ppb nitrogen concentrations. Combined with the mitigation of 50 Hz noise using a real-time feedforward scheme and tailored decoupling sequences, this enables record defect-electron-spin coherence times of T 2 = 6.8(1) ms for a Hahn echo and of $${T}_{2}^{DD}=11.2(8)$$ T 2 D D = 11.2 (8) s under dynamical decoupling. In addition, we observe coherent optical transitions with a near-lifetime-limited homogeneous linewidth of 16.9(4) MHz (222(3) MHz inhomogeneous broadening under 515nm illumination) and characterize the spectral diffusion dynamics. These results provide new avenues to investigate the incorporation of impurities in diamond and new opportunities for improved spin-qubit control for quantum networks and other quantum technologies.",
-   "venue": "npj Quantum Information",
-   "created": "2026-04-11T00:00:00",
-   "published": "2026-12-30",
-   "doi": "10.1038/s41534-026-01368-y",
-   "_key": "10.1038/s41534-026-01368-y",
-   "score": 2
-  },
-  {
    "source": "Crossref",
-   "id": "10.1016/j.jmr.2026.108236",
-   "url": "https://doi.org/10.1016/j.jmr.2026.108236",
-   "title": "Low-field J-coupling spectroscopy measured with a diamond nitrogen vacancy spectrometer",
+   "id": "10.1002/app.72006",
+   "url": "https://doi.org/10.1002/app.72006",
+   "title": "Graphene–Nanodiamond Hybrid Nanofillers for Thermally Conductive and Electrically Insulating Silicone Rubber Composites",
    "authors": [
-    "Stephen J. DeVience",
-    "John W. Blanchard",
-    "Camille G. McDonnell",
-    "Ronald L. Walsworth"
+    "Wen Zhao",
+    "Xiangshuo Sun",
+    "Yifei Wu",
+    "Ziyu Feng",
+    "Yingxia Zong",
+    "Wencai Wang"
    ],
-   "abstract": "",
-   "venue": "Journal of Magnetic Resonance",
-   "created": "2026-12-31T00:01:31Z",
-   "published": "2026-12",
-   "doi": "10.1016/j.jmr.2026.108236",
-   "_key": "10.1016/j.jmr.2026.108236",
+   "abstract": "ABSTRACT Reduced graphene oxide (rGO) offers high thermal conductivity and low density, making it a potential thermal conductive filler. However, its poor electrical insulation limits its use in electronic device packaging. To address this, nanodiamond (ND) was attached to rGO via dopamine self‐polymerization, yielding graphene‐nanodiamond hybrids (GND). These GNDs were then incorporated into silicone rubber (SiR) to form GND/SiR composites. The study systematically examined how different rGO‐to‐ND mass ratios affect the composites' microstructure, thermal conductivity, and dielectric insulation properties. The study shows that dopamine helps immobilize ND on rGO nanosheets, creating hybrid fillers that enhance thermal conduction in silicone rubber while disrupting graphene's conductive pathways. A composite with a 0.25:1 rGO‐to‐ND ratio performs best, delivering a 79.2% enhancement in thermal conductivity at 100°C compared with ND‐only filled silicone rubber, and achieving a volume resistivity of over 10 11 Ω cm, indicating excellent insulation. This research shows that hybrid fillers can improve thermal conduction in silicone rubber while preserving excellent insulation, offering a useful approach for designing composites with both properties.",
+   "venue": "Journal of Applied Polymer Science",
+   "created": "2026-12-31T13:08:23Z",
+   "published": "2026-12-31",
+   "doi": "10.1002/app.72006",
+   "_key": "10.1002/app.72006",
    "score": 0
   }
  ]
