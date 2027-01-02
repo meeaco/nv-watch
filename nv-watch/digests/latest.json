@@ -1,28 +1,30 @@
 {
- "generated_utc": "2027-01-01T12:53:42+00:00",
- "date": "2027-01-01",
- "run_url": "https://github.com/meeaco/nv-watch/actions/runs/53141238654",
- "arxiv_announcement": "2027-01-01",
+ "generated_utc": "2027-01-02T07:48:49+00:00",
+ "date": "2027-01-02",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/53268281111",
+ "arxiv_announcement": "2027-01-02",
  "abstract_backfill": {
-  "missing": 0,
+  "missing": 1,
   "filled": 0,
-  "errors": []
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
  },
  "search_window_utc": [
-  "2026-12-27T12:53+00:00",
-  "2027-01-01T12:53+00:00"
+  "2026-12-28T07:48+00:00",
+  "2027-01-02T07:48+00:00"
  ],
  "sources": {
   "arXiv-RSS": {
    "ok": true,
-   "hits": 3,
+   "hits": 0,
    "secs": 14,
-   "scanned": 334
+   "scanned": 0
   },
   "arXiv-OAI": {
    "ok": true,
-   "hits": 9,
-   "secs": 24
+   "hits": 7,
+   "secs": 22
   },
   "arXiv-API": {
    "ok": true,
@@ -31,8 +33,8 @@
   },
   "Crossref": {
    "ok": true,
-   "hits": 22,
-   "secs": 19
+   "hits": 24,
+   "secs": 22
   },
   "OpenAlex": {
    "ok": true,
@@ -41,111 +43,51 @@
   },
   "arXiv": {
    "ok": true,
-   "hits": 9
+   "hits": 7
   }
  },
- "arxiv_new": [
-  {
-   "source": "arXiv",
-   "id": "2612.50374",
-   "url": "https://arxiv.org/abs/2612.50374",
-   "title": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
-   "authors": [
-    "Vishvendra S. Poonia"
-   ],
-   "abstract": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular position without perturbing the cell. Optical indicators report voltage as a brightness, which also depends on expression, illumination, and bleaching. We propose a genetically encoded quantum voltage sensor that reports the membrane potential as a spin resonance frequency instead. The sensing element is the photoexcited triplet of a fluorescent protein, recently shown to work as an optically addressable spin qubit (Feder et al., Nature 645, 73, 2025). The transmembrane field shifts the zero-field splitting of this triplet through the Stark effect, and optically detected magnetic resonance reads the shift out. Exact diagonalization shows that the first-order response is odd under inversion of the molecular frame, so it vanishes for any ensemble without polar order, however well aligned. A sum-over-states estimate places the Stark coefficient between 0.03 and 0.5 MHz per V/um, consistent with a bound from the measured linewidth. A Poisson-Boltzmann calculation shows that a docked barrel admits several times more field than one-dimensional screening predicts, yet the chromophore still sees only 1e-3 to 1e-1 of the core field. The optical cycling manifold can supply up to about 333 photons per cycle (more than an NV center), so photostability poses the limit. At the central coefficient, for an oriented and embedded construct, one action potential is resolved in one snapshot from a 0.55 um pixel, and a 1 mV reading of the resting potential needs a pixel about 18 um across. The proposed sensor establishes a route to calibrated voltage imaging from a genetically targeted position.",
-   "primary_category": "cond-mat.mes-hall",
-   "categories": [
-    "cond-mat.mes-hall",
-    "physics.bio-ph",
-    "q-bio.QM",
-    "quant-ph"
-   ],
-   "published": "2026-12-31",
-   "updated": "2027-01-01",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 13
-  },
-  {
-   "source": "arXiv",
-   "id": "2612.49753",
-   "url": "https://arxiv.org/abs/2612.49753",
-   "title": "Nuclear spin concentration inference with NV centers using deep learning",
-   "authors": [
-    "Ariel Smooha",
-    "Jitender Kumar",
-    "Amit Finkler"
-   ],
-   "abstract": "Characterizing nuclear spin environments in solid-state systems is challenging because of the random positions of isotopes and impurities, crystal disorder, and many-body interactions in the spin bath. Near the nitrogen-vacancy (NV) center in diamond, interacting spin baths give rise to complex dynamics that are difficult to capture analytically. Here, we develop a deep-learning approach to infer the $^{13}$C concentration in diamond from single NV Hahn-echo signals, simulated with a disjoint-cluster approach including NV--$^{13}$C hyperfine and $^{13}$C-$^{13}$C dipolar interactions. With added measurement noise, a neural network achieves 79.3\\% accuracy for five concentrations between 1.1\\% and 5.0\\%, compared with 63.9\\% for envelope fitting with a power-law calibration and 70.4\\% for an optimal maximum-likelihood classifier based on the coherence time $T_2$. With a tighter concentration spacing, between 0.5\\% and 5.0\\%, the corresponding accuracies are 57.2\\%, 41.9\\%, and 46.9\\%. Overall, the network outperforms these approaches by 15--22 and 9--17 percentage points, respectively, with and without this noise. These results demonstrate the potential of deep learning to extract information from complex spin bath dynamics beyond what $T_2$-based approaches can achieve.",
-   "primary_category": "quant-ph",
-   "categories": [
-    "cond-mat.mes-hall",
-    "physics.atom-ph",
-    "quant-ph"
-   ],
-   "published": "2026-12-31",
-   "updated": "2027-01-01",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI",
-    "arXiv-API"
-   ],
-   "score": 2
-  },
-  {
-   "source": "arXiv",
-   "id": "2612.50502",
-   "url": "https://arxiv.org/abs/2612.50502",
-   "title": "Vertical Excitation Energies of Point Defects by Spin-Adapted Time-Dependent Density Functional Theory",
-   "authors": [
-    "Longfei Chang",
-    "Wei-Hai Fang",
-    "Zhendong Li"
-   ],
-   "abstract": "Optically addressable point defects in wide-band-gap solids are promising spin qubits whose optical cycles involve low-lying excited states of well-defined spin and symmetry. Spin-adapted open-shell time-dependent density functional theory (X-TDDFT) delivers such states for atoms and molecules, but it has not been extended to localized excitations in periodic solids. We extend the spin-adapted Tamm-Dancoff approximation, X(SF)-TDA, to $\\Gamma$-point periodic supercells, with the spin-adaptation corrections implemented under periodic boundary conditions together with the multicollinear exchange-correlation kernel in the spin-flip sector. The correction enforces the target total-spin symmetry while retaining the Tamm-Dancoff structure, requires no additional treatment of the Coulomb divergence, and avoids embedded active spaces and cluster termination. We compute vertical excitation energies for $\\mathrm{NV}^{-}$ and $\\mathrm{SiV}^{0}$ in diamond, the neutral $kk$ divacancy and $\\mathrm{Cr}^{4+}$ in 4H-SiC, and $\\mathrm{Fe}_{\\mathrm{Al}}$ in AlN, extrapolating to the dilute limit where needed. Spin adaptation lowers the lowest singlet excitation energies of several defects and improves agreement with experiment or many-body references in selected cases, while leaving the triplet and higher-spin energies nearly unchanged; the effect depends on the functional, the defect, and the state and can also worsen agreement. By providing spin-adapted excited states in periodic supercells, the method offers a starting point for studies of excited-state relaxation, spin-orbit coupling, intersystem crossing, and nonadiabatic dynamics relevant to defect-based quantum technologies.",
-   "primary_category": "quant-ph",
-   "categories": [
-    "quant-ph"
-   ],
-   "published": "2026-12-31",
-   "updated": "2027-01-01",
-   "doi": "",
-   "journal_ref": "",
-   "found_by": [
-    "arXiv-RSS",
-    "arXiv-OAI"
-   ],
-   "score": 0
-  }
- ],
+ "arxiv_new": [],
  "journal_new": [
   {
    "source": "Crossref",
-   "id": "10.1002/app.72006",
-   "url": "https://doi.org/10.1002/app.72006",
-   "title": "Graphene–Nanodiamond Hybrid Nanofillers for Thermally Conductive and Electrically Insulating Silicone Rubber Composites",
+   "id": "10.1126/sciadv.aek6516",
+   "url": "https://doi.org/10.1126/sciadv.aek6516",
+   "title": "Hybrid magnetometry using diamond nitrogen-vacancy centers and rubidium cells",
    "authors": [
-    "Wen Zhao",
-    "Xiangshuo Sun",
-    "Yifei Wu",
-    "Ziyu Feng",
-    "Yingxia Zong",
-    "Wencai Wang"
+    "Ittai Shalev",
+    "Kfir Levi",
+    "Rotem Malkinson",
+    "Amir Hen",
+    "Liron Stern",
+    "Nir Bar-Gill"
    ],
-   "abstract": "ABSTRACT Reduced graphene oxide (rGO) offers high thermal conductivity and low density, making it a potential thermal conductive filler. However, its poor electrical insulation limits its use in electronic device packaging. To address this, nanodiamond (ND) was attached to rGO via dopamine self‐polymerization, yielding graphene‐nanodiamond hybrids (GND). These GNDs were then incorporated into silicone rubber (SiR) to form GND/SiR composites. The study systematically examined how different rGO‐to‐ND mass ratios affect the composites' microstructure, thermal conductivity, and dielectric insulation properties. The study shows that dopamine helps immobilize ND on rGO nanosheets, creating hybrid fillers that enhance thermal conduction in silicone rubber while disrupting graphene's conductive pathways. A composite with a 0.25:1 rGO‐to‐ND ratio performs best, delivering a 79.2% enhancement in thermal conductivity at 100°C compared with ND‐only filled silicone rubber, and achieving a volume resistivity of over 10 11 Ω cm, indicating excellent insulation. This research shows that hybrid fillers can improve thermal conduction in silicone rubber while preserving excellent insulation, offering a useful approach for designing composites with both properties.",
-   "venue": "Journal of Applied Polymer Science",
-   "created": "2026-12-31T13:08:23Z",
-   "published": "2026-12-31",
-   "doi": "10.1002/app.72006",
-   "_key": "10.1002/app.72006",
+   "abstract": "Magnetic sensing of vector fields is important across scientific and technological contexts, from searches for certain dark-matter candidates to navigation in harsh environments. A central challenge is to achieve high sensitivity to both the magnitude and orientation of the magnetic field because different sensing modalities typically provide different compromises. Nitrogen-vacancy (NV) centers in diamond and atomic vapor-cell magnetometers are two leading quantum magnetic-sensing platforms, offering complementary strengths. Here, we present a hybrid quantum magnetometer that integrates diamond NV centers with a rubidium (Rb) vapor cell, combining NV-based multiaxial vector sensing with the high scalar-field sensitivity of Rb vapor. Under ambient conditions, we experimentally demonstrate ∼4- and 6-decibel improvements in effective magnitude and directional sensitivities, respectively, relative to NV-only sensing at specific operating points, accounting for the stated acquisition durations of both sensors. Simulations in the absence of a background field show that the combined estimator retains the NV-based field direction while reducing the minimum detectable field magnitude by a factor set by the ratio of the NV-only to Rb minimum detectable fields. The hybrid estimator uses the intrinsic crystallographic vector information of the NV centers together with the precise scalar-field measurement of the Rb vapor, enabling improved estimation of both field magnitude and direction. By attaching a micromachined millimeter-scale Rb vapor cell to a bulk diamond, the platform enables compact optical and microwave access to both quantum systems and provides a proof-of-concept demonstration of integrated NV-Rb vector magnetometry.",
+   "venue": "Science Advances",
+   "created": "2027-01-01T18:59:41Z",
+   "published": "2027-1-1",
+   "doi": "10.1126/sciadv.aek6516",
+   "_key": "10.1126/sciadv.aek6516",
+   "score": 5
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.bbabio.2026.149862",
+   "url": "https://doi.org/10.1016/j.bbabio.2026.149862",
+   "title": "A Strategy for Precise Detection of High-Risk Chronic Liver Disease using Nano-Diamond Quantum Sensing",
+   "authors": [
+    "Chloe Sargent",
+    "Jacob Reed",
+    "Aloysius A. Aravinthan",
+    "Mark Fromhold",
+    "Melissa Mather",
+    "Lisa Chakrabarti"
+   ],
+   "abstract": "",
+   "venue": "Biochimica et Biophysica Acta (BBA) - Bioenergetics",
+   "created": "2027-01-01T17:18:02Z",
+   "published": "2026-12",
+   "doi": "10.1016/j.bbabio.2026.149862",
+   "_key": "10.1016/j.bbabio.2026.149862",
    "score": 0
   }
  ]

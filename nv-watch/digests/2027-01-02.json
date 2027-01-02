@@ -1,0 +1,94 @@
+{
+ "generated_utc": "2027-01-02T07:48:49+00:00",
+ "date": "2027-01-02",
+ "run_url": "https://github.com/meeaco/nv-watch/actions/runs/53268281111",
+ "arxiv_announcement": "2027-01-02",
+ "abstract_backfill": {
+  "missing": 1,
+  "filled": 0,
+  "errors": [
+   "Semantic Scholar: POST failed: https://api.semanticscholar.org/graph/v1/paper/batch?fields=abstract,externalIds,tldr :: HTTP 400 Bad Reque"
+  ]
+ },
+ "search_window_utc": [
+  "2026-12-28T07:48+00:00",
+  "2027-01-02T07:48+00:00"
+ ],
+ "sources": {
+  "arXiv-RSS": {
+   "ok": true,
+   "hits": 0,
+   "secs": 14,
+   "scanned": 0
+  },
+  "arXiv-OAI": {
+   "ok": true,
+   "hits": 7,
+   "secs": 22
+  },
+  "arXiv-API": {
+   "ok": true,
+   "hits": 5,
+   "secs": 11
+  },
+  "Crossref": {
+   "ok": true,
+   "hits": 24,
+   "secs": 22
+  },
+  "OpenAlex": {
+   "ok": true,
+   "hits": 36,
+   "secs": 1
+  },
+  "arXiv": {
+   "ok": true,
+   "hits": 7
+  }
+ },
+ "arxiv_new": [],
+ "journal_new": [
+  {
+   "source": "Crossref",
+   "id": "10.1126/sciadv.aek6516",
+   "url": "https://doi.org/10.1126/sciadv.aek6516",
+   "title": "Hybrid magnetometry using diamond nitrogen-vacancy centers and rubidium cells",
+   "authors": [
+    "Ittai Shalev",
+    "Kfir Levi",
+    "Rotem Malkinson",
+    "Amir Hen",
+    "Liron Stern",
+    "Nir Bar-Gill"
+   ],
+   "abstract": "Magnetic sensing of vector fields is important across scientific and technological contexts, from searches for certain dark-matter candidates to navigation in harsh environments. A central challenge is to achieve high sensitivity to both the magnitude and orientation of the magnetic field because different sensing modalities typically provide different compromises. Nitrogen-vacancy (NV) centers in diamond and atomic vapor-cell magnetometers are two leading quantum magnetic-sensing platforms, offering complementary strengths. Here, we present a hybrid quantum magnetometer that integrates diamond NV centers with a rubidium (Rb) vapor cell, combining NV-based multiaxial vector sensing with the high scalar-field sensitivity of Rb vapor. Under ambient conditions, we experimentally demonstrate ∼4- and 6-decibel improvements in effective magnitude and directional sensitivities, respectively, relative to NV-only sensing at specific operating points, accounting for the stated acquisition durations of both sensors. Simulations in the absence of a background field show that the combined estimator retains the NV-based field direction while reducing the minimum detectable field magnitude by a factor set by the ratio of the NV-only to Rb minimum detectable fields. The hybrid estimator uses the intrinsic crystallographic vector information of the NV centers together with the precise scalar-field measurement of the Rb vapor, enabling improved estimation of both field magnitude and direction. By attaching a micromachined millimeter-scale Rb vapor cell to a bulk diamond, the platform enables compact optical and microwave access to both quantum systems and provides a proof-of-concept demonstration of integrated NV-Rb vector magnetometry.",
+   "venue": "Science Advances",
+   "created": "2027-01-01T18:59:41Z",
+   "published": "2027-1-1",
+   "doi": "10.1126/sciadv.aek6516",
+   "_key": "10.1126/sciadv.aek6516",
+   "score": 5
+  },
+  {
+   "source": "Crossref",
+   "id": "10.1016/j.bbabio.2026.149862",
+   "url": "https://doi.org/10.1016/j.bbabio.2026.149862",
+   "title": "A Strategy for Precise Detection of High-Risk Chronic Liver Disease using Nano-Diamond Quantum Sensing",
+   "authors": [
+    "Chloe Sargent",
+    "Jacob Reed",
+    "Aloysius A. Aravinthan",
+    "Mark Fromhold",
+    "Melissa Mather",
+    "Lisa Chakrabarti"
+   ],
+   "abstract": "",
+   "venue": "Biochimica et Biophysica Acta (BBA) - Bioenergetics",
+   "created": "2027-01-01T17:18:02Z",
+   "published": "2026-12",
+   "doi": "10.1016/j.bbabio.2026.149862",
+   "_key": "10.1016/j.bbabio.2026.149862",
+   "score": 0
+  }
+ ]
+}
